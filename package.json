@@ -1,0 +1,21 @@
+{
+  "name": "hardwarecounter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "new": "node scripts/new.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@astrojs/rss": "^4.0.20",
+    "astro": "^5.18.2"
+  },
+  "private": true,
+  "type": "module"
+}

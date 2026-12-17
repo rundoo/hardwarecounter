@@ -1,0 +1,73 @@
+---
+import Base from "../../layouts/Base.astro";
+import { render } from "astro:content";
+import { published } from "../../articles";
+import { SECTIONS, SEGMENTS, fmt, slugOf } from "../../lib";
+export async function getStaticPaths() {
+  return (await published()).map((a) => ({ params: { slug: slugOf(a.id) }, props: { a } }));
+}
+const { a } = Astro.props;
+const d = a.data;
+const { Content } = await render(a);
+const groups = d.type === "trade" ? Object.keys(SEGMENTS).map((k) => ({ k, name: SEGMENTS[k], items: d.links.filter((l) => l.segment === k) })).filter((g) => g.items.length) : [];
+---
+<Base title={d.title} description={d.summary} active={d.type}>
+  <article class="post">
+    <div class="kicker"><a href={SECTIONS[d.type].path} style="text-decoration:none">{SECTIONS[d.type].name}</a>{d.type === "earnings" && ` · ${d.ticker} · ${d.quarter}`}</div>
+    <h1>{d.title}</h1>
+    <p class="dek">{d.summary}</p>
+    <div class="meta">{fmt(d.date)}</div>
+    <div class="body"><Content /></div>
+
+    {d.type === "trade" && groups.map((g) => (
+      <section><h2>{g.name}</h2>
+        <ul class="links" style="list-style:none;padding:0">
+          {g.items.map((l) => (
+            <li><div class="pub">{l.publication} · {fmt(l.published)}</div>
+              <a class="t" href={l.url} rel="noopener">{l.title}</a>
+              <div>{l.take}</div></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+
+    {d.type === "game" && (
+      <section class="quiz" id="quiz" data-n={d.questions.length}>
+        {d.questions.map((q, i) => (
+          <div class="q" data-answer={q.answer}>
+            <p>{i + 1}. {q.q}</p>
+            {q.options.map((o, j) => <button type="button" data-i={j}>{o}</button>)}
+            <div class="ex" hidden>{q.explain}{q.source && <> <a href={q.source} rel="noopener">Source</a></>}</div>
+          </div>
+        ))}
+        <div class="score" id="score" aria-live="polite"></div>
+      </section>
+    )}
+
+    {"sources" in d && d.sources.length > 0 && (
+      <div class="sources"><strong>Sources</strong>
+        <ol>{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.title}</a></li>)}</ol>
+      </div>
+    )}
+    <p class="ai">Drafted with AI from the sources linked here and checked against them before publishing. Hardware Counter is published by Rundoo.</p>
+  </article>
+  {d.type === "game" && (
+    <script is:inline>
+    {
+      const quiz = document.getElementById("quiz"), score = document.getElementById("score");
+      let done = 0, right = 0; const n = +quiz.dataset.n;
+      quiz.querySelectorAll(".q").forEach((q) => {
+        const ans = +q.dataset.answer;
+        q.querySelectorAll("button").forEach((b) => b.addEventListener("click", () => {
+          if (q.dataset.done) return; q.dataset.done = 1; done++;
+          const pick = +b.dataset.i; if (pick === ans) right++;
+          q.querySelectorAll("button").forEach((x) => { x.disabled = true; if (+x.dataset.i === ans) x.classList.add("right"); });
+          if (pick !== ans) b.classList.add("wrong");
+          q.querySelector(".ex").hidden = false;
+          if (done === n) score.textContent = `You got ${right} of ${n}.`;
+        }));
+      });
+    }
+    </script>
+  )}
+</Base>

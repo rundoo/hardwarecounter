@@ -1,0 +1,36 @@
+---
+import "../styles/site.css";
+import { SECTIONS } from "../lib";
+interface Props { title?: string; description?: string; active?: string }
+const { title, description = "News and analysis for owners of independent hardware, paint, farm, lumber and garden stores.", active } = Astro.props;
+const full = title ? `${title} | Hardware Counter` : "Hardware Counter";
+const today = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "America/Los_Angeles" });
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>{full}</title><meta name="description" content={description} />
+<link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+<meta property="og:title" content={full} /><meta property="og:description" content={description} /><meta property="og:type" content="website" />
+<link rel="alternate" type="application/rss+xml" title="Hardware Counter" href="/rss.xml" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+</head>
+<body>
+<header class="mast"><div class="wrap">
+  <div class="top"><span>{today}</span><span>For independent hardware, paint, farm, lumber and garden stores</span></div>
+  <h1><a href="/">Hardware <span>Counter</span></a></h1>
+  <nav class="sections">
+    {Object.entries(SECTIONS).map(([k, s]) => <a href={s.path} aria-current={active === k ? "page" : undefined}>{s.name}</a>)}
+    <a href="/about/" aria-current={active === "about" ? "page" : undefined}>About</a>
+  </nav>
+</div></header>
+<main><div class="wrap"><slot /></div></main>
+<footer><div class="wrap">
+  <p>Hardware Counter is published by <a href="https://rundoo.ai/">Rundoo</a>, which makes software for independent supply stores. Earnings and trade coverage is independent market analysis; when we write about Rundoo, we say so.</p>
+  <p><a href="/rss.xml">RSS</a> · <a href="/about/">About</a></p>
+</div></footer>
+</body>
+</html>

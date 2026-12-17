@@ -1,0 +1,29 @@
+---
+import Base from "../layouts/Base.astro";
+import Card from "../components/Card.astro";
+import { published } from "../articles";
+import { SECTIONS, fmt, slugOf } from "../lib";
+const all = await published();
+const lead = all[0];
+const side = all.slice(1, 5);
+const bands = Object.entries(SECTIONS).map(([k, s]) => ({ k, s, items: all.filter((a) => a.data.type === k).slice(0, 6) })).filter((b) => b.items.length);
+---
+<Base>
+  {lead && (
+    <div class="grid">
+      <section class="lead">
+        <div class="kicker">{SECTIONS[lead.data.type].name}</div>
+        <h2><a href={`/articles/${slugOf(lead.id)}/`}>{lead.data.title}</a></h2>
+        <p>{lead.data.summary}</p>
+        <div class="meta">{fmt(lead.data.date)}</div>
+      </section>
+      <aside>{side.map((a) => <Card a={a} />)}</aside>
+    </div>
+  )}
+  {bands.map((b) => (
+    <section class="band">
+      <h2><a href={b.s.path} style="text-decoration:none">{b.s.name}</a></h2>
+      <div class="cols">{b.items.map((a) => <Card a={a} />)}</div>
+    </section>
+  ))}
+</Base>

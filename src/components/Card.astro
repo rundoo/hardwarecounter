@@ -1,0 +1,10 @@
+---
+import { SECTIONS, fmt, slugOf } from "../lib";
+const { a } = Astro.props;
+---
+<div class="card">
+  <div class="kicker">{SECTIONS[a.data.type].name}</div>
+  <h3><a href={`/articles/${slugOf(a.id)}/`}>{a.data.title}</a></h3>
+  <p>{a.data.summary}</p>
+  <div class="meta">{fmt(a.data.date)}</div>
+</div>
