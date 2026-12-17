@@ -1,13 +1,4 @@
 ---
-import Base from "../layouts/Base.astro";
-import Card from "../components/Card.astro";
-import { published } from "../articles";
-import { SECTIONS } from "../lib";
-const items = (await published()).filter((a) => a.data.type === "trade");
-const s = SECTIONS["trade"];
+import Section from "../components/Section.astro";
 ---
-<Base title={s.name} active="trade">
-  <section class="band" style="margin-top:0"><h2>{s.name}</h2>
-    <div class="cols">{items.map((a) => <Card a={a} />)}</div>
-  </section>
-</Base>
+<Section type="trade" />

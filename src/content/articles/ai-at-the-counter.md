@@ -14,7 +14,6 @@ sources:
     url: "https://rundoo.ai/dooey/"
 ---
 
-Hardware Counter is published by Rundoo, which makes Dooey. Dooey is one example below, next to other systems.
 
 ## What it actually does
 

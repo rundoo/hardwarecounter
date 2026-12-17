@@ -6,7 +6,7 @@ import { SECTIONS, fmt, slugOf } from "../lib";
 const all = await published();
 const lead = all[0];
 const side = all.slice(1, 5);
-const bands = Object.entries(SECTIONS).map(([k, s]) => ({ k, s, items: all.filter((a) => a.data.type === k).slice(0, 6) })).filter((b) => b.items.length);
+const bands = Object.entries(SECTIONS).map(([k, s]) => ({ k, s, items: all.slice(5).filter((a) => a.data.type === k).slice(0, 6) })).filter((b) => b.items.length);
 ---
 <Base>
   {lead && (

@@ -1,0 +1,17 @@
+---
+import Base from "../layouts/Base.astro";
+import Card from "./Card.astro";
+import { published } from "../articles";
+import { SECTIONS } from "../lib";
+const { type } = Astro.props;
+const items = (await published()).filter((a) => a.data.type === type);
+const s = SECTIONS[type];
+const years = [...new Set(items.map((a) => a.data.date.getUTCFullYear()))];
+---
+<Base title={s.name} active={type}>
+  {years.map((y, i) => (
+    <section class="band" style={i === 0 ? "margin-top:0" : ""}><h2>{i === 0 ? `${s.name} · ${y}` : y}</h2>
+      <div class="cols">{items.filter((a) => a.data.date.getUTCFullYear() === y).map((a) => <Card a={a} />)}</div>
+    </section>
+  ))}
+</Base>
