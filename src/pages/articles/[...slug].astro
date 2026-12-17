@@ -49,7 +49,6 @@ const groups = d.type === "trade" ? Object.keys(SEGMENTS).map((k) => ({ k, name:
         <ol>{d.sources.map((s) => <li><a href={s.url} rel="noopener">{s.title}</a></li>)}</ol>
       </div>
     )}
-    <p class="ai">Drafted with AI from the sources linked here and checked against them before publishing. Hardware Counter is published by Rundoo.</p>
   </article>
   {d.type === "game" && (
     <script is:inline>
