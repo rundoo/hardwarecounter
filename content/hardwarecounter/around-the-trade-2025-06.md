@@ -72,20 +72,8 @@ links:
     take: "Nonstore retailers grew 8.3% year over year, so check how much of your showroom's lookup and quoting happens online before the customer walks in."
 ---
 
-Government and industry forecasts in June struck a cautious tone. The Home Improvement Research Institute cut its outlook for 2025 growth to 3.4% and builder sentiment fell to 32. Retail sales of building and garden supplies were lower in May than in April.
+In June, the Home Improvement Research Institute lowered its forecast for 2025 growth to 3.4% and builder sentiment dropped to 32. Retail sales of building and garden supplies were down in May compared to April.
 
-Tariffs and a softer housing market were common pressures, and consumers are sensitive to price.
+For independent stores, we think the tricky part is pricing. You’re dealing with tariffs at a time when the housing market is softening and your customers are still sensitive to price.
 
-## What we'd look at in your store
-
-We'd start with the May sales numbers. If you sell both building and garden supplies, we'd compare May to April for each department separately. And given how sensitive customers are to price, we'd look at both how much customers spent and how much product they took home. If you raised prices, you could be up in dollars and down in units.
-
-We'd be careful about reading too much into the drop in builder sentiment. It tells you how builders feel, not whether they're buying less from you. For that we'd look at sales to your regular builder customers.
-
-## Independents are still expanding
-
-Aubuchon is adding two hardware stores in Connecticut and Spahn & Rose is buying Whit Davis Lumber Plus in Arkansas.
-
-On a (way) smaller scale, a hardware family in Dublin showed the practical potential of a small AI project.
-
-And for those of you who run a Garden Center, we like the idea of putting in a display garden because it does a couple things for you. It gives customers a reason to come to the store, and display gardens get shared.
+Aubuchon is adding two hardware stores in Connecticut and Spahn & Rose is buying Whit Davis Lumber Plus in Arkansas. We’ll also look at a small project a Dublin family took on with AI at their hardware store and how Garden Centers are getting customers to come in and share what they see by planting display gardens.

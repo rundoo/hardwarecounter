@@ -67,28 +67,10 @@ links:
     take: "Duncan Lumber reopened part-time four days after a May 22 tornado destroyed two buildings, so check your insurance and have a restart plan for a main building."
 ---
 
-Carter Lumber bought Gaster Lumber and its 3 locations in Savannah, Ga., and US LBM bought Builders Supply Company in Lancaster, S.C., to reach the Charlotte market. In California, Ganahl Lumber agreed to buy Nichols Lumber in Baldwin Park.
+Carter Lumber bought Gaster Lumber’s three locations in Savannah, Ga., and US LBM bought Builders Supply Company in Lancaster, S.C. to get into the Charlotte market. In Baldwin Park, Calif., Ganahl Lumber agreed to buy Nichols Lumber.
 
-Of the 3 deals, the one we’d pay closest attention to as an independent lumberyard owner is US LBM’s. If you sell into Charlotte and you’re keeping tabs on who’s buying yards in your market, how far into South Carolina are you looking?
+For those of you buying Canadian softwood, U.S. Customs (CBP) found that Coastal Forest Products got around the duty rules just weeks after Boise Cascade’s $6.3 million fine.
 
-## U.S. Customs finds Coastal Forest Products circumvented Canadian softwood rules
+Western SPF 2x4 stayed at US$490 per mfbm even as housing starts dropped 2.8% in April to 1.47 million. BlueLinx lost $1.5 million on $731 million in Q1 sales.
 
-U.S. Customs (CBP) determined that Coastal Forest Products circumvented Canadian softwood rules. The determination came weeks after Boise Cascade was fined $6.3 million.
-
-If you buy Canadian softwood, we’d ask your vendor how they verify which duties apply to the lumber you’re buying and what documentation they can show you.
-
-## Western SPF 2x4 prices held steady
-
-Western SPF 2x4 held steady at US$490 per mfbm. Housing starts fell 2.8% in April to 1.47 million.
-
-If you’re trying to decide how much framing lumber to buy, we’d put the April starts number next to what you’re seeing locally. Of the jobs you quoted in April, how many are contractors ready to take delivery on?
-
-## BlueLinx reports a Q1 loss
-
-BlueLinx reported a net loss of $1.5 million on $731 million in Q1 sales. That puts the loss at roughly 0.2% of sales ($1.5 million / $731 million).
-
-## Duncan Lumber reopened 4 days after a tornado
-
-In Tennessee, Duncan Lumber reopened just 4 days after a tornado.
-
-One question we’d put to your staff at the yard: If a tornado hit tonight, what would you need to have in place to be able to take a sale and get lumber out the gate 4 days from now?
+In Tennessee, Duncan Lumber was back open just four days after a tornado!

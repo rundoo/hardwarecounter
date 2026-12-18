@@ -78,20 +78,10 @@ links:
     take: "Mohawk's sales were up only about 1% at $2.79 billion while earnings jumped, so expect makers to protect margin."
 ---
 
-The big paint manufacturers reported third-quarter results in October, and sales were up at both Sherwin-Williams and PPG. Sherwin-Williams grew revenue 7.9% to $6.86 billion and PPG grew organic sales 5%, its seventh quarter in a row of organic sales gains.
+In October, Sherwin-Williams reported $6.86 billion in third-quarter revenue, up 7.9%, and PPG reported 5% organic sales growth, its seventh consecutive quarter of growth. Mohawk earned more on flat sales.
 
-We think the earnings report of particular interest to independent store owners came from Mohawk. Sales were flat and earnings were up, an example of how manufacturers are protecting their margins even when sales aren’t growing.
+Retail sales continued to grow month over month, but inflation hit 3.7% over 12 months. Gasoline prices were up 9.1% in September. Adjusted for inflation, HIRI forecasts a 1.5% decline in home improvement sales this year.
 
-## Retail sales are up, too. How much of that is inflation?
+For independents, we’d pay particular attention to how often you check prices. Hardware Connection reported that hand tools cost stores about 5% more and owners who used to check prices monthly now check weekly.
 
-Retail sales have been up month to month, but inflation was 3.7% over the last 12 months and gasoline prices rose 9.1% in September alone.
-
-For a hardware store owner, we’d put more weight on HIRI’s forecast for the home improvement market. HIRI expects the market to *shrink* 1.5% this year after adjusting for inflation.
-
-## What independents are doing about costs
-
-Independent operators are looking for lower prices and getting more selective about what they buy. Hardware Connection reported that hand tool costs were up about 5%, and store owners who used to check prices once a month are now checking once a week.
-
-We’d add payment terms to the list of things to negotiate when you’re making a purchase for your store. One Florida owner did just that. Even if you can’t get the price down, you may be able to get more time to pay.
-
-Also around the trade, Green Profit covered a garden center tour in Cleveland.
+A Florida owner shared how they negotiated payment terms when buying a store, and Green Profit covered a tour of Cleveland garden centers.

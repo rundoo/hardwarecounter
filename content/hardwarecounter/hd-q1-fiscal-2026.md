@@ -13,9 +13,7 @@ sources:
     url: "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/2026/hd-1q26-transcript.pdf"
 ---
 
-Home Depot grew sales 4.8% to $41.8 billion in Q1 fiscal 2026, but comparable sales grew just 0.6% and U.S. comps grew 0.4%. Customers spent more per sale (up 2.2%) but made fewer purchases (down 1.3% on a comparable basis).
-
-Demand held up for small outdoor projects and repair work, and Pro posted positive comps and outperformed DIY for the quarter. As for the big projects homeowners have been putting off, Bastek said “larger discretionary projects remain under pressure.”
+Home Depot grew sales 4.8% in Q1, but comparable sales (comps) grew just 0.6%. Customers spent more per sale but made fewer purchases, and they were still willing to tackle small outdoor projects and repairs while putting off the big projects.
 
 | Metric | Q1 fiscal 2026 |
 |---|---|
@@ -28,28 +26,22 @@ Demand held up for small outdoor projects and repair work, and Pro posted positi
 | Gross margin | 33.0%, down about 75 basis points |
 | Full-year guidance | Reaffirmed: sales +2.5% to 4.5%, comps flat to +2.0% |
 
-Of Home Depot’s 16 merchandising departments, 9 posted positive comps. The GMS acquisition accounted for the roughly 75 basis point decline in gross margin, and management reaffirmed its full-year gross margin target of 33.1%.
+Weather drove much of the swing in companywide comps from +0.7% in February to +2.0% in March to -0.5% in April. Of Home Depot's 16 merchandising departments, 9 grew comps.
 
-## Which Pros are buying more?
+## What they said about the Pro customer and demand
 
-Mike Rowe, who runs Pro at Home Depot, said “sales to those large Pros working on complex projects are showing stronger growth versus our overall Pro growth.”
+Home Depot grew comps with Pros and did better with them than with DIYers, particularly in power, pipe and fittings, water heaters, fasteners and paint.
 
-That helps explain how Home Depot could see some growth in purchases over $1,000 (up 0.8%) even as homeowners held off on big projects. The $1,000 cutoff tells you how much somebody spent on a given trip, but it doesn’t tell you who spent it or what job it was for.
+Ted Decker attributed customers' reluctance to start big projects to "this uncertainty that's holding them back from taking on large projects." But among Pros already doing that work, Mike Rowe, who heads up Pro, said "sales to those large Pros working on complex projects are showing stronger growth versus our overall Pro growth."
 
-Home Depot called out strength with Pros in power, pipe, fittings, water heaters, fasteners and paint. If you run a trade counter, we’d pay particular attention to that last one.
+## What it means for an independent store
 
-Home Depot said it’s made “significant progress with the Pro who paints.” Alongside Behr and PPC, part of its push to win over painting contractors is better jobsite delivery. We’d ask your painting contractors how often they’re getting paint delivered to the job and who’s delivering it.
+- **Expect more competition for your painting contractors.** Home Depot credited Behr and PPC products and improvements in jobsite delivery for what it called "significant progress with the Pro who paints."
+- **We'd use your local forecast to time spring purchases.** McPhail said the difference between Home Depot's strongest and weakest regions was "almost completely driven by weather or weather compares." When the weather cooperated, customers bought live goods, outdoor power equipment, patio products and grills.
+- We'd stock for repairs, maintenance and replacements. Even with purchases over $1,000 up 0.8%, Bastek said "larger discretionary projects remain under pressure."
 
-## How much of April was weather?
+## What to watch next quarter
 
-Total company comps went from +0.7% in February to +2.0% in March to -0.5% in April. Weather drove much of that swing, and McPhail said the gap between the best and worst performing regions was “almost completely driven by weather or weather compares.”
+Home Depot attributed the roughly 75 basis point decline in gross margin to its GMS acquisition and stuck with its full-year gross margin forecast of 33.1%.
 
-For live goods, outdoor power equipment, patio and grills, we’d put a lot more weight on your local forecast than on Home Depot’s April number when timing your seasonal buys. And if you’re comparing your own April sales to last April’s, pull up last April’s weather too.
-
-## What we’d stock for
-
-We’d favor repair, maintenance and replacement work over a pickup in large discretionary projects. Water heaters are a good example of where you can still do big-ticket business while homeowners put off a bigger job.
-
-Ted Decker said housing turnover remains low and the industry expects little growth in turnover this year. As for what’s keeping homeowners on the sidelines, Decker pointed to “this uncertainty that's holding them back from taking on large projects.”
-
-When Home Depot reports next quarter, we’ll be looking at May and June comps to see if weather alone can explain April’s weakness.
+Decker said housing turnover is still low and the industry expects it to pick up very little this year. We'll be watching May and June comps to see if weather alone explains April's decline.

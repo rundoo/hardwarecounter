@@ -11,34 +11,24 @@ sources:
     url: "https://www.hbsdealer.com/projections-2025-building-materials-ma"
 ---
 
-Curtis Lumber is buying JAY-K Independent Lumber Corp. in New Hartford, New York, and closing its own yard 15 miles south in Waterville, N.Y.
+Curtis Lumber is buying JAY-K Independent Lumber Corp. in New Hartford, N.Y., and plans to close its own lumber yard in Waterville, 15 miles south of New Hartford.
 
-Curtis expects the deal to close on or about Feb. 28, 2025, and the New Hartford yard to open as Curtis Lumber the following Monday. According to Curtis, JAY-K has been in business for 87 years across three generations.
+According to Curtis, three generations have run JAY-K over its 87 years in business. Curtis expects to close the deal around Feb. 28, 2025, and open for business in New Hartford under the Curtis Lumber name the following Monday. It expects to close Waterville on April 1, 2025.
 
-Curtis expects to close Waterville on April 1, 2025. Kylie Holland, executive vice president of Curtis Lumber, called the closure "a strategic decision to consolidate two stores located in close proximity. This will allow us the opportunity to be more efficient with our inventory, fleet, and our staffing."
+Kylie Holland, executive vice president at Curtis, called the Waterville closure "a strategic decision to consolidate two stores located in close proximity. This will allow us the opportunity to be more efficient with our inventory, fleet, and our staffing." Staff in Waterville have the option to work in New Hartford or at another Curtis yard.
 
-Waterville staff will have the option to move to the New Hartford store or another Curtis yard.
+What we find interesting about this deal is that come April, Curtis expects to have the same number of yards it had before it bought JAY-K. If someone buys the yard down the road from you, the yard to keep an eye on may well be one the buyer already owns.
 
-If a neighboring independent sells, we think you should be prepared for exactly this possibility. A buyer may want to buy a yard without adding to its yard count. And as in Waterville, the yard the buyer folds into the other one may be the one it already owns.
-
-## Who's buying in 2025?
-
-A day later, HBSDealer published a report from Brown Gibbons Lang & Company outlining three themes for building materials M&A in 2025:
+A day later, HBSDealer published a report from Brown Gibbons Lang & Company on what to expect from building materials acquisitions in 2025. The report covers windows and doors, flooring, cabinetry and roofing rather than dealers, but we think much of the reasoning applies to lumber yards too.
 
 1. "Strategic buyers are back."
-2. Private equity "is poised to play an increasing role as buyers and sellers," backed by "more than $1 trillion of dry powder."
-3. "Fragmentation will drive consolidation," according to the report, which describes a sector with "many small to mid-sized local and regional players" and "limited scaled providers."
+2. With "more than $1 trillion of dry powder," private equity "is poised to play an increasing role as buyers and sellers,"
+3. "Fragmentation will drive consolidation," given how many of these industries have "many small to mid-sized local and regional players" and "limited scaled providers."
 
-The report covered windows and doors, flooring, cabinetry and roofing. It didn't specifically cover dealers, but we think the same logic applies to LBM.
+## What we'd do as an independent yard
 
-## What we'd do if you're buying, selling or next door
+**If you're buying**, put your own yard up for consideration when deciding which to keep. Compare the frontage, rail access and yard space at each location and where you'll have an easier time finding staff. It'll also be easier to combine the two yards if you have jobs for staff at the one you're keeping.
 
-**If you're buying**, we'd use the Curtis deal as a template. Take each yard you're considering buying and pair it with any yard you already own nearby. If you were going to run both out of one location, which would you keep?
+**If you're selling**, Curtis credits a "friendly and mutually respectful relationship for years" with JAY-K as a reason it expects the transition to go smoothly. We'd much rather spend years getting to know a potential buyer, eg a neighbor, someone in your buying group or a regional dealer, than get introduced by a banker when it's time to sell.
 
-Compare the two on frontage, rail access, yard space and the local labor pool. We'd also look at how easily staff at one yard could get to the other. Consolidating two yards is a whole lot easier if the people who work at the yard you're closing can come work at the one you're keeping.
-
-**If you're considering selling**, one detail in Curtis' note stood out to us. Curtis said it and JAY-K had a "friendly and mutually respectful relationship for years" and credited that relationship with helping smooth the transition.
-
-We think you're in a stronger position if you've spent years talking with the owner of the yard down the road, a peer in your buying group or a regional dealer than if the first time you hear of their interest in your business is when a banker calls.
-
-**If you're next door**, we'd call on local builders while the transition is underway. Between one yard closing and another changing hands, there's enough uncertainty for builders to reconsider who supplies them.
+**If you're the neighbor**, we'd call builders who buy from *either* yard. Even the ones whose yard is staying open have a reason to reconsider where they buy their lumber.

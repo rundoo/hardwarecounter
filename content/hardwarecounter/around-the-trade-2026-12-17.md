@@ -108,24 +108,8 @@ links:
     take: "Click-together vinyl, hybrid and laminate with matching trim, aimed at easy installs. Expect customers to ask for it by name."
 ---
 
-Store owners in Texas and Massachusetts are seeing the same thing on the floor. Just as many customers are coming into the store (in some cases more), but they’re spending less per visit.
+Independent hardware and paint stores reported little sales growth and fewer sales in a new survey, and the cost of the products they buy from vendors continued to go up. Owners in Texas and Massachusetts said just as many customers (if not more) came in, but they spent less per sale.
 
-A new survey of independent hardware and paint stores found that sales growth is losing momentum, stores are completing fewer sales and the cost of merchandise is going up.
+For your store, we’d look at which departments and events are bringing in sales that don’t depend on customers taking on big projects. With builder confidence at its lowest since 2012, repair and remodel work is particularly important for lumber yards and flooring stores.
 
-## Where sales are growing
-
-The gains are coming from categories and events outside the big projects.
-
-If traffic at your store is holding up but sales growth has slowed, we’d look at two numbers alongside your foot traffic: how many visits result in a sale and how much customers spend on average when they do buy. You can have just as many people walking in the door and lose sales on both counts.
-
-We’d also look at how much gross profit you’re making on the categories where sales are growing. With merchandise costs going up, a gain in sales dollars may not amount to much of a gain in gross profit.
-
-## Builder confidence hits its lowest level since 2012
-
-The housing data is weak, with builder confidence now at its lowest level since 2012. For lumberyards and flooring stores, that puts more weight on repair and remodel work.
-
-If you sell to contractors who do both new construction and remodels, we’d look at what they’re buying from you for each type of job. Looking at total sales to a contractor alone won’t tell you how much of a slowdown in new construction you’re making up on remodels.
-
-## At the counter
-
-The political fight over swipe fees continues in Washington. On the cash side, the discontinuation of the penny means stores now have a new rounding rule to follow on cash sales.
+At checkout, the end of the penny changes how you round cash sales, and the fight over what you pay in swipe fees continues in Washington.

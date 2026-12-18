@@ -19,30 +19,16 @@ sources:
     url: "https://tradingeconomics.com/commodity/lumber/news/561491"
 ---
 
-Lumber prices fell 0.4% in June and softwood lumber prices fell 0.7%. Even with June’s drop, lumber prices were up 3.5% over the last three months (March to June) and 5.1% from June 2025. Softwood prices were up 6.1% from June 2025.
+Lumber prices fell 0.4% in June, but they were still up 3.5% from March and 5.1% from June 2025. The producer price index for lumber (WPU081) went from 281.228 in May to 280.234 in June. Softwood lumber (WPU0811) fell a bit more, 0.7% from 284.485 to 282.546, and was up 6.1% year over year.
 
-For those of you quoting framing packages, we’d pay particular attention to how much prices have moved *since you put together the quote*. On a $10,000 framing package, June’s 0.4% move comes out to about $35 (using the unrounded change in the lumber index). Even a move that small can decide whether you keep the margin you quoted.
+On a $10,000 framing package, June’s move in the lumber index works out to about $35. That’s how much margin can swing between when you quote the contractor and when you buy the lumber.
 
-## Housing starts jumped in June, permits fell
+Builders started more homes in June but got permits for fewer. Housing starts (HOUST) jumped from a seasonally adjusted annual rate of 1.182 million in May to 1.439 million in June. Building permits (PERMIT) fell from 1.410 million to 1.374 million, putting the annual rate of approvals 65,000 homes below the rate of starts.
 
-U.S. housing starts went from a seasonally adjusted annual rate of 1.182 million in May to 1.439 million in June. Over the same period, building permits fell from 1.410 million to 1.374 million.
+On June 24, NAHB reported that "U.S. sawmill production fell in the first quarter, the second consecutive quarter of lower output," with full capacity "down 6.0% from a year ago." Softwood prices "rose 6.1% during the quarter but were down 3.8% from a year ago."
 
-That puts permits 65,000 below starts at an annual rate. Permits tell you how much construction was approved and starts tell you how much construction actually began, so we’d be hesitant to count on June’s jump in starts continuing through the summer.
+According to Trading Economics, lumber futures approached an eight-month high on June 22 before slipping back to around $615 per thousand board feet.
 
-## How much more lumber can U.S. mills produce?
+With less capacity at U.S. sawmills, there’s less room to increase production if demand picks up. If you have a big takeoff this summer, we’d ask your vendors about lead times and allocation before you commit to a price.
 
-“U.S. sawmill production fell in the first quarter, the second consecutive quarter of lower output,” NAHB reported June 24. NAHB said full capacity was “down 6.0% from a year ago.”
-
-As for softwood prices in the first quarter, NAHB said they “rose 6.1% during the quarter but were down 3.8% from a year ago.”
-
-More recently, Trading Economics reported that lumber futures eased to near $615 per thousand board feet after approaching an eight-month high on June 22.
-
-Prices have stayed firm through an uneven quarter, and with domestic sawmill capacity shrinking, U.S. mills have less room to absorb an increase in demand. If you’re working on a large summer takeoff, we’d ask your vendor about lead times and whether any of the lumber on your takeoff is on allocation *before* you commit to a price with your contractor.
-
-### A note on the numbers
-
-The producer price index for lumber (WPU081) fell from 281.228 in May to 280.234 in June. The softwood lumber index (WPU0811) fell from 284.485 to 282.546. Here’s how we got the $35 above:
-
-$10,000 × (281.228 − 280.234) / 281.228 ≈ $35
-
-Source: FRED. The lumber indexes, housing starts (HOUST) and building permits (PERMIT) are current as of today and may be revised.
+*Note: FRED may revise the index values shown here.*

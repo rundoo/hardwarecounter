@@ -67,22 +67,8 @@ links:
     take: "LMC now counts more than 430 members and 1,800 locations, so independents weighing a buying group should know how large that network has grown since its 1935 start."
 ---
 
-Kodiak folded Kendell Lumber into Minnesota’s Simonson in January, and Curtis Lumber acquired JAY-K in New Hartford, N.Y. 84 Lumber added a truss plant in Pennsylvania.
+In January, Kodiak combined Minnesota’s Kendell Lumber with Simonson, Curtis Lumber acquired JAY-K in New Hartford, N.Y., and 84 Lumber picked up a truss plant in Pennsylvania. Beacon responded to QXO’s bid of $124.25 per share with a poison pill.
 
-Beacon, meanwhile, took steps to keep from being acquired. The company adopted a poison pill in response to QXO’s bid of $124.25 per share.
+If you own an independent yard, we’d expect more of your competitors to change hands this year. Brown Gibbons Lang expects plenty of acquisitions in building products.
 
-## What we’d watch at your yard
-
-Brown Gibbons Lang projects an active year for mergers and acquisitions in building products. If you run an independent yard, we’d pay as much attention to what the buyers do with the yards they buy as to who’s buying whom.
-
-Take Kendell Lumber. If you competed with Kendell, you now have a pretty good starting point for figuring out what might change for your customers. How does Simonson price a job like the ones you used to quote against Kendell? What does Simonson stock that Kendell didn’t?
-
-And if you sell trusses in Pennsylvania, we’d put 84 Lumber’s new plant on your list of things to watch even if none of the yards you compete with changed hands.
-
-## Canadian lumber tariffs
-
-The U.S. Lumber Coalition and *The Wall Street Journal* were at odds in January over tariffs on Canadian lumber.
-
-## LMC turns 90
-
-LMC, the buying group, marked its 90th anniversary.
+The U.S. Lumber Coalition sparred with the Wall Street Journal over tariffs on Canadian lumber, and buying group LMC turned 90!

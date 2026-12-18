@@ -78,26 +78,10 @@ links:
     take: "The regional meetings add a full Education Day on CRM, lead conversion and profit strategy, plus a vendor fair with more than 25 suppliers."
 ---
 
-Ace posted record first quarter revenue of $2.5 billion, with same-store sales up 4.9%. But May brought mixed news for independent hardware stores. April was the seventh consecutive month of growth in retail sales overall, and sales at building and garden supply stores were down 2.74% from a year ago.
+Ace set a first-quarter revenue record at $2.5 billion, and sales at stores open in both quarters grew 4.9% year over year. AkzoNobel turned down a joint bid from Nippon Paint Group and Sherwin-Williams.
 
-## How fast are independents growing?
+For independents, one distinction stood out to us in the 2025 home improvement numbers: **did you add locations?** The large independents that did grew faster than those that didn't. As a group, large independents grew about 1.7% compared with 3.2% for The Home Depot and 3.1% for Lowe's.
 
-A review of 2025 results found that large independent home improvement companies grew about 1.7%, behind both The Home Depot (3.2%) and Lowe’s (3.1%). Among independents, dealers who added locations grew faster than those who didn’t.
+April was the seventh month in a row that retail sales grew, though building and garden supply stores saw sales fall 2.74% year over year.
 
-If you’re comparing your own store’s growth to these numbers, we’d pay particular attention to **which stores you’re counting**. If you didn’t add a location in 2025, you’re comparing your growth to 1.7% for a group that includes dealers who did. We’d love to know how much sales grew at the stores those dealers already owned.
-
-That’s what makes Ace’s 4.9% particularly interesting to us. It tells you how much more Ace stores sold in the first quarter even after you take new stores out of the comparison.
-
-## Aubuchon to buy seven Arkansas stores
-
-Aubuchon agreed to purchase seven F.L. Davis Ace stores in Arkansas and plans to co-own an eighth.
-
-Elsewhere in the trade, Diamond Vogel sold select architectural paint stores and Spahn & Rose Lumber named a new CEO.
-
-## AkzoNobel rejects joint proposal
-
-AkzoNobel rejected a joint proposal from Nippon Paint Group and Sherwin-Williams. We don’t know the terms of the proposal, so we can’t say what it would have meant for independent stores that sell paint.
-
-## Retailers’ Choice
-
-Independent retailers selected the 2026 Retailers’ Choice winners.
+In Arkansas, Aubuchon agreed to buy seven F.L. Davis Ace stores and share ownership of an eighth. Diamond Vogel sold some of its architectural paint stores, Spahn & Rose Lumber picked a new CEO and independent retailers chose the 2026 Retailers' Choice winners.

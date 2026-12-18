@@ -67,22 +67,6 @@ links:
     take: "Former US LBM western division president Sam Dawson is opening Shasta Building Supply in Redding, so Northern California yards should expect an experienced new local competitor."
 ---
 
-The big news in August was duties. Commerce finalized the countervailing duty at 14.63%, and that’s *on top of* the 20.56% anti-dumping duty, so the two add up to 35.19%.
+In August, Commerce set the final countervailing duty at 14.63% in addition to the 20.56% anti-dumping duty. If you stock Western SPF 2x4s, the price to replenish your inventory was $533 per thousand board feet, 60% above last August’s price.
 
-Western SPF 2x4s were at $533 per thousand board feet, up 60% from a year ago.
-
-If you have outstanding quotes on Western SPF 2x4s, we’d start with the ones where you still need to buy the lumber. What would you pay your vendor for it today, and how much margin does that leave you at the price you quoted?
-
-## Lowe’s agrees to buy Foundation Building Materials for $8.8 billion
-
-Lowe’s agreed to buy Foundation Building Materials (FBM) for $8.8 billion. MacArthur acquired Sprenger Midwest Wholesale.
-
-If you compete with both Lowe’s and FBM, we’d be curious how often you quote the same jobs as both of them. That’s where we’d look first to gauge how much the deal could change who you’re bidding against if it closes.
-
-## 84 Lumber announces 84 Vertical
-
-84 Lumber announced the rollout of its component program, 84 Vertical. If you compete with 84 Lumber on materials, we’d ask your builders which components they’d like you to quote along with the lumber.
-
-## A new name in Redding
-
-Former Meek’s leaders announced a new company in Redding, Shasta Building Supply.
+Lowe’s agreed to pay $8.8 billion for Foundation Building Materials, MacArthur acquired Sprenger Midwest Wholesale, 84 Lumber introduced its 84 Vertical component program and former Meek’s leaders announced Shasta Building Supply in Redding.

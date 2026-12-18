@@ -9,36 +9,24 @@ sources:
     url: "https://www.fool.com/earnings/call-transcripts/2025/05/21/lowes-low-q1-2025-earnings-call-transcript/"
 ---
 
-Lowe’s reported $20.9 billion in sales for the first quarter of 2025 on May 21, with comparable sales down 1.7%. CEO Marvin Ellison attributed the results to “a slower start to spring versus last year, with exceptionally unfavorable weather across much of the country in February.”
+Lowe's did $20.9 billion in sales in the first quarter of 2025, down 1.7% on a comparable store basis. In reporting results May 21, CEO Marvin Ellison attributed the decline in part to "a slower start to spring versus last year, with exceptionally unfavorable weather across much of the country in February."
 
-How much spring business does Lowe’s think it’ll make up later in the season? The company’s CFO said to expect “approximately $400 million in spring demand shifting into Q2, where we are cycling particularly poor weather.”
+How much of that business does Lowe's expect to get back? The CFO said to expect "approximately $400 million in spring demand shifting into Q2, where we are cycling particularly poor weather."
 
-So if you had a lousy February and March at your garden center, you had some company. And we think the most useful part of Lowe’s quarterly update for independent stores was the detail executives shared on how they went after that business once spring finally came around.
+## What they said about spring
 
-## Five bags of mulch for $10
+Once the weather improved, Ellison said, "customers appreciated our spacious garden centers." Among the products Lowe's said it had in stock were Scotts fertilizer, Miracle-Gro soils and Toro lawn mowers.
 
-During Spring Fest, Lowe’s offered MyLowe’s Rewards members deals “every two weeks on lawn and garden products, patio furniture, outdoor power equipment, and more” along with members-only doorbusters.
+During Spring Fest, MyLowe's Rewards members got access to exclusive doorbusters and deals "every two weeks on lawn and garden products, patio furniture, outdoor power equipment, and more," including a new promotion in early April called Mulch Madness. Lowe's offered five bags of mulch for $10, plus bonus points for members.
 
-New this year was Mulch Madness. In early April, Lowe’s offered five bags of mulch for $10, with bonus points for MyLowe’s Rewards members.
+We were particularly interested in how Lowe's got all that mulch to customers. Executives said the event historically "would take a valuable flatbed distribution capacity." This year Lowe's had gig drivers handle some of the mulch deliveries, freeing up its flatbeds.
 
-The interesting part to us was how Lowe’s got all that mulch to customers. Executives said that in the past, mulch deliveries “would take a valuable flatbed distribution capacity.” This year, Lowe’s shifted some of those deliveries to its network of gig drivers, freeing up room on the flatbeds.
+## What it means for an independent garden center
 
-## What we’d do before next spring
+- **Plan for a busy May.** If you had a lousy February and March, you have some company. We wouldn't cut back on May staffing or inventory based on a slow start to spring, especially given how much business Lowe's expects to make up in the second quarter.
+- At $2 a bag, **mulch was a promotion**. Before next spring, decide whether you'll match Lowe's for the event, put together a bundle of your own or sit this one out.
+- If you deliver mulch, soil or stone, we'd put how and when customers can get it delivered right alongside the offer.
+- **Give your loyalty members a reason to check their email.** Even if you have just one store, you can keep pace with Lowe's Spring Fest calendar by emailing members one offer every two weeks.
+- **Show customers what grows well locally.** Lowe's made a point of naming the national brands it had in stock. We'd give that same attention to the quality of your plants and why you picked them for your area.
 
-1. **Plan for a busy May, too.** The weather that hurt independent garden centers in February and March hurt the big boxes, too. We won’t know until Lowe’s reports again how much of that $400 million in demand actually moved into the later weeks of spring. But we’d look at how much inventory you’ll have on hand and who you’ll have on staff in May with as much care as you give April.
-
-2. **Decide whether you want to compete on mulch.** Five bags for $10 was a promotion, not Lowe’s everyday shelf price. We’d decide before next spring whether you want to match it for an event of your own, bundle mulch with plants and soil, or stay out of the mulch price battle altogether.
-
-   Either way, if you deliver mulch, soil or stone, put the delivery details where customers will see them as they’re deciding what to buy. How much will it cost and when can they get it?
-
-3. **Borrow the Spring Fest schedule.** Lowe’s tied a lot of its spring promotions to MyLowe’s Rewards. Even if you have a single store, you can do a pretty good version of this by emailing your regular customers every two weeks through spring with one clear offer per email.
-
-## Where we think independents have the advantage
-
-Ellison said that as the weather returned to normal, “customers appreciated our spacious garden centers.”
-
-We wouldn’t discount the appeal of a Lowe’s garden center. But much of what Lowe’s highlighted in lawn and garden was national brands: Scotts fertilizer, Miracle-Gro soils and Toro lawn mowers.
-
-We’d put as much thought into what you tell customers about your plants as you do into advertising your mulch price. Which plants did you pick out specifically because they do well in your area? What would you plant alongside them and how would you care for them once you got them home?
-
-If all a customer wants is five bags of mulch, $10 is tough to beat. If they’re planting a whole garden, we like the chances of an independent with great plants, advice on what’ll grow in their yard and a care plan they can take home.
+A customer who comes in for the mulch may also want help figuring out what to plant and how to take care of it. That's where we think you have an advantage over Lowe's.

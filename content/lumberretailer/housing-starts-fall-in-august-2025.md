@@ -9,31 +9,24 @@ sources:
     url: "https://www.hbsdealer.com/housing-starts-tumbled-august"
 ---
 
-Privately owned housing starts fell 8.5% in August to a seasonally adjusted annual rate of 1,307,000, down from a revised 1,429,000 in July and 6% below August 2024. HBSDealer reported the figures Sept. 17 using data from the U.S. Census Bureau and HUD.
+Housing starts fell 8.5 percent in August, from a revised annual rate of 1,429,000 in July to 1,307,000. That puts starts 6 percent below August 2024. The figures for privately owned housing are seasonally adjusted and come from the U.S. Census Bureau and HUD, as reported by HBSDealer on Sept. 17.
 
-Single-family starts fell 7% from a revised annual rate of 957,000 in July to 890,000 in August. That’s the lowest single-family output since July 2024, according to Federal Reserve Bank of St. Louis data cited by HBSDealer.
+**Single-family starts hit a 13-month low**, down 7 percent from a revised 957,000 in July to 890,000 in August. HBSDealer looked back at Federal Reserve Bank of St. Louis data and found that the last time single-family starts were this low was July 2024. For total starts, you only have to go back to May 2025 (1,256,000) and then to November 2024 (1,294,000).
 
-Total starts were the lowest since May 2025 (1,256,000). Before May, the last time starts came in below August’s figure was November 2024 (1,294,000).
+Depending on where you are in the country, you may have seen quite the opposite in August. Starts jumped in the Northeast compared to July, the West saw mostly gains and the South saw a steep drop.
 
-Where you run a yard makes a pretty big difference here. Starts surged month over month in the Northeast, the numbers were mostly positive in the West and starts fell sharply in the South.
+NAHB chairman Buddy Hughes said, "Housing affordability is hurting buyer traffic for builders, and as a result builders have slowed single-family home construction." Hughes added that as mortgage rates edged down, builders surveyed by NAHB grew more optimistic about the market ahead.
 
-## What we’d track at an independent yard
+NAHB chief economist Robert Dietz said he expected the Fed to resume cutting rates that day. He said the cuts would bring down the cost of borrowing for construction and land development and indirectly help the mortgage market.
 
-If you run a framing yard or a trim yard, single-family starts are one of the key numbers to watch. Each single-family start represents a potential lumber package, a truss order and, in the months that follow, door and window orders.
+## What it means for an independent yard
 
-We’d track the **three-month average of single-family starts in your county** and use local permit data if your county publishes it. A single month’s number is noisy (July’s estimate got revised in this very report!) and if starts in your county are flat, we’d put a lot less weight on that 8.5% national decline.
+If you sell framing lumber and trim, we think **single-family starts are the number to watch most closely**. For each home a builder starts, over the next few months they’ll need a lumber package, then trusses, doors and windows.
 
-We’d also use the report to decide which of your builder customers to call and what to ask them about.
+We wouldn’t change much at your yard based on August alone. Starts bounce around from month to month and even the July figures changed with this report.
 
-1. **Production builders:** We’d call and ask how many homes they plan to start this fall and whether that’s changed since you last spoke.
-2. If you sell mostly to custom builders or remodelers, we’d keep a closer eye on affordability and mortgage rates. NAHB Chairman Buddy Hughes tied the slowdown in single-family starts directly to what builders are seeing from buyers:
+We’d track the three-month average of single-family starts in your county, using local permit data if your county publishes it. If starts in your county are flat, we wouldn’t worry about the 8.5 percent drop nationally.
 
-   “Housing affordability is hurting buyer traffic for builders, and as a result builders have slowed single-family home construction.”
+Who buys lumber from you matters here, too. If a good chunk of your volume comes from production builders, ask them how many homes they plan to start this fall. If you sell mostly to custom builders and remodelers, we’d keep an eye on mortgage rates and affordability given what Hughes said about buyer traffic.
 
-## What a Fed rate cut could mean for your builders
-
-Mortgage rates had come down modestly, and builders responding to NAHB’s survey reported higher expectations for the market ahead.
-
-For your yard, we think the biggest reason to pay attention to the Fed rate cuts expected Sept. 17 was what they’d do to the rates your builders pay on construction loans. NAHB Chief Economist Robert Dietz said Fed cuts would help the mortgage market indirectly and would lower rates on both building loans and land development loans.
-
-A lower rate on a land development loan today could mean more starts next year. We’d keep in touch with those builders even if they’ve cut back their plans for this fall.
+For your yard, we think the biggest benefit of a Fed rate cut would come through construction and land development loans. Keep in touch with those builders even if they’re slowing down this fall. A lower rate on a land development loan may be enough for a builder to start a few more homes next year.

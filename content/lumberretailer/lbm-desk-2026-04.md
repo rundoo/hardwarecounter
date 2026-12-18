@@ -67,24 +67,10 @@ links:
     take: "Single-family permits for January 2026 came to 62,034, down 15.2% from January 2025."
 ---
 
-QXO completed its roughly $2.25 billion purchase of Kodiak and just weeks later announced a $17 billion deal to buy TopBuild. If the TopBuild deal closes, QXO will have about 1,150 locations.
+QXO bought Kodiak for ~$2.25 billion and a few weeks later announced plans to buy TopBuild for $17 billion. If that deal closes, QXO will have ~1,150 locations.
 
-Mead Lumber bought OHC Supply of Guthrie, Okla., bringing Mead to 56 locations, and Forge & Build added Michigan’s White Creek Lumber & Hardware.
+Closer to home, Mead Lumber now has 56 locations with its purchase of OHC Supply in Guthrie, Okla., and Forge & Build bought Michigan’s White Creek Lumber & Hardware.
 
-## What changes for your lumberyard?
+If you buy Canadian softwood, Commerce has proposed a reduction in the total effective duty rate from 45.16% to 34.83%. Housing starts reached 1,502,000 in March, but Builders FirstSource reported a $47.4 million net loss for Q1.
 
-We’d start with which of those locations you compete with for the same jobs. If you’re in Guthrie, we’d pay more attention to what Mead does with OHC Supply than to how many locations QXO might end up with nationally.
-
-We’d also keep an eye on the prices you’re quoting contractors for Canadian softwood. The Commerce Department proposed cutting the total effective duty rate on Canadian softwood from 45.16% to 34.83%.
-
-That’s a drop of **10.33 percentage points** (45.16% less 34.83%), but it’s still a proposal. We wouldn’t lower a quote today on the assumption that you’ll pay less to replace the lumber you sell.
-
-## Housing starts and earnings
-
-March housing starts came in at 1,502,000. Builders FirstSource reported a net loss of $47.4 million for the first quarter.
-
-For a read on demand at your yard, we’d look at how many of the jobs you quoted earlier in the year your contractors are now buying lumber for.
-
-## Lacey Act enforcement
-
-Boise Cascade was fined $6.382 million for Lacey Act violations.
+Boise Cascade faces a $6.382 million fine for violating the Lacey Act.

@@ -78,24 +78,10 @@ links:
     take: "The Conference Board's expectations index hit a 12-year low, so plan April and May inventory buys with some caution."
 ---
 
-Tariffs were the big story in March. On March 12, a 25% tariff went into effect on steel and a 25% tariff on aluminum. Do it Best called price increases in the affected categories “unavoidable.”
+On March 12, the 25 percent tariffs on steel and aluminum went into effect. If you sell products in the affected categories, Do it Best says you can’t avoid raising prices.
 
-For independent hardware stores, we’d start with the products you’ve already quoted to contractors but haven’t yet bought from your vendor. If your cost goes up and you honor the quote, how much margin do you have left on the sale?
+Builders figure tariffs will add $9,200 to the cost of a home. Builder confidence fell to 39 and consumers’ expectations for the future were the lowest in 12 years, though retail sales were up a bit year over year.
 
-## Tariffs add $9,200 to the cost of a home
+In Orlando, Do it Best and True Value put on a Spring Market together for the first time. LMC celebrated its 90th anniversary in Phoenix and Diamond Vogel formed a business unit for Old Masters and Van Sickle.
 
-Builders put the added cost of tariffs at $9,200 per home. Builder confidence slipped to 39 and consumer expectations hit a 12-year low. Retail sales, meanwhile, were up modestly year over year.
-
-If you sell to builders, we’d ask them which jobs they still expect to start and when, particularly if you’re planning to buy inventory for those jobs.
-
-## Around the trade
-
-Do it Best and True Value held their first joint Spring Market in Orlando, and LMC celebrated 90 years in Phoenix.
-
-Diamond Vogel set up a new unit for its Old Masters and Van Sickle brands.
-
-## In the garden center
-
-The Southern Plains saw drought and dust storms in March.
-
-Garden centers heard they still lead on both plant quality and staff knowledge. If you’re in the Southern Plains, we’d put that staff knowledge to work helping customers decide what to plant in a drought and what they’d be better off waiting to plant.
+The Southern Plains saw both drought and dust storms. For Garden Centers, some encouraging news: you still have the edge on plant quality and how much your staff knows.

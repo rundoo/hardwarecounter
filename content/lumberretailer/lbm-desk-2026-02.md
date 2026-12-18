@@ -67,31 +67,10 @@ links:
     take: "Wausau Supply's Chicopee, Ma. drop-and-hook center will serve dealers in six New England states with Diamond Kote and ChamClad, so Northeast yards gain a new siding source."
 ---
 
-QXO announced a deal to buy Kodiak Building Partners for $2.25 billion, and the Supreme Court ruled 6-3 that the president can’t use the International Emergency Economic Powers Act (IEEPA) to impose tariffs. Whether you’ll get a refund on tariffs you paid under IEEPA is still up in the air.
+QXO agreed to buy Kodiak Building Partners for $2.25 billion. Kodiak did about $2.4 billion in revenue in 2025.
 
-## QXO buys Kodiak Building Partners
+On a smaller scale, SBSI bought Montgomery, Ala.’s Alpha Lumber and Sticks & Stuff bought Vermont’s Wheeler Building Materials. Wausau Supply opened a distribution center in Chicopee, Mass., to serve New England while Do it Best took steps to consolidate distribution centers.
 
-For a sense of the size of the business QXO is buying, Kodiak did about $2.4 billion in revenue in 2025. So at $2.25 billion, QXO is paying a little less than a year’s worth of Kodiak’s sales.
+Builders FirstSource’s 2025 net sales fell 7.4% to $15.2 billion and builder confidence dipped to 36.
 
-Two smaller lumber yard purchases we’re following at Lumber Retailer:
-
-- SBSI bought Alpha Lumber in Montgomery, Ala.
-- Sticks & Stuff bought Wheeler Building Materials in Vermont.
-
-If you compete with one of these yards, we’d be curious to hear what, if anything, changes on the quotes you’re bidding against them.
-
-## Distribution in New England
-
-Wausau Supply opened a New England distribution center in Chicopee, Mass., and Do it Best made a move to consolidate distribution centers.
-
-If you buy from Wausau Supply in New England, we’d ask which products you can now get out of Chicopee and how often a truck will be coming your way. If you buy from Do it Best, we’d ask whether your deliveries will be coming from a different distribution center and, if so, whether that changes when you need to get your PO in.
-
-## Builders FirstSource sales down 7.4%
-
-The market is weak. Builders FirstSource reported $15.2 billion in net sales for the full year 2025, down 7.4%, and builder confidence came in at 36.
-
-If your sales were down in 2025 and you’re trying to figure out how much of that was the market, we’d start by comparing notes with the builders you sell to. How much less did they buy last year, and how much less did they buy *from you*?
-
-## The Supreme Court strikes down IEEPA tariffs
-
-The distinction we’d make here is between tariffs you paid directly and tariffs your vendor paid and passed along to you in the price of a product. Refunds are still unsettled, and if your vendor paid the tariff, there’s an additional question we’d ask them now: If you get a refund, will you credit us for what we paid?
+The Supreme Court ruled 6-3 that IEEPA doesn’t authorize the tariffs. If you paid them, whether you’ll get your money back is still an open question.

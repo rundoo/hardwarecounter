@@ -9,20 +9,27 @@ sources:
     url: "https://www.greenprofit.com/Article?articleid=27342"
 ---
 
-Of the 14,000 gardeners in the U.S. and Canada who responded to Proven Winners’ 2025 Perennial Survey, **81% said they bought perennials from an independent garden center in 2024**.
+Of the 14,000 gardeners Proven Winners surveyed in the U.S. and Canada for its 2025 Perennial Survey, 81% bought perennials from an independent garden center in 2024. And nearly half said they buy perennials in September or October!
 
-Ellen C. Wells shared the findings in *Green Profit*, writing, “Independent garden centers continue to dominate the market with 81% of respondents reporting they purchased perennials from an IGC in 2024.”
+## What the survey found
 
-We were particularly interested in how often those gardeners buy perennials. 64% said they buy them multiple times a year, and while 89% said they buy in April, May and June, **nearly half buy in September or October**.
+Here’s some of what Ellen C. Wells of Green Profit reported:
 
-## What we’d do with this at an independent garden center
+- **Where gardeners shop:** "Independent garden centers continue to dominate the market with 81% of respondents reporting they purchased perennials from an IGC in 2024."
+- 64% buy perennials more than once a year.
+- **When:** 89% buy in April, May and June and nearly half in September or October.
+- **Color:** 86% take the color of the flowers or foliage into account when deciding what to buy. Purple came in first at 42%.
+- Echinacea, salvia and hosta topped the list of favorite perennials.
+- 73% count on a local nursery or garden center to tell them about new perennials.
 
-1. **Give perennials a second season in the fall.** We’d put together a fall perennial display with signs telling customers when to plant, and when the new stock comes in, send a reminder to customers who’ve bought perennials from you before. Nearly half is a lot of gardeners who might come back in September or October!
+## What it means for an independent garden center
 
-2. Group perennials by color within your light and height groupings. 86% of respondents said they consider flower or foliage color when choosing a perennial. Purple was the favorite at 42%, so we’d give it some prime space.
+We’d start with the fall. Given how many gardeners buy perennials in September or October, we think it’s worth planning for a second season. Put together a fall perennial display and include signs telling customers when to plant.
 
-3. **Tell customers what’s new each month.** 73% of respondents said they rely on their local nursery or garden center for information on new perennials. We’d use tags and signs to point out what’s new while customers are at the store, but you can also give those repeat perennial buyers a reason to come back by showing them what came in this month via email and social posts.
+A few other things we’d do:
 
-As for what to stock, the top three favorites were **Echinacea, Salvia and Hosta**. We’d stock these three deep and give customers a broad choice of colors and varieties within each.
+- **Group perennials by color** in addition to height and light requirements. If purple is also the best seller at your store, give it the best spot in the display.
+- Carry a broad selection of varieties and colors of echinacea, salvia and hosta.
+- **Tell customers what’s new each month** on plant tags and signs in the store, in your emails and on social media. And given that 64% buy more than once a year, offer to let customers know when your next shipment of perennials comes in.
 
-One caveat before you write your next purchase order: Proven Winners is a plant brand and conducted the survey, so the respondents may skew toward gardeners who are already familiar with Proven Winners. We’d check the numbers against your own sales data, particularly how many of your perennial customers came back in September or October and which colors they bought.
+One caveat: Proven Winners is a plant brand, so the gardeners who took its survey may be more familiar with its brands than your customers are. We’d compare the results with your own sales, particularly how much perennial business you do in September and October.

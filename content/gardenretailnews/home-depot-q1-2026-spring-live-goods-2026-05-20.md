@@ -9,39 +9,25 @@ sources:
     url: "https://www.fool.com/earnings/call-transcripts/2026/05/19/home-depot-hd-q1-2026-earnings-transcript/"
 ---
 
-Home Depot called out live goods as one of the categories it was particularly pleased with during Spring Black Friday. For the quarter, indoor garden was among the 9 of 16 merchandising departments that posted positive comparable sales. Outdoor garden didn’t make the list.
+Home Depot’s sales grew 4.8% to $41.8 billion in the first quarter of 2026, the company reported May 19. Comparable sales grew 0.6%, with indoor garden among the departments that posted a gain.
 
-Home Depot reported first quarter 2026 sales of $41.8 billion on May 19, up 4.8%. Comparable sales were up 0.6%.
+William Bastek, Executive Vice President of Merchandising, said the results were "in line with our expectations and where we experienced favorable weather, we had great engagement in spring-related projects."
 
-William Bastek, Executive Vice President of Merchandising, said results were “in line with our expectations and where we experienced favorable weather, we had great engagement in spring-related projects.”
+## What they said about garden
 
-## What did Home Depot say about live goods?
+- **Indoor vs. outdoor garden.** Home Depot reported that "9 of our 16 merchandising departments posted positive comps," including indoor garden. Outdoor garden didn’t make the list for the quarter.
+- **Spring promotions.** On the results of Home Depot’s annual Spring Black Friday and Spring Gift Center events, Bastek said "we are pleased with the results we saw, particularly in categories like power tools, outdoor power equipment, live goods and patio."
+- **Power equipment.** Portable power and outdoor power equipment led the way as Home Depot’s power categories "posted a first quarter record for sales," and the company said demand for cordless outdoor power equipment "has never been stronger."
+- Looking ahead to Q2, Bastek said, "Our live goods look incredible," and said Home Depot was ready to help customers with "all of their outdoor projects and outdoor living needs."
 
-Discussing Home Depot’s annual Spring Black Friday and Spring Gift Center events, Bastek said “we are pleased with the results we saw, particularly in categories like power tools, outdoor power equipment, live goods and patio.”
+On a comparable basis, the average ticket was up 2.2% and the number of transactions was down 1.3%. Pro did better than DIY, and Home Depot said customers continued to hold back on larger discretionary projects.
 
-We’d make a distinction here between how live goods did during a spring promotion and how the whole outdoor garden department did for the quarter. Home Depot had good things to say about the former, but outdoor garden was absent when the company listed the departments with positive comps.
+## What it means for an independent garden center
 
-Looking ahead, Bastek said, “Our live goods look incredible,” and that Home Depot was ready for customers to come in for “all of their outdoor projects and outdoor living needs.” Home Depot reaffirmed its full-year outlook.
+- **Put Spring Black Friday on your calendar.** Home Depot runs it every year and live goods are part of the promotion, so we’d check the dates before scheduling your own spring promotions. You may find you’re planning to promote the same product at the same time as Home Depot at a price you can’t match.
+- **Pull up the weather alongside last year’s sales.** If you had a stretch of cold, rainy weather, odds are your local Home Depot did too. Even Home Depot qualified its comments on how eager customers were to get going on spring projects by how nice it was outside.
+- In your POS, look at both **how many sales you made and how much customers spent per sale**. At Home Depot, customers made fewer trips but spent more per trip.
+- **Expect more price shopping on tools than on plants.** Power was the business that set a sales record. We’d keep that in mind if you sell hand tools, battery-powered tools or mowers.
+- **Give customers a reason to buy their plants from you.** Live goods shared the spotlight with power tools, outdoor power equipment and patio. If your staff can tell a customer which hydrangea will make it through a Zone 5 winter, we think that’s tough to compete with on the strength of a spring promotion alone.
 
-## Where we’d expect the most price comparison
-
-If you run a Garden Center, Home Depot’s Spring Black Friday dates may overlap with your own spring promotions, and some of those deals may be pretty tough to match.
-
-Of the categories that overlap with what you sell, the one Home Depot was loudest about was outdoor power. Home Depot said its power categories “posted a first quarter record for sales” with portable power and outdoor power equipment leading the way. The company said demand for cordless outdoor power equipment “has never been stronger.”
-
-If you sell hand tools, battery tools or mowers, we’d expect customers to do more price comparison on those than on your plants.
-
-Take a hydrangea. Will this particular hydrangea make it through the winter in Zone 5? If you have a staff member who knows the answer, we think that’s a pretty big advantage a Spring Black Friday deal can’t replicate.
-
-## Fewer trips, larger tickets
-
-Home Depot’s comparable sales were up 0.6%, but customers actually made fewer trips. We’d pull the same two numbers from your POS for the quarter:
-
-- **Average ticket** was up 2.2% at Home Depot on a comparable basis.
-- **Number of sales** was down 1.3% on the same basis.
-
-Home Depot also reported that larger discretionary projects were still under pressure and that its Pro customers outperformed DIY customers.
-
-For Garden Centers in particular, we’d look at the weather alongside those year-over-year numbers. Bastek tied strong engagement in spring projects to the parts of the country that got favorable weather. If you had a wet or cold stretch during your spring promotion, chances are the big box down the road did too.
-
-When you pull up last spring’s sales to see how you did, we’d pull up last spring’s weather too.
+Home Depot left its outlook for the full year unchanged.

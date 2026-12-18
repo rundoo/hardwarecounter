@@ -13,9 +13,7 @@ sources:
     url: "https://www.fool.com/earnings/call-transcripts/2025/05/21/lowes-low-q1-2025-earnings-call-transcript/"
 ---
 
-Lowe’s comparable sales fell 1.7% in the first quarter of fiscal 2025 as a cold, late spring kept customers out of stores. Management estimates about $400 million of spring sales moved from Q1 into Q2, and Lowe’s stuck with its full-year outlook.
-
-For independent hardware stores, we think the $400 million is the most interesting number in the quarter. If you’ve had a slow start to spring, some of that demand may be delayed rather than lost, and you could have a stronger June than you’d otherwise expect.
+Lowe's comparable sales fell 1.7% in Q1 fiscal 2025. Management attributed about $400 million of the shortfall to a cold spring that delayed purchases until Q2. Pro sales grew in the mid-single digits, but tariffs got the most attention on the earnings call.
 
 | Metric | Q1 fiscal 2025 |
 |---|---|
@@ -28,32 +26,19 @@ For independent hardware stores, we think the $400 million is the most interesti
 | Diluted EPS | $2.92 (vs. $3.06) |
 | Full-year guidance | Affirmed: sales $83.5 to $84.5 billion, comps flat to +1% |
 
-## Fewer trips, larger purchases
+## What Lowe's said about Pro customers
 
-Comparable transactions fell 3.8%, but customers spent 2.1% more per trip on average. Pro customers and appliances drove the increase in average ticket.
+Management took the growth in Pro sales as a vote of confidence: "Although pros may be a bit cautious right now, our ability to deliver mid-single-digit growth in pro sales comp in Q1 is a reflection that our strategy is working."
 
-If you’re seeing the same thing at your store, we’d look at what customers tend to buy together and try bundling those products or putting the add-ons at the counter.
+Lowe's revamped its loyalty program so contractors now "earn points from day one," under the MyLowe's Pro Rewards name. Management also sees the proposed acquisition of Artisan Design Group as a way to win a bigger share of contractors' spending.
 
-## Contractors are cautious and still buying
+## What it means for an independent store
 
-Lowe’s continued to grow Pro sales even as management described contractors as a bit hesitant about spending. From the earnings call:
+- **Give spring through June.** If you got off to a slow start too, we'd wait to see how much of that business comes your way in June before writing it off.
+- **Don't count on Lowe's to raise prices when costs go up.** Ellison said Lowe's will be "really price competitive in the home improvement channel like we always are," adding "We're not in the habit of donating market share to the competition." We'd expect Lowe's to keep prices low on key products. Lowe's sources about 60% of its purchases from the U.S. and 20% from China.
+- **Customers bought more per trip** but made 3.8% fewer trips. Pro and appliance sales helped lift the average ticket 2.1%. We'd bundle products customers buy together and put add-ons at checkout.
+- Contractors are still spending, so keep the products they buy over and over for repairs and maintenance in stock.
 
-> "Although pros may be a bit cautious right now, our ability to deliver mid-single-digit growth in pro sales comp in Q1 is a reflection that our strategy is working."
+## What to watch next quarter
 
-Lowe’s relaunched its loyalty program as MyLowe’s Pro Rewards, and Pros now "earn points from day one," according to the company. Lowe’s is also looking to get more of what Pros spend through its planned purchase of Artisan Design Group, which targets new-home builders.
-
-For independent stores, we’d pay particular attention to the repair and maintenance products your contractors buy over and over again. They’re still buying those products, and we’d make sure you have them on hand when they come back for more.
-
-## How much of the tariff cost will show up on the shelf?
-
-Tariffs took up much of the earnings call. Lowe’s said on the call that it sources about 60% of its products from the U.S. and 20% from China.
-
-Ellison said Lowe’s intends to stay "really price competitive in the home improvement channel like we always are," and put a pretty fine point on how much ground he’s willing to give up on price:
-
-> "We're not in the habit of donating market share to the competition."
-
-Even as costs go up, we’d expect sharp competition on shelf prices for key products. We’ll be watching which prices Lowe’s changes first in response to tariffs.
-
-## What to watch in Q2
-
-Lowe’s expects to pick up those delayed spring sales in Q2, and last year’s poor weather gives it an easier comparison. We’ll also be watching for the close of the Artisan Design Group deal and what it means for Lowe’s business with new-home builders.
+Lowe's expects to pick up those delayed spring sales in Q2, and bad weather last year makes for an easier comparison. We'll be watching for the first signs of tariffs in shelf prices and for Lowe's to close the Artisan Design Group acquisition, aimed at winning business from new-home builders.

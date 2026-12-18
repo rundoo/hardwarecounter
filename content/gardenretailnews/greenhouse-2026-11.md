@@ -49,23 +49,8 @@ links:
     take: "Jennifer Polanz on the Pollinator Partnership's Pollinator Steward Certification and a habitat project she keeps putting off."
 ---
 
-The BFG Supply saga came to an end in November when Griffin Greenhouse Supplies closed on its $27.4 million purchase of BFG’s assets, including five facilities.
+In November, Griffin Greenhouse Supplies closed on $27.4 million in BFG Supply assets, including five facilities.
 
-If you bought from BFG, we’d start by asking Griffin which of those five facilities will serve your Garden Center and what, if anything, will change about how you buy.
+YipitData’s summer recap suggests Amazon gained market share at the expense of big box stores. The Floral Marketing Fund found houseplant owners have more plants but buy them less frequently.
 
-## Houseplant owners are buying less often
-
-A couple of findings caught our attention on the demand side:
-
-1. **Where people buy**: In its summer recap, YipitData found that Amazon gained market share at the expense of the big box stores.
-2. **How often people buy**: The Floral Marketing Fund found that houseplant owners are buying plants less often, but they own *more* plants.
-
-It’s tempting to read the first finding as good news for independent Garden Centers (the big box stores are losing share!), but it tells us where that share went and very little about how independents did.
-
-On the houseplant side, we’d be curious to see how often your existing houseplant customers came back to buy more plants and how many they bought each time. You could sell just as many plants to those customers and still see them in your store a lot less often.
-
-## Fall displays beyond mums
-
-A Cleveland store tour offered up some ideas worth borrowing for fall displays. What we liked about the focus on fall was the reminder that mums aren’t your only option.
-
-When you’re planning next fall’s displays, we’d try a little exercise: If you took the mums out, what else in your Garden Center would you put front and center?
+If you’re looking for something besides mums to feature this fall, we’d start with the displays on the Cleveland store tour.
