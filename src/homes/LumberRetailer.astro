@@ -1,0 +1,43 @@
+---
+import { published } from "../articles";
+import { SECTIONS, short, href } from "../lib";
+import { series, change, monthLabel } from "../fred";
+import Chart from "../components/Chart.astro";
+const all = await published();
+const news = all.filter((a) => a.data.type === "news");
+const lead = news[0] ?? all[0];
+const feed = all.filter((a) => a !== lead && a.data.type !== "game").slice(0, 14);
+const latest = (t: string) => all.find((a) => a.data.type === t);
+const market = latest("market"), desk = latest("trade"), quiz = latest("game");
+const tech = all.filter((a) => a.data.type === "technology").slice(0, 3);
+const lumber = await series("WPU081");
+const yoy = change(lumber, 12);
+---
+<div class="lr-home">
+  <section class="lr-main">
+    {lead && (
+      <article class="lr-lead">
+        <div class="kicker">{SECTIONS[lead.data.type].name} · {short(lead.data.date)}</div>
+        <h2><a href={href(lead)}>{lead.data.title}</a></h2>
+        <p>{lead.data.summary}</p>
+      </article>
+    )}
+    <h3 class="rule">Latest</h3>
+    <ol class="rows">
+      {feed.map((a) => (
+        <li><time>{short(a.data.date)}</time><span class="k">{SECTIONS[a.data.type].name}</span><a href={href(a)}>{a.data.title}</a></li>
+      ))}
+    </ol>
+  </section>
+  <aside class="lr-side">
+    <div class="panel">
+      <h3><a href="/market/">Lumber market</a></h3>
+      <Chart points={lumber} months={36} height={180} label="Lumber PPI (WPU081)" />
+      <p class="stat">Year over year: <b class={yoy.pct >= 0 ? "up" : "dn"}>{yoy.pct >= 0 ? "+" : ""}{yoy.pct.toFixed(1)}%</b> since {monthLabel(yoy.prev.d)}</p>
+      {market && <p><a href={href(market)}>{market.data.title}</a></p>}
+    </div>
+    {desk && <div class="panel"><h3><a href="/lbm-desk/">The LBM Desk</a></h3><p><a href={href(desk)}>{desk.data.title}</a></p><p class="muted">{desk.data.summary}</p></div>}
+    {quiz && <div class="panel quiz-cta"><h3><a href="/quiz/">Yard Quiz</a></h3><p><a href={href(quiz)}>{quiz.data.title}</a></p></div>}
+    {tech.length > 0 && <div class="panel"><h3><a href="/technology/">Technology</a></h3><ul class="plain">{tech.map((a) => <li><a href={href(a)}>{a.data.title}</a></li>)}</ul></div>}
+  </aside>
+</div>

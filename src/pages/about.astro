@@ -1,9 +1,10 @@
 ---
 import Base from "../layouts/Base.astro";
+import { SITE } from "../sites";
 ---
 <Base title="About" active="about">
   <article class="post">
-    <h1>About Hardware Counter</h1>
+    <h1>About {SITE.name}</h1>
     <p>Made by <a href="https://rundoo.ai/">Rundoo</a>.</p>
   </article>
 </Base>

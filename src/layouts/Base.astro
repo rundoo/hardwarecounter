@@ -1,10 +1,18 @@
 ---
-import "../styles/site.css";
+import { SITE } from "../sites";
 import { SECTIONS } from "../lib";
+import { series, change, monthLabel, SERIES } from "../fred";
 interface Props { title?: string; description?: string; active?: string }
-const { title, description = "News and analysis for owners of independent hardware, paint, farm, lumber and garden stores.", active } = Astro.props;
-const full = title ? `${title} | Hardware Counter` : "Hardware Counter";
+const { title, description = SITE.description, active } = Astro.props;
+const full = title ? `${title} | ${SITE.name}` : SITE.name;
 const today = new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric", timeZone: "America/Los_Angeles" });
+const [first, ...rest] = SITE.name.split(" ");
+const ticker = SITE.id === "lumberretailer"
+  ? await Promise.all((["WPU081", "WPU0811", "HOUST", "PERMIT"] as const).map(async (id) => ({ id, s: SERIES[id], c: change(await series(id)) })))
+  : [];
+const month = new Date().getUTCMonth();
+const season = ["Bare-root and seed starting", "Bare-root and seed starting", "Spring opening", "Spring rush", "Mother's Day and annuals", "Perennials and patio", "Summer heat and watering", "Late-summer markdowns", "Fall mums and pansies", "Pumpkins and bulbs", "Christmas trees and poinsettias", "Christmas trees and poinsettias"][month];
+const nav = [...Object.entries(SECTIONS).map(([k, s]) => ({ k, ...s })), { k: "about", name: "About", path: "/about/" }];
 ---
 <!doctype html>
 <html lang="en">
@@ -12,24 +20,45 @@ const today = new Date().toLocaleDateString("en-US", { weekday: "long", month: "
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
 <title>{full}</title><meta name="description" content={description} />
 <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
-<meta property="og:title" content={full} /><meta property="og:description" content={description} /><meta property="og:type" content="website" />
-<link rel="alternate" type="application/rss+xml" title="Hardware Counter" href="/rss.xml" />
-<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<meta property="og:title" content={full} /><meta property="og:description" content={description} /><meta property="og:type" content="website" /><meta property="og:site_name" content={SITE.name} />
+<link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
+<link rel="icon" href={`/themes/${SITE.id}.svg`} type="image/svg+xml" />
 <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+<link href={`https://fonts.googleapis.com/css2?${SITE.fonts}&display=swap`} rel="stylesheet" />
+<link rel="stylesheet" href={`/themes/${SITE.id}.css`} />
 </head>
-<body>
-<header class="mast"><div class="wrap">
-  <div class="top"><span>{today}</span><span>For independent hardware, paint, farm, lumber and garden stores</span></div>
-  <h1><a href="/">Hardware <span>Counter</span></a></h1>
-  <nav class="sections">
-    {Object.entries(SECTIONS).map(([k, s]) => <a href={s.path} aria-current={active === k ? "page" : undefined}>{s.name}</a>)}
-    <a href="/about/" aria-current={active === "about" ? "page" : undefined}>About</a>
-  </nav>
-</div></header>
+<body class={SITE.id}>
+{SITE.id === "hardwarecounter" && (
+  <header class="mast"><div class="wrap">
+    <div class="top"><span>{today}</span><span>{SITE.tagline}</span></div>
+    <h1><a href="/">{first} <span>{rest.join(" ")}</span></a></h1>
+    <nav class="sections">{nav.map((n) => <a href={n.path} aria-current={active === n.k ? "page" : undefined}>{n.name}</a>)}</nav>
+  </div></header>
+)}
+{SITE.id === "lumberretailer" && (
+  <header class="mast">
+    <div class="tape"><div class="wrap">
+      {ticker.map(({ id, s, c }) => (
+        <a href="/market/" class="tk"><span class="tk-n">{s.name}</span><span class="tk-v">{c.last.v >= 1000 ? Math.round(c.last.v).toLocaleString("en-US") : c.last.v.toFixed(1)}</span><span class={c.pct >= 0 ? "up" : "dn"}>{c.pct >= 0 ? "▲" : "▼"} {Math.abs(c.pct).toFixed(1)}%</span><span class="tk-d">{monthLabel(c.last.d)}</span></a>
+      ))}
+    </div></div>
+    <div class="wrap bar">
+      <a href="/" class="logo"><span class="logo-mark" aria-hidden="true"></span><span>LUMBER<b>RETAILER</b></span></a>
+      <nav class="sections">{nav.map((n) => <a href={n.path} aria-current={active === n.k ? "page" : undefined}>{n.name}</a>)}</nav>
+    </div>
+  </header>
+)}
+{SITE.id === "gardenretailnews" && (
+  <header class="mast"><div class="wrap">
+    <div class="season"><span>In season</span> {season}</div>
+    <h1><a href="/"><svg class="leaf" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26C6 13 15 6 27 5c-1 12-8 21-21 21z" /><path d="M7 25L20 12" class="vein" /></svg>Garden Retail <em>News</em></a></h1>
+    <p class="tag">{SITE.tagline}</p>
+    <nav class="sections">{nav.map((n) => <a href={n.path} aria-current={active === n.k ? "page" : undefined}>{n.name}</a>)}</nav>
+  </div></header>
+)}
 <main><div class="wrap"><slot /></div></main>
 <footer><div class="wrap">
-  <p><a href="/rss.xml">RSS</a> · <a href="/about/">About</a></p>
+  <p><a href="/rss.xml">RSS</a> · <a href="/about/">About</a> · {SITE.name}</p>
 </div></footer>
 </body>
 </html>

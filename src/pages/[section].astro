@@ -1,0 +1,29 @@
+---
+import Base from "../layouts/Base.astro";
+import Card from "../components/Card.astro";
+import Chart from "../components/Chart.astro";
+import { published } from "../articles";
+import { SECTIONS } from "../lib";
+import { series, SERIES } from "../fred";
+export function getStaticPaths() {
+  return Object.entries(SECTIONS).map(([type, s]) => ({ params: { section: s.path.replaceAll("/", "") }, props: { type } }));
+}
+const { type } = Astro.props;
+const s = SECTIONS[type];
+const items = (await published()).filter((a) => a.data.type === type);
+const years = [...new Set(items.map((a) => a.data.date.getUTCFullYear()))];
+const charts = type === "market" ? await Promise.all((Object.keys(SERIES) as (keyof typeof SERIES)[]).map(async (id) => ({ id, s: SERIES[id], p: await series(id) }))) : [];
+---
+<Base title={s.name} active={type}>
+  {charts.length > 0 && (
+    <section class="market-board">
+      <h2>{s.name}</h2>
+      <div class="boards">{charts.map((c) => <div class="board"><h3>{c.s.name} <small>{c.s.unit}</small></h3><Chart points={c.p} months={60} height={200} label={c.s.name} /><a class="src" href={c.s.url}>FRED {c.id}</a></div>)}</div>
+    </section>
+  )}
+  {years.map((y, i) => (
+    <section class="band" style={i === 0 && !charts.length ? "margin-top:0" : ""}><h2>{i === 0 && !charts.length ? `${s.name} · ${y}` : y}</h2>
+      <div class="cols">{items.filter((a) => a.data.date.getUTCFullYear() === y).map((a) => <Card a={a} />)}</div>
+    </section>
+  ))}
+</Base>

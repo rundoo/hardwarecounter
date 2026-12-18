@@ -1,2 +1,4 @@
 import { defineConfig } from "astro/config";
-export default defineConfig({ site: "https://hardwarecounter.com", trailingSlash: "always", build: { format: "directory" } });
+const domains = { hardwarecounter: "hardwarecounter.com", lumberretailer: "lumberretailer.com", gardenretailnews: "gardenretailnews.com" };
+const site = process.env.SITE || "hardwarecounter";
+export default defineConfig({ site: `https://${domains[site]}`, trailingSlash: "always", build: { format: "directory" } });

@@ -1,0 +1,43 @@
+---
+import { published } from "../articles";
+import { SECTIONS, fmt, href } from "../lib";
+const all = await published();
+const lead = all.find((a) => a.data.type === "trends" || a.data.type === "news") ?? all[0];
+const pick = (t: string, n: number) => all.filter((a) => a !== lead && a.data.type === t).slice(0, n);
+const trends = pick("trends", 6), bigbox = pick("news", 4), tech = pick("technology", 3);
+const greenhouse = all.find((a) => a.data.type === "trade"), quiz = all.find((a) => a.data.type === "game");
+---
+<div class="gr-home">
+  {lead && (
+    <section class="gr-hero">
+      <div class="kicker">{SECTIONS[lead.data.type].name}</div>
+      <h2><a href={href(lead)}>{lead.data.title}</a></h2>
+      <p>{lead.data.summary}</p>
+      <div class="meta">{fmt(lead.data.date)}</div>
+    </section>
+  )}
+  {trends.length > 0 && (
+    <section class="gr-band">
+      <h3><a href="/trends/">Plants &amp; Trends</a></h3>
+      <div class="gr-cards">{trends.map((a) => <a class="gr-card" href={href(a)}><span class="meta">{fmt(a.data.date)}</span><strong>{a.data.title}</strong><span>{a.data.summary}</span></a>)}</div>
+    </section>
+  )}
+  <div class="gr-split">
+    {bigbox.length > 0 && (
+      <section class="gr-band bigbox">
+        <h3><a href="/big-box/">Big Box Watch</a></h3>
+        <ul>{bigbox.map((a) => <li><a href={href(a)}>{a.data.title}</a><span class="meta">{fmt(a.data.date)}</span></li>)}</ul>
+      </section>
+    )}
+    <section class="gr-band gr-stack">
+      {greenhouse && <a class="gr-note" href={href(greenhouse)}><span class="kicker">From the Greenhouse</span><strong>{greenhouse.data.title}</strong></a>}
+      {quiz && <a class="gr-note quiz" href={href(quiz)}><span class="kicker">Quiz</span><strong>{quiz.data.title}</strong></a>}
+    </section>
+  </div>
+  {tech.length > 0 && (
+    <section class="gr-band">
+      <h3><a href="/technology/">Technology</a></h3>
+      <div class="gr-cards three">{tech.map((a) => <a class="gr-card" href={href(a)}><span class="meta">{fmt(a.data.date)}</span><strong>{a.data.title}</strong><span>{a.data.summary}</span></a>)}</div>
+    </section>
+  )}
+</div>

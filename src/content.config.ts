@@ -1,6 +1,7 @@
 import { defineCollection, z } from "astro:content";
 import { glob } from "astro/loaders";
 
+const site = process.env.SITE || "hardwarecounter";
 const source = z.object({ title: z.string(), url: z.string().url() });
 const base = {
   title: z.string(),
@@ -8,10 +9,11 @@ const base = {
   summary: z.string().max(200),
   draft: z.boolean().default(false),
 };
+const sourced = (t: string) => z.object({ ...base, type: z.literal(t), sources: z.array(source).default([]) });
 
-// One collection, one schema per article type. Add a type here, then a renderer in src/components/.
+// One schema for every site; each site's content lives in content/<site>/.
 const articles = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/articles" }),
+  loader: glob({ pattern: "**/*.md", base: `./content/${site}` }),
   schema: z.discriminatedUnion("type", [
     z.object({ ...base, type: z.literal("earnings"), company: z.string(), ticker: z.string(), quarter: z.string(), sources: z.array(source).min(1) }),
     z.object({
@@ -21,7 +23,7 @@ const articles = defineCollection({
         segment: z.enum(["hardware", "paint", "farm-feed", "lbm", "garden", "flooring", "all"]), take: z.string(),
       })).min(1),
     }),
-    z.object({ ...base, type: z.literal("technology"), sources: z.array(source).default([]) }),
+    sourced("technology"), sourced("news"), sourced("market"), sourced("trends"),
     z.object({
       ...base, type: z.literal("game"),
       questions: z.array(z.object({
