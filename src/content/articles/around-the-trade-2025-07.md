@@ -1,0 +1,77 @@
+---
+title: "Around the Trade: Price Hikes, Tariff Worries, Soft Remodeling Outlook"
+type: trade
+date: 2025-07-31
+summary: "Paint prices climb again, retail sales slip on tariff worries, farm bankruptcies jump, and Harvard projects remodeling spending to slow into 2026."
+links:
+  - title: "June Retail Sales Slow Amid Tariff Concerns"
+    url: "https://pdrmag.com/june-retail-sales-slow-amid-tariff-concerns/"
+    publication: "Paint & Decorating Retailer"
+    published: 2025-07-11
+    segment: all
+    take: "Building and garden supply sales fell 5.33% year over year in June, so compare your own June against last year before you plan fall inventory."
+  - title: "7 Hiring Tips for Hardware Retailers in Today's Workplace"
+    url: "https://thehardwareconnection.com/7-hiring-tips-for-hardware-retailers-in-todays-workplace/"
+    publication: "Hardware Connection"
+    published: 2025-07-16
+    segment: hardware
+    take: "Orgill's HR chief says posting on LinkedIn and ZipRecruiter is not enough, so add a second or third recruiting channel before your next opening."
+  - title: "Aubuchon Company to Acquire Wyoming Ace Hardware, Expand Footprint into Rhode Island"
+    url: "https://thehardwareconnection.com/aubuchon-company-to-acquire-wyoming-ace-hardware-expand-footprint-into-rhode-island/"
+    publication: "Hardware Connection"
+    published: 2025-07-17
+    segment: hardware
+    take: "An owner retiring after more than 22 years sold to a regional chain, so decide now whether your exit plan is a sale, a family handoff or a wind-down."
+  - title: "Pittsburgh Paints Co. Announces Price Increases"
+    url: "https://pdrmag.com/pittsburgh-paints-co-announces-price-increases/"
+    publication: "Paint & Decorating Retailer"
+    published: 2025-07-16
+    segment: paint
+    take: "A 5.8% increase starts August 15 on top of the increase of up to 9% that took effect July 1, so update your shelf prices and tell contractors before the second one lands."
+  - title: "Behr partners with Google for AI-fueled paint selection"
+    url: "https://pdrmag.com/behr-partners-with-google-for-ai-fueled-paint-selection/"
+    publication: "Paint & Decorating Retailer"
+    published: 2025-07-17
+    segment: paint
+    take: "Behr says over 40% of customers find choosing a color the hardest step, so make color help at your counter easy to find before a chatbot does it for you."
+  - title: "Farm bankruptcy filings surge in first quarter of 2025, surpassing all of 2024"
+    url: "https://www.feedandgrain.com/business-markets/news/15750688/farm-bankruptcy-filings-surge-in-first-quarter-of-2025-surpassing-all-of-2024"
+    publication: "Feed & Grain"
+    published: 2025-07-15
+    segment: farm-feed
+    take: "With 259 Chapter 12 filings through March, review credit terms and past-due accounts for your farm customers now."
+  - title: "AI Solutions for Agricultural Retail Success"
+    url: "https://www.feedandgrain.com/sustainability/agriculture-technology/news/15749975/ai-solutions-for-agricultural-retail-success"
+    publication: "Feed & Grain"
+    published: 2025-07-03
+    segment: farm-feed
+    take: "CoBank says start small, with email summaries or meeting notes, and weigh the cost against a clear return before buying anything bigger."
+  - title: "Framing Lumber Prices Hold Steady"
+    url: "https://www.lbmjournal.com/industry-news/news/15787294/framing-lumber-prices-hold-steady"
+    publication: "LBM Journal"
+    published: 2025-07-14
+    segment: lbm
+    take: "The framing composite sat at $422 per 1,000 board feet, the lowest since October 2024 but still 16.6% above last year, so quote contractors with that volatility in mind."
+  - title: "Gardener’s Supply files Ch 11"
+    url: "https://www.greenprofit.com/Article?articleid=27493"
+    publication: "Green Profit"
+    published: 2025-07-31
+    segment: garden
+    take: "The company cited competition, shipping costs, tariffs and marketing costs, so check which of those is squeezing your own garden margins."
+  - title: "Slower Growth Projected for Remodeling into Next Year"
+    url: "https://www.floordaily.net/flooring-news/slower-growth-projected-for-remodeling-into-next-year/"
+    publication: "FloorDaily"
+    published: 2025-07-18
+    segment: flooring
+    take: "Harvard projects remodeling spending up just 1.2 percent by Q2 2026, so lean on repair and maintenance customers over big projects."
+  - title: "Mohawk Q2 Sales Flat, Earnings Down 6.4%"
+    url: "https://www.floordaily.net/flooring-news/mohawk-q2-sales-flat-earnings-down-64/"
+    publication: "FloorDaily"
+    published: 2025-07-25
+    segment: flooring
+    take: "Mohawk's Flooring North America sales fell 1.2% in Q2, so ask your reps what pricing and program support they are offering."
+---
+
+July brought a second round of cost pressure for paint stores. Pittsburgh Paints announced a 5.8% increase starting August 15, following an increase of up to 9% that took effect July 1. At the same time, June retail sales slowed on tariff worries, and building and garden supply sales were down 5.33% from a year earlier. Hiring stayed hard, and Orgill's HR chief urged retailers to widen their recruiting channels.
+
+Outside the store, the signals were soft. Farm bankruptcies in the first quarter already topped all of 2024, framing lumber hit its lowest price since last October, and Harvard's remodeling indicator points to just 1.2 percent growth by mid-2026. Mohawk reported flat second-quarter sales, and Gardener's Supply filed for Chapter 11.
