@@ -1,0 +1,72 @@
+---
+title: "The LBM Desk, January 2025: Consolidators Keep Buying"
+type: trade
+date: 2025-01-31
+summary: "Kodiak, Curtis and 84 Lumber expand, QXO's Beacon bid draws a poison pill, and lumber tariffs spark a public fight."
+draft: false
+links:
+  - title: "Kodiak acquires Minn.-based Kendell Lumber"
+    url: "https://www.hbsdealer.com/kodiak-acquires-minn-based-kendell-lumber"
+    publication: "HBSDealer"
+    published: 2025-01-14
+    segment: lbm
+    take: "Kendell's two yards in Winona and Rollingstone fold into Simonson Lumber, so Minnesota independents should expect a stronger Kodiak-backed competitor in the southeast part of the state."
+  - title: "Curtis Lumber acquires JAY-K Independent Lumber"
+    url: "https://www.hbsdealer.com/curtis-lumber-acquires-jay-k-independent-lumber"
+    publication: "HBSDealer"
+    published: 2025-01-30
+    segment: lbm
+    take: "Curtis will close its Waterville, N.Y., yard on April 1 after buying JAY-K 15 miles north, a reminder that overlapping branches are often the first thing a buyer consolidates."
+  - title: "84 Lumber ramps up new Pa. truss plant"
+    url: "https://www.hbsdealer.com/84-lumber-ramps-new-pa-truss-plant"
+    publication: "HBSDealer"
+    published: 2025-01-28
+    segment: lbm
+    take: "84 Lumber's Bloomsburg plant is its sixth Mid-Atlantic truss plant, so yards in eastern and central Pennsylvania that sell trusses now compete with robotic MiTek production."
+  - title: "Beacon adopts defensive strategy"
+    url: "https://www.hbsdealer.com/beacon-adopts-defensive-strategy"
+    publication: "HBSDealer"
+    published: 2025-01-28
+    segment: lbm
+    take: "QXO's $124.25 per share bid for Beacon and the poison pill response show distribution consolidation is still moving, so watch your roofing and exterior supplier relationships."
+  - title: "Projections on 2025 building materials M&A"
+    url: "https://www.hbsdealer.com/projections-2025-building-materials-ma"
+    publication: "HBSDealer"
+    published: 2025-01-31
+    segment: lbm
+    take: "BGL says private equity has more than $1 trillion in dry powder and fragmented markets are ripe for consolidation, so owners weighing a sale or a purchase should expect active buyers."
+  - title: "Strong views on lumber tariffs"
+    url: "https://www.hbsdealer.com/strong-views-lumber-tariffs"
+    publication: "HBSDealer"
+    published: 2025-01-29
+    segment: all
+    take: "The U.S. Lumber Coalition says Canada's share of the U.S. market is at its lowest in decades while the Wall Street Journal argues tariffs will slow rebuilding, so expect lumber cost swings to stay political."
+  - title: "Highlights from the LBM CEO Summit"
+    url: "https://www.hbsdealer.com/highlights-lbm-ceo-summit"
+    publication: "HBSDealer"
+    published: 2025-01-30
+    segment: lbm
+    take: "The inaugural LBM CEO Summit put the heads of US LBM, Builders FirstSource and Kodiak on one stage, a useful read on where the big consolidators see the market heading."
+  - title: "New study projects slowdown in household growth, housing demand"
+    url: "https://www.lbmjournal.com/industry-news/news/15786558/new-study-projects-slowdown-in-household-growth-housing-demand"
+    publication: "LBM Journal"
+    published: 2025-01-13
+    segment: all
+    take: "Harvard's JCHS projects U.S. household growth slowing to 8.6 million between 2025 and 2035, down from 10.1 million in the 2010s."
+  - title: "BlueLinx expands distribution partnership with LP"
+    url: "https://www.lbmjournal.com/industry-news/news/15786596/bluelinx-expands-distribution-partnership-with-lp"
+    publication: "LBM Journal"
+    published: 2025-01-23
+    segment: lbm
+    take: "BlueLinx and LP expand their distribution partnership, taking LP SmartSide stocking to seventeen BlueLinx locations."
+  - title: "LMC Celebrates 90 Years as LBM Leader"
+    url: "https://www.building-products.com/lmc-celebrates-90-years-as-lbm-leader/"
+    publication: "Building Products Digest"
+    published: 2025-01-06
+    segment: lbm
+    take: "LMC now counts more than 430 members and 1,800 locations, so independents weighing a buying group should know how large that network has grown since its 1935 start."
+---
+
+January was a month of yard deals and defensive moves. Kodiak folded Kendell Lumber into Simonson in Minnesota, Curtis Lumber bought JAY-K in New Hartford, N.Y., and 84 Lumber added a Pennsylvania truss plant. Beacon adopted a poison pill after QXO's $124.25 per share bid.
+
+Policy and outlook stories framed the deals. The U.S. Lumber Coalition and the Wall Street Journal traded blows over Canadian lumber tariffs, Brown Gibbons Lang projected an active building products M&A year, and LMC marked 90 years as a buying group.
