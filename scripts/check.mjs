@@ -133,8 +133,15 @@ for (const site of sites) {
   const out = `.check/${site}`;
   cpSync("dist", out, { recursive: true });
   const pages = linkChecks(site, out);
-  for (const f of ["sitemap.xml", "robots.txt", "rss.xml", readFileSync("indexnow.key", "utf8").trim() + ".txt"])
+  for (const f of ["sitemap.xml", "robots.txt", "rss.xml", "llms.txt", "llms-full.txt", readFileSync("indexnow.key", "utf8").trim() + ".txt"])
     if (!existsSync(join(out, f))) fail(site, `missing /${f}`);
+  const arts = pages.filter((p) => p.startsWith("/articles/"));
+  for (const f of ["llms.txt", "llms-full.txt"]) {
+    const t = existsSync(join(out, f)) ? readFileSync(join(out, f), "utf8") : "";
+    const missing = arts.filter((p) => !t.includes(p));
+    if (missing.length) fail(site, `${f} is missing ${missing.length} article(s), e.g. ${missing[0]}`);
+  }
+  if (!/GPTBot[\s\S]*ClaudeBot[\s\S]*PerplexityBot[\s\S]*Sitemap:/.test(readFileSync(join(out, "robots.txt"), "utf8"))) fail(site, "robots.txt does not name the AI crawlers and sitemap");
   const inMap = (readFileSync(join(out, "sitemap.xml"), "utf8").match(/<loc>/g) || []).length;
   if (inMap < pages.filter((p) => p.startsWith("/articles/")).length) fail(site, `sitemap lists ${inMap} urls, fewer than the articles built`);
   const sample = pickPages(site, out, pages);
