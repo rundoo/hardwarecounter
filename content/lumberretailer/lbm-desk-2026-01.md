@@ -67,6 +67,16 @@ links:
     take: "ABC says construction input prices ended 2025 up 2.8% from a year earlier."
 ---
 
-January was another month of regional dealers buying dealers. R.P. Lumber agreed to buy eight-unit Bender Lumber in Indiana and reached 99 locations, Ganahl picked up Pine Tree Lumber in San Diego County, and Builders FirstSource bought two truss and wall panel plants in New York. US LBM added XO Windows in Phoenix and Las Vegas.
+Regional dealers continued buying up yards in January even as demand stayed weak. R.P. Lumber agreed to acquire Bender Lumber’s 8 Indiana locations, which would bring R.P. Lumber to 99 locations, and Ganahl acquired Pine Tree Lumber in San Diego County.
 
-The demand side stayed soft. NAHB builder confidence fell two points to 37, with 40% of builders cutting prices. BGL counted 211 building materials deals in 2025 and expects more in 2026 if affordability improves, while QXO lined up $1.2 billion from Apollo and others to fund acquisitions.
+Builders FirstSource bought two truss and wall panel plants in New York, and US LBM added XO Windows, which has locations in Phoenix and Las Vegas.
+
+Meanwhile, NAHB’s measure of builder confidence fell 2 points to 37, and 40% of builders reported cutting prices.
+
+## How much more consolidation should you expect?
+
+BGL counted 211 building materials transactions in 2025 and expects more deals in 2026 *if affordability improves*. QXO, for one, lined up $1.2 billion in financing from Apollo and others for acquisitions.
+
+For an independent yard, we’d pay as much attention to the plant and window deals as to who’s buying the yard down the road. If you compete with Builders FirstSource in New York, eg, can it now quote trusses and wall panels on jobs where you used to be the only one of the two quoting them?
+
+We’d also be curious how much of the price cutting builders are doing is making its way back to your yard. Pull up the last few jobs you quoted for a builder who’s cutting home prices and compare what you quoted with what you ended up selling them. Did you have to come down on price to get the job, or did the builder take the hit?

@@ -14,37 +14,49 @@ sources:
   - title: "Products (Rundoo Rundocs)"
     url: "https://rundocs.com/help/inventory/products/"
 ---
-Customers now carry a plant encyclopedia in their pocket. The question for a garden center is whether the information they see in the store matches what the register knows.
 
-## What PlantTAGG says it does
+PlantTAGG has given growers a way to add a QR code to the tags they already use so a customer standing in the aisle at your Garden Center can pull up localized care information on their phone.
 
-PlantTAGG's site describes itself as "a shopper marketing and consumer engagement platform for retail garden centers, leading plant brands and growers." It says its plant library draws on data from leading horticulture universities, audited and curated by Master Gardeners. Partners use it to power bench cards and in-store digital experiences, localized care reminders after the sale, and plant search and expert care on their own websites. For growers, it offers QR codes on the tags they already use that open localized plant care in the aisle.
+The QR code itself has been around for a while. In 2012, Gerry Giorgio of MasterTag noted that big retailers had required QR codes on tags and growers had since started using the codes for other content. What’s different here is where the code takes you, ie to a plant database that someone maintains.
 
-That echoes a 2012 note from MasterTag's Gerry Giorgio, who said big retailers had specified QR codes on tags and that growers began using them for other content. The difference now is that the destination is a maintained plant database.
+## What PlantTAGG does
 
-## Where the POS fits
+PlantTAGG describes itself on its site as "a shopper marketing and consumer engagement platform for retail garden centers, leading plant brands and growers." The data in its plant library comes from leading horticulture universities, and Master Gardeners audit and curate the library.
 
-A plant information service answers "how do I grow this?" A POS answers "do you have it, and what does it cost?" The useful link is between the two. Plant data and images could populate product descriptions and bench cards, while stock levels could flow back so a shopper sees what is available before driving over.
+Partners use the library for bench cards and in-store digital experiences, and after the sale they can send customers care reminders specific to where they live. Partners also use PlantTAGG to let customers search for plants and get expert care advice on their websites.
 
-Ask any vendor, in writing:
+## Where your POS comes in
 
-1. Which direction does data flow, and how often?
-2. Is it live today or planned?
-3. Who maps a plant in the service to a product in the POS?
-4. Does a size change, such as a quart versus a 3 gallon, change the product?
-5. What does it cost, and who pays?
+A plant information service answers “how do I grow this?” Your POS answers “do you have it, and what does it cost?”
 
-## One example: Rundoo
+We think you get the most out of the two when they talk to each other. Plant data and images could populate your product descriptions and bench cards, and your POS could send stock levels back to the plant service so a customer could check availability on your website before making the drive.
 
-Rundoo's Rundocs do not describe a PlantTAGG connection, so check its current status with the company directly rather than assuming. What the Rundocs do cover is the groundwork. Products take Additional IDs, which hold vendor codes, barcodes and alternate SKUs, so a grower's barcode can find the product at the counter. Search matches name, primary ID, additional IDs and barcodes. Scanned 2-D codes such as QR or Data Matrix can be stored the same way. Labels print from any product with a template you design, with the price field turned on.
+But say you have a quart of a particular plant in stock and you’re out of the 3 gallon. If both sizes point to the same plant in the library, what does the customer looking at the 3 gallon on your website see?
 
-Container size belongs in the product and on the price label. The same plant in a quart, a 1 gallon and a 3 gallon pot can be separate products with separate prices, so check the barcode brings up the size you sell.
+Here’s what we’d ask both vendors before paying for an integration:
 
-## How to prepare
+1. **What data goes in each direction, and how often?** In particular, how soon after you sell the last 3 gallon will that show up on your website?
+2. Is the integration live today or is it planned?
+3. Who matches each plant in the library to the corresponding product in your POS?
+4. How does that match work when you sell the same plant in a quart and a 3 gallon?
+5. What does the integration cost and who pays for it?
 
-1. Clean your plant names and sizes before any integration.
-2. Save grower barcodes against the right product now.
-3. Decide who writes care text, so a data feed does not overwrite your own.
-4. Test a QR scan from a customer phone on a real bench.
+## An example: What Rundoo documents
 
-A connection is only as good as the product list underneath it.
+Rundocs, Rundoo’s documentation, doesn’t describe a PlantTAGG connection. If you use Rundoo, check with Rundoo directly before assuming there’s a live integration.
+
+What Rundocs does describe is how you can set up your products so staff can find the right one at checkout.
+
+- **Additional IDs** let you save vendor codes, barcodes and alternate SKUs on a product. You can attach the grower’s barcode to the product so staff can scan it at the counter. Staff can also search by name, primary ID, additional IDs and barcodes.
+- You can scan 2-D codes (eg QR and Data Matrix) and store them the same way you’d store other Additional IDs or barcodes.
+- You can print labels from any product using a template you design and turn on the price field if you want the price on the label.
+
+We’d include the container size in the product record and put it on the price label. If you sell the same plant in a quart, a 1 gallon and a 3 gallon, you can set those up as separate products in Rundoo, each with its own price. Scan the grower’s barcode on each size and make sure the product that comes up at checkout is the size you’re selling.
+
+## What you can do now
+
+Any integration will only be as good as the product list you start with, so we’d clean up plant names and container sizes now and start saving grower barcodes on the correct products.
+
+We’d also decide who’s going to write the care instructions. If your staff has already written care advice specific to your area, ask which fields the plant service will update so the next data feed doesn’t overwrite their work.
+
+Finally, take a customer’s phone out to the bench and scan the QR code on the tag. See what care instructions come up for the plant in front of you, then take that same plant to the counter and see what size and price come up.

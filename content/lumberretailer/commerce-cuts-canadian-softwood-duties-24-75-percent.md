@@ -13,22 +13,30 @@ sources:
     url: "https://www.hbsdealer.com/nlbmda-appeals-trade-stability"
 ---
 
-The U.S. Department of Commerce has finalized the seventh annual administrative review of antidumping and countervailing duties on Canadian softwood lumber. According to a message from the National Lumber and Building Material Dealers Association, published by HBSDealer on Oct. 16, the combined rate for most covered Canadian producers falls from 35.16 percent to 24.75 percent.
+The U.S. Department of Commerce cut the combined antidumping and countervailing duty rate on Canadian softwood lumber from 35.16% to 24.75% for most covered Canadian producers. The new rates take effect when Commerce publishes its final determination in the Federal Register.
 
-The final determination was announced Oct. 14. For non-selected companies, the antidumping rate is 10.64 percent and the countervailing rate is 14.11 percent. The 24.75 percent figure is slightly below the roughly 25 percent in the preliminary and post-preliminary findings earlier this year. Individual producers may have different rates, and the new rates take effect on publication in the Federal Register.
+Commerce issued its final determination Oct. 14 in its seventh annual administrative review of the duties, according to the National Lumber and Building Material Dealers Association (NLBMDA). HBSDealer reported the results Oct. 16.
 
-The separate 10 percent Section 232 tariff on softwood lumber stays in place. With it, the combined tariff and duty burden is 34.75 percent, down from 45.16 percent under the previous rates.
+For companies Commerce didn’t select for individual review, the math is 10.64% in antidumping duties + 14.11% in countervailing duties = 24.75%. Individual producers may have different rates.
 
-In April, HBSDealer had reported the preliminary version: a 10.33 percentage point reduction from the 35.16 percent rate. NLBMDA noted then that duty levels in the sixth and seventh reviews remain high compared with earlier reviews, when combined rates generally ranged from single digits to low teens. It also called for a more effective dispute resolution mechanism in USMCA to reduce the need for annual duty adjustments.
+The separate 10% Section 232 tariff on softwood lumber is still in force, so for most covered producers, **the total drops from 45.16% to 34.75%**.
 
-NLBMDA's reading is cautious. "While the reduction represents a positive development for the industry, Canadian softwood lumber continues to face substantial trade barriers," it said, and ongoing tariff uncertainty "remains a concern for sourcing, product availability, and long-term planning."
+“While the reduction represents a positive development for the industry, Canadian softwood lumber continues to face substantial trade barriers,” NLBMDA said. The association said ongoing tariff uncertainty “remains a concern for sourcing, product availability, and long-term planning.”
 
-What it means for an independent yard:
+## What changes on today’s quote?
 
-The duty cut is real, but it is not a price cut at your counter. The new rates are expected to take effect on publication in the Federal Register, so any change in your costs will reach you through your supplier and the market over time. Do not assume a lower quote today.
+If you run an independent yard, we wouldn’t assume you can quote a customer a lower price today. The 10.41 percentage point cut is real, but how much of it you’ll see in your cost and when you’ll see it depend on your vendor and what happens in the lumber market over time.
 
-The second point is that the rate resets every year. NLBMDA says rates in the sixth and seventh reviews are high compared with the single digits to low teens of the second through fifth. Build the annual review into your pricing calendar, and ask your supplier how and when it passes on rate changes.
+We’d ask your vendor now how they’ll pass along the change and when you can expect to see it in the prices they quote you.
 
-Third, 34.75 percent is still a large burden. Customers will see lumber that looks expensive for a reason not related to your margin. Tell them which part of the price is policy.
+And if a customer wants to know why Canadian softwood still looks so expensive, you can walk them through the same math. Even after the cut, duties and tariffs add up to 34.75% for most covered producers. That’s part of the price you can explain without getting into your margin.
 
-Finally, remember the other tariffs. NLBMDA's September letter on Section 338 covers different products. Duties on lumber and tariffs on panels and doors are separate decisions.
+## Put the annual review on your pricing calendar
+
+Back in April, HBSDealer reported that Commerce’s preliminary determination would cut the rate by 10.33 percentage points from 35.16%. Both the preliminary and post-preliminary figures came in around 25%, just above the final 24.75%.
+
+The bigger change has been from one annual review to the next. According to NLBMDA, rates generally ranged from the single digits to the low teens in the second through fifth reviews, well below the rates in both the sixth and seventh.
+
+We’d put the annual review on your pricing calendar for as long as those yearly adjustments continue. NLBMDA has called for a stronger dispute resolution mechanism under USMCA, which the association says would reduce the need to adjust duties every year.
+
+*Note:* The Section 338 tariffs NLBMDA wrote about in its September letter concern different products. Commerce’s decision on softwood lumber duties is separate from the decisions on panel and door tariffs.

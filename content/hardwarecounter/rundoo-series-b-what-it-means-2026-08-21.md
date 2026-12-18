@@ -10,38 +10,46 @@ sources:
     url: "https://lgrmag.com/news/rundoo-raises-30m-in-series-b-financing/"
 ---
 
-Hardware Counter is published by Rundoo, so this is news about our publisher. We have kept to the company's release and one trade report.
+Rundoo, the publisher of Hardware Counter, announced on August 19, 2026, that it raised $30 million in Series B financing. Battery Ventures led the round, and existing investors Bessemer Venture Partners and CRV also participated. That brings Rundoo’s total funding to $48 million.
 
-## The news
+Michael Brown, a general partner at Battery Ventures, led the investment and will join Rundoo’s board. Rundoo said it plans to hire engineers in Redwood City, hire for its go-to-market team in Chicago and invest more in the technology it builds for stores.
 
-Rundoo has raised $30 million in Series B financing led by Battery Ventures, with participation from existing investors Bessemer Venture Partners and CRV. Total funding is now $48 million. The release, dated August 19, 2026, says Rundoo was founded in 2021 and serves more than 500 stores in the U.S., Canada and the Caribbean. Michael Brown, a general partner at Battery Ventures, led the investment and will join the company's board.
+Founded in 2021, Rundoo says it serves more than 500 stores across the U.S., Canada and the Caribbean. In an August 21 report, *Lawn & Garden Retailer* cited the same figures and described Rundoo as an AI-first system of record for independent retailers in lawn and garden, paint, hardware and farm and feed.
 
-The money is earmarked for people and product. Rundoo says it will grow its engineering team in Redwood City and its go-to-market team in Chicago, and invest in additional technology for clients. Lawn & Garden Retailer, which ran a news brief on August 21, reported the same figures and described Rundoo as an AI-first system of record for independent retailers in segments including lawn and garden, paint, hardware, and farm and feed.
+## How much weight should you give the $30 million?
 
-## What Rundoo says it is building
+If you’re choosing a point-of-sale system today, you may be choosing your store’s system of record for the next decade. We think it’s reasonable to ask whether the company building it will be around to do the work you’ll need years from now.
 
-The release describes a unified set of tools: a point-of-sale system, e-commerce, customer relationship management, loyalty programs and a general ledger. Its example is a garden center owner asking Dooey, Rundoo's AI agent, to build a purchase order from historical sales, upcoming weather and known landscaper bids in the area.
+The $30 million gives Rundoo more money to put toward integrations and new features. What the financing can’t tell you is how well the software will work at your counter or out in your yard.
 
-It also names a distributor tie-in. Rundoo connects directly to Benjamin Moore's tint software so Benjamin Moore's independent dealers can tint the right color and keep that information on hand for customers.
+Here’s Brown’s take on the investment:
 
-The release quotes Brandon Berry of Berry's Hardware in Dumas, Arkansas: "Dooey has become my most trusted partner in the business." Rundoo says Dooey hands him a recap every evening of top sellers, new customers, unusual returns and any item that sold below the margin he set.
+> “Independent supply stores are one of the largest categories of American retail that still runs on decades-old systems.”
 
-## Why a round matters to a store owner
+> “The owners aren't behind the times; their software is.”
 
-Brown said in the release: "Independent supply stores are one of the largest categories of American retail that still runs on decades-old systems." He added: "The owners aren't behind the times; their software is."
+We wouldn’t buy software on an investor’s opinion. If you’re running Epicor Eagle, Paladin, NCR Counterpoint, Epicor BisTrack or Decor Fusion and considering a switch, you have another well-funded option to compare with those systems and the newer entrants. We’d put the same questions to Rundoo as to everyone else.
 
-For a store owner, an investor's view is not a reason to buy, but it does bear on a software decision that lasts a decade. A POS is a system of record, so the vendor behind it needs to be around for years. Funding for engineering suggests more integration and feature work. It does not guarantee that any one feature fits your yard or counter.
+## What Rundoo is building
 
-## The rest of the field
+Rundoo says its software includes a point-of-sale system, e-commerce, customer relationship management, loyalty programs and a general ledger.
 
-Independent stores already choose among established systems, such as Epicor Eagle, Paladin, NCR Counterpoint, Epicor BisTrack and Decor Fusion, and newer entrants. A funded vendor is one more option to compare, and owners can ask every vendor, including Rundoo, the same hard questions.
+One integration the company highlighted in its release connects Rundoo to Benjamin Moore’s tint software. Rundoo says the connection helps independent Benjamin Moore dealers tint paint the correct color and keep that information on hand for customers.
 
-## What to do with the news
+The release also gives an example of how a Garden Center owner could use Rundoo’s AI agent, Dooey, to build a purchase order. Dooey can factor in historical sales, the upcoming weather and even known bids from landscapers nearby.
 
-- Ask any vendor how many stores in your segment are live, not just total stores.
-- Ask what the engineering team will build for your vertical this year, and where it is tracked.
-- Request a reference from a store of your size that moved in the last year.
-- Compare the AI features on a real task, such as a reorder, not a demo.
-- Check the integration list for your co-op, distributor and tint system.
+Brandon Berry of Berry’s Hardware in Dumas, Arkansas, described his experience in the release:
 
-The release says Rundoo's platform helps independent supply stores compete with corporate big-box stores. Whether it does for your store is a question for a demo with your own data.
+> “Dooey has become my most trusted partner in the business.”
+
+Every evening, Dooey sends Berry a recap of top sellers, new customers, unusual returns and products that sold below the margin he set.
+
+## What we’d ask before switching
+
+1. **How many stores like mine are live on your software?** If you own a hardware store, the figure you want from Rundoo is how many of those 500-plus stores are hardware stores.
+2. What’s on your engineering roadmap for hardware stores this year, and where can I follow the progress of that work?
+3. Can I talk to the owner of a store about my size that switched to your software in the last year?
+4. **Can we try a reorder with my data?** For the AI portion of the demo, pick a purchase order you actually need to put together and see what the software suggests you buy.
+5. Which integrations do you have with my co-op, my distributor and, if I sell paint, my tint system?
+
+Rundoo says in its release that its platform helps independent supply stores compete with corporate big-box stores. To judge whether it’ll do that for yours, we’d ask Rundoo to run the demo with your own store’s data.

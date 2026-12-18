@@ -13,20 +13,32 @@ sources:
     url: "https://www.hbsdealer.com/initial-shock-qxo-srs-gms-fbm"
 ---
 
-QXO announced on Feb. 11 that it would buy Kodiak Building Partners for $2.25 billion, and HBSDealer reported on April 1 that the deal closed, with Court Square Capital Partners as seller. Kodiak is a consolidator of lumberyards and specialty distributors, and its brands include Shepley Wood Products, Simonson Lumber and Zarsky Lumber. A spokesman said those names were not expected to change, at least in the near term.
+QXO has closed its $2.25 billion purchase of Kodiak Building Partners from Court Square Capital Partners, HBSDealer reported April 1. QXO announced the deal Feb. 11.
 
-Kodiak generated about $2.4 billion of revenue in 2025, with concentrations in the Sun Belt and Mountain states. About 40 percent of its 2025 revenue came from Florida and Texas. QXO founder Brad Jacobs said he expects "scaled procurement, network optimization, AI-powered inventory management, and other tech-enabled operating efficiencies" and cross-selling to customers. QXO's stated goal is $50 billion in annual revenue. Kodiak co-founder Steve Swinney leads QXO's new LBM division.
+If you compete with a Kodiak yard, the ownership has changed but you probably won't see a new name on the yard anytime soon. A spokesman said he expects Kodiak's brand names, which include Shepley Wood Products, Simonson Lumber and Zarsky Lumber, to stay the same in the near term.
 
-On June 17, HBSDealer called this the "initials era" of building materials: QXO, SRS, GMS, ADG, FBM, HD and LOW. Home Depot's acquisition of SRS, and SRS's of GMS, creates an entity with about 16,000 delivery assets and a pro sales force of more than 5,000. Lowe's is integrating FBM and ADG.
+## What QXO bought
 
-Against that, voices representing independent LBM dealers spoke to HBSDealer. Dan Robuck III said, "At the end of the day, I think consolidation has been good for independent LBM dealers," because local market knowledge and customer focus are difficult for giants to match. Russ Kathrein, VP of LBM for Do it Best Group, said, "Reports of the death of the independent lumberyard are greatly exaggerated. An adequately capitalized independent dealer can move quicker and more nimbly than the large national players."
+Kodiak, a consolidator of lumberyards and specialty distributors, did about $2.4 billion in revenue in 2025, much of it in the Sun Belt and Mountain states. Florida and Texas alone accounted for roughly 40% of that revenue.
 
-What it means for an independent yard:
+Kodiak co-founder Steve Swinney now heads up QXO's new LBM division. QXO founder Brad Jacobs expects gains from “scaled procurement, network optimization, AI-powered inventory management, and other tech-enabled operating efficiencies” as well as the opportunity to cross-sell to a larger base of customers. QXO's goal is $50 billion in annual revenue.
 
-The Kodiak yards you compete with were not expected to change names. What changed is ownership: a buyer promising procurement scale, inventory technology and cross-selling across a larger base.
+In a June 17 article, HBSDealer called this the “initials era” in building materials: QXO, SRS, GMS, ADG, FBM, HD, LOW.
 
-Kathrein's qualifier is "adequately capitalized." An independent that wants to move quicker needs the cash, credit and inventory to do it, so look at your working capital before you look at a new yard.
+Home Depot bought SRS, which in turn bought GMS, and together they have about 16,000 delivery assets and a pro sales force of more than 5,000. Lowe's is integrating FBM and ADG.
 
-Robuck's point about local knowledge is a claim you have to prove. List the builders you serve by name, the jobs where your yard solved a problem a national company would not, and the people whom customers call directly. That is your data.
+## Where independents think they can win
 
-Finally, consolidation creates openings in service. When yards change hands, some builders may want a second supplier. Reach out before they ask.
+“At the end of the day, I think consolidation has been good for independent LBM dealers,” Dan Robuck III told HBSDealer. Robuck thinks the giants have a hard time matching an independent's knowledge of the local market and focus on the customer.
+
+Russ Kathrein, VP of LBM for Do it Best Group, put a qualifier on the independent's ability to compete that we think deserves some attention:
+
+“Reports of the death of the independent lumberyard are greatly exaggerated. An adequately capitalized independent dealer can move quicker and more nimbly than the large national players.”
+
+How quickly can you move if a builder calls you tomorrow looking for a second yard to buy from?
+
+We'd take a look at your working capital before going after that business. How much of what the builder needs do you have in inventory, and how much cash and available credit do you have to buy the rest?
+
+We'd also put Robuck's point about local knowledge to a test using your own customer and job data. Make a list of builders you think you serve better than a national company could. Next to each builder's name, write down a job where your yard solved a problem, what you think the national company would have had trouble doing and the name of the person at your yard the builder calls for help.
+
+Some builders who are uneasy about a change in ownership at their yard may want a second place to buy materials. If you know a builder on that list who also buys from a Kodiak yard, we'd have the person they call for help pick up the phone before the builder does.

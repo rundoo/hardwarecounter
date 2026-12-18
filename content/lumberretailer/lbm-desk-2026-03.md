@@ -67,6 +67,22 @@ links:
     take: "Four-unit Arnold Lumber is opening an 88,000-sq. ft. Attleboro, Ma. site as a delivery hub first, so Massachusetts yards near the Rhode Island line gain a competitor."
 ---
 
-Independent dealers were busy. LBM Advantage drew record attendance to its March 2 to 4 buying show at Gaylord Opryland, Arnold Lumber prepared its first Massachusetts site in Attleboro, and Mead Lumber finished renaming its five former Knecht Home Center stores. Palmer-Donavin opened a 200,000-square-foot Bluffton, Ind. distribution center.
+LBM Advantage drew record attendance to its March 2 to 4 buying show at the Gaylord Opryland, and following the Supreme Court’s tariff ruling, the National Lumber and Building Material Dealers Association (NLBMDA) threw its support behind the Housing Tariff Exclusion Act in Congress.
 
-On policy and prices, NLBMDA backed the Housing Tariff Exclusion Act after the Supreme Court tariff ruling, and builder confidence rose a point to 38. Winter weather kept lumber logistics tight, with Western SPF 2x4 at US$466 per mfbm in the week ending Feb. 27, and Builders FirstSource explained its modular push through Pleasant Valley Homes.
+For an independent lumber yard figuring out how much to buy in March, we’d pay closer attention to how soon you can get lumber than to the turnout at the buying show. Winter weather was still making it tough to move lumber, and while independent dealers were plenty busy, builder confidence rose just one point to 38.
+
+## What to ask your vendors
+
+Western SPF 2x4s were at US$466 per mfbm for the week ending Feb. 27. If you’re comparing quotes from vendors, we’d ask each when they can get the lumber to your yard, particularly if you’ve already committed to a delivery date with a builder.
+
+On tariffs, the distinction we’d make for anyone putting together a quote for a job is between what NLBMDA is asking Congress for and what you’ll pay for the lumber. We wouldn’t count on a tariff exclusion in a quote today based on the association’s support for the bill.
+
+## Arnold Lumber moves into Massachusetts
+
+Arnold Lumber picked Attleboro for its first Massachusetts location. Mead Lumber, meanwhile, finished renaming the five stores that formerly went by Knecht Home Center. If you compete with one of those five stores, that’s a new name on an existing location.
+
+On the distribution side, Palmer-Donavin opened a 200,000-square-foot distribution center in Bluffton, Ind. If you buy from Palmer-Donavin, we’d ask whether your lumber yard will get deliveries out of Bluffton and, if so, how that changes your delivery schedule.
+
+## Builders FirstSource on modular homes
+
+Builders FirstSource also explained its modular strategy, including where Pleasant Valley Homes fits in. For independent yards selling to builders who are considering modular construction, the question we’d ask those builders is which materials they’d still buy locally and which would come with the modules.

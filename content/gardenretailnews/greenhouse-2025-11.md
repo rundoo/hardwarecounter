@@ -55,6 +55,8 @@ links:
     take: "Pollinator plantings keep driving perennial sales. Monrovia's Katie Tamony says interest holds across ages and demographics."
 ---
 
-November's biggest news came from the grower side. The owners of Proven Winners sold a share of their greenhouses and the brand to a private equity firm, the first big private equity deal horticulture has seen in some time.
+November’s biggest news came from the grower side of the business. The owners of Proven Winners sold a share of their greenhouses and a stake in the Proven Winners brand to a private equity firm. It’s been a while since we’ve seen a private equity deal this big in horticulture.
 
-The rest of the month is about the sales floor: how six leaders handle plant guarantees, how one chain trains staff to handle returns, and whether customers will ever plant in the fall.
+For the rest of our November coverage, we’re back on the sales floor. If you’re rethinking your plant guarantee, we’ve got six industry leaders weighing in on the subject. And for those of you who have a guarantee you’re happy with, there’s still the question of what your staff should do when a customer brings a plant back. We look at how one chain trains its staff to handle returns.
+
+We also take up a question about fall planting: Will customers ever plant in the fall?

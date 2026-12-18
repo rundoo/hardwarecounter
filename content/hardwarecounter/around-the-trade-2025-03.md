@@ -78,6 +78,24 @@ links:
     take: "The Conference Board's expectations index hit a 12-year low, so plan April and May inventory buys with some caution."
 ---
 
-March brought tariffs to the front of every conversation. Steel and aluminum tariffs of 25 percent took effect March 12, and Do it Best said price increases are unavoidable in affected categories. Builders put the tariff cost at $9,200 per home, builder confidence fell to 39, and consumer expectations dropped to a 12-year low. Retail sales were still up modestly over last year.
+Tariffs were the big story in March. On March 12, a 25% tariff went into effect on steel and a 25% tariff on aluminum. Do it Best called price increases in the affected categories “unavoidable.”
 
-Inside the trade, Do it Best and True Value held their first joint Spring Market in Orlando, LMC marked 90 years in Phoenix, and Diamond Vogel set up a new unit for its Old Masters and Van Sickle brands. Drought and dust storms hit the Southern Plains, while garden centers heard they still lead on plant quality and staff knowledge.
+For independent hardware stores, we’d start with the products you’ve already quoted to contractors but haven’t yet bought from your vendor. If your cost goes up and you honor the quote, how much margin do you have left on the sale?
+
+## Tariffs add $9,200 to the cost of a home
+
+Builders put the added cost of tariffs at $9,200 per home. Builder confidence slipped to 39 and consumer expectations hit a 12-year low. Retail sales, meanwhile, were up modestly year over year.
+
+If you sell to builders, we’d ask them which jobs they still expect to start and when, particularly if you’re planning to buy inventory for those jobs.
+
+## Around the trade
+
+Do it Best and True Value held their first joint Spring Market in Orlando, and LMC celebrated 90 years in Phoenix.
+
+Diamond Vogel set up a new unit for its Old Masters and Van Sickle brands.
+
+## In the garden center
+
+The Southern Plains saw drought and dust storms in March.
+
+Garden centers heard they still lead on both plant quality and staff knowledge. If you’re in the Southern Plains, we’d put that staff knowledge to work helping customers decide what to plant in a drought and what they’d be better off waiting to plant.

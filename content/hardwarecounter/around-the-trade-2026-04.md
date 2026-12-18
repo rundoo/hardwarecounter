@@ -78,6 +78,28 @@ links:
     take: "Dixie's increase of up to 7% applies to orders from April 27 and follows Shaw, Mohawk and Engineered Floors, so refresh your soft surface quotes."
 ---
 
-April was about prices and customers. PPG announced a 20% price increase across all product lines and warned that more could follow, Dixie said it would raise soft surface prices by up to 7%, and Mohawk, Shaw and Engineered Floors had already moved. Sherwin-Williams and PPG both reported higher first quarter sales. March retail sales rose overall on tax refunds, but building and garden supply store sales slipped 0.47% from a year earlier.
+PPG raised prices 20% across all product lines in April and left open the possibility of additional increases. On the flooring side, Dixie announced price increases of up to 7% on soft surfaces, following earlier moves by Mohawk, Shaw and Engineered Floors.
 
-Customers are researching before they buy. Cyncly's data from more than 2,000 independent flooring retailer websites shows buyer visits down 21% year over year, with phone leads falling faster than online forms. Meanwhile chains keep growing: Costello's Ace plans new stores in New Jersey and Pennsylvania, Aboff's Paints bought Vienna Paint in Virginia, and Green Profit and Paint & Decorating Retailer offered practical ideas on watering displays and payroll, which runs about 24% to 25% of sales at paint stores.
+Prices got a lot of our attention in April, as did the customers who’ll be paying them.
+
+## Sales were up, depending on where you looked
+
+Sherwin-Williams and PPG both reported higher first-quarter sales. Retail sales overall were up in March, with tax refunds getting some of the credit, but sales at building and garden supply stores were **down 0.47%** from a year earlier.
+
+If you sell PPG products, we’d start by checking the prices you’ve quoted customers for jobs they haven’t bought the paint for yet. With a 20% increase across all product lines, even if you’ve updated every price on the shelf, you could still have a fair amount of paint quoted at the old prices.
+
+## Fewer customers visited independent flooring stores online
+
+Cyncly looked at more than 2,000 independent flooring retailer websites and found that **buyer visits were down 21% year over year**. Phone leads fell even faster than leads from online forms.
+
+We’d be curious to see how that last comparison looks at your store. If you judge how much business your website brings in by how often the phone rings, you may be missing a growing share of the customers who do get in touch.
+
+## Costello’s Ace and Aboff’s Paints expand
+
+Costello’s Ace plans to open stores in New Jersey and Pennsylvania, and Aboff’s Paints acquired Vienna Paint in Virginia.
+
+## Watering displays and making payroll
+
+A couple of practical reads we liked in April: *Green Profit* had ideas for how to keep your displays watered, and *Paint & Decorating Retailer* offered ideas for managing payroll.
+
+For those of you comparing notes with other paint stores, payroll runs around 24% to 25% of sales.

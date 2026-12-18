@@ -49,6 +49,24 @@ links:
     take: "The One Big Beautiful Bill Act makes the pass-through business deduction permanent. Talk to your accountant about greenhouse and retail benefits."
 ---
 
-September's pages are about what makes a sale: a plant that is not the regular kind, a layout that meets customers where they are, a soil display that puts soil in the cart, and a small offer on a customer's birthday.
+We devoted our September pages to what gets a customer to buy a plant, what gets them to add a bag of soil to their cart and what might get them to come back to your Garden Center.
 
-Outside the store, tariffs and a new tax law are still working their way through the trade. Tariffs hit cover pots on orchids, and the new law makes a pass-through deduction permanent.
+Some of what drives those sales is what you choose to carry, including the more unusual plants. Some of it is where you put things relative to where your customer is standing.
+
+## Selling the unusual
+
+If you’re deciding whether to carry an unusual plant, we’d give some weight to the possibility that what makes you a little unsure about carrying it (how unusual it is!) may be exactly what gets a customer to buy it.
+
+As for layout, we’d start by standing where your customers stand when they’re picking out a plant. Can you see the soil display from there?
+
+A soil display can get more customers to add soil to their carts, so we’d spend some time looking at where you have the display relative to the plants your customers are buying.
+
+And one promotion we like is a small offer on a customer’s birthday. You can give that particular customer a reason to come back to the Garden Center without discounting anything for everybody else.
+
+## Tariffs and the new tax law
+
+Both tariffs and the new tax law continue to affect the garden trade.
+
+If you sell orchids, one place to look for the impact of tariffs is the cover pot. When you’re figuring out what it costs you to put a potted orchid on display, we’d look at how much you’re paying for the pot separately from what you’re paying for the orchid.
+
+On the tax side, the new law made the pass-through deduction permanent. If you run your Garden Center as a pass-through business and qualify for the deduction, you can now factor it into your longer-term plans.

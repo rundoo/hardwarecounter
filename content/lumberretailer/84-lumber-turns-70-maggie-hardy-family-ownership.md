@@ -13,20 +13,42 @@ sources:
     url: "https://www.hbsdealer.com/hardy-honored-heinz-history-center"
 ---
 
-84 Lumber marked its 70th anniversary on Nov. 17 at its store in Bridgeville, Pa. Associates, customers, vendors and family attended, and the Office of Governor Shapiro issued a proclamation, according to Building Products Digest. The company donated $70,000 to the Fisher House Foundation, which builds homes near military and VA medical centers.
+84 Lumber celebrated its 70th anniversary Nov. 17 at its store in Bridgeville, Pa., with associates, customers, vendors and family. The office of Governor Shapiro issued a proclamation for the occasion, according to Building Products Digest.
 
-HBSDealer's account focuses on what owner and president Maggie Hardy said. Her father, Joe, and her uncles Bob and Norman started the company with little background in construction. "We're blessed to be family owned," she said. Private ownership means decisions are made "for the right reasons, not because we're looking at the stock price, but because we're looking at the future and the integrity of the company itself and what that means." She noted that many veteran staff in the room had an average tenure of more than 40 years.
+84 Lumber donated $70,000 to Fisher House Foundation, which provides homes near military and VA medical centers.
 
-The numbers are large. The company was founded in 1956 by Joseph A. Hardy III and his brothers and by 1970 had grown to 229 stores. Hardy III turned operations over in 1992 to Maggie, then 26, and HBSDealer reported in June 2025 that sales passed $1 billion in 1993, $2 billion in 2002, $4 billion in 2020 and $8.7 billion in 2022. In June 2025 the Senator John Heinz History Center named her a 2025 History Maker in the business category, a category in which it has also honored her father. Today 84 Lumber has 320 facilities in 34 states and over 7,500 staff.
+## Maggie Hardy on family ownership
 
-Its stated plans lean toward manufacturing and services: more floor and roof trusses and wall panels, plus installed sales, multifamily hubs, engineered wood product centers and door shops.
+In its coverage of the anniversary, HBSDealer focused on the case owner and president Maggie Hardy made for keeping the company in the family.
 
-What it means for an independent yard:
+“We're blessed to be family owned,” Hardy said. She said private ownership allows the family to make decisions “for the right reasons, not because we're looking at the stock price, but because we're looking at the future and the integrity of the company itself and what that means.”
 
-First, a large competitor is telling the market its strategy is long-term and family-run. That is the same pitch an independent makes, so the independent has to show it in service.
+Hardy had a pretty good example of what that long-term approach looks like right there in the room. Many of the veteran staff in attendance had been with 84 Lumber for an average of more than 40 years.
 
-Second, the growth plan matters more than the anniversary. Component plants, door shops and installed sales are product lines, not new stores. For a yard near an 84 Lumber location, the question is how you compete on trusses, doors and installation, not only on lumber and hardware.
+Hardy’s father, Joseph A. Hardy III (Joe), and her uncles Bob and Norman had little background in construction when they started 84 Lumber in 1956. By 1970, they had 229 stores.
 
-Third, tenure is a visible strength. Hardy pointed to veteran staff averaging more than 40 years. Independents often have this too, so say so on your website and quotes.
+In 1992, Joe turned operations over to Maggie. She was 26.
 
-Fourth, succession. Hardy took over at 26. If you have a family member or manager in their twenties or thirties who could run the yard, now is the time to give them real authority.
+According to a June 2025 report from HBSDealer, 84 Lumber passed $1 billion in sales in 1993, $2 billion in 2002 and $4 billion in 2020. Just two years later, in 2022, sales reached $8.7 billion.
+
+In June 2025, the Senator John Heinz History Center honored Maggie Hardy as a 2025 History Maker in business, the same category in which it honored her father.
+
+Today 84 Lumber has 320 facilities across 34 states and employs over 7,500 people.
+
+## Where 84 Lumber plans to grow
+
+For those of y’all who run a yard near an 84 Lumber location, we think the growth plans are the bigger news here.
+
+84 Lumber is putting an emphasis on manufacturing and services. It plans to make more floor trusses, roof trusses and wall panels, and its plans include installed sales, multifamily hubs, engineered wood product centers and door shops.
+
+We’d look at that list in terms of **which product lines you compete on** rather than how many new stores 84 Lumber plans to open. Between the component plants, door shops and installed sales, you could find yourself competing with 84 Lumber on trusses, doors and installation in addition to lumber and hardware.
+
+## Making the case for your own family business
+
+What struck us about Hardy’s pitch is how familiar we imagine it sounds to an independent yard owner. Your family runs the business and you can make decisions based on what you think is best for the company over the long haul. So can a competitor that did $8.7 billion in sales in 2022!
+
+We think the best way to make that case to a contractor is to show them what they get out of it in the way of service.
+
+Take the veteran staff Hardy pointed out in Bridgeville. Independent yards often have staff with similarly long tenures, but how would a contractor getting a quote from you for the first time know that? If the staff member who put together the quote has been with your yard for 40 years, we’d put that right on the quote (and on your website).
+
+And if you have a family member or a manager in their 20s or 30s who you think might run the yard someday, we’d give them some real authority now. At 26, Maggie Hardy was running 84 Lumber.

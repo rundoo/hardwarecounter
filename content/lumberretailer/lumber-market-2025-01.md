@@ -19,10 +19,24 @@ sources:
     url: "https://fastmarkets.com/?p=75955"
 ---
 
-The producer price index for lumber (WPU081) was 264.294 in January, down 0.6% from 265.797 in December. The softwood lumber index (WPU0811) was 267.542, down 1.8% from 272.406. Housing starts (HOUST) were 1.353 million at a seasonally adjusted annual rate, against 1.494 million in December. Building permits (PERMIT) were 1.463 million, against 1.467 million. Compared with January 2024, WPU081 was up 7.2% and WPU0811 was up 9.5%. Against October, three months earlier, WPU081 was up 2.4%. Permits ran 110 thousand above starts, which is the gap between what builders were approved to build and what they actually began. For scale, a 0.6% move on a $10,000 framing package is about $57, which is the kind of change that separates a quote that holds from one that loses margin.
+The producer price index for lumber fell 0.6% in January, from 265.797 in December to 264.294. Softwood lumber fell a bit more, 1.8%, from 272.406 to 267.542.
 
-Trade coverage described a flat market with tariffs as the open question. Madison's Lumber Reporter put Western SPF 2x4 at US$445 per thousand board feet for the week ending January 17, up $3, or 1%, from a year earlier. Fastmarkets reported that buyers "had few immediate needs and were content operating with lean inventories," while traders disagreed on whether the threatened tariffs would take effect.
+For an independent lumber yard, we’d keep quote windows short on dimensional lumber and **quote off what it’ll cost you to replace the lumber**, not what you paid on last month’s invoice. We’re comfortable buying lean while prices aren’t moving much, and we’d wait for an answer on tariffs before stocking up ahead of sales.
 
-A flat market with a tariff risk argues for short quote windows on dimensional lumber. Lean buying is fine while nothing is moving, but hold off on stocking ahead of sales until the tariff question is settled, and price quotes to replacement cost, not last month's invoice.
+## How flat was the market?
 
-Index values are as shown in the FRED data today and may be revised.
+A flat market was the theme of January’s trade coverage. For the week ending January 17, Madison’s Lumber Reporter put Western SPF 2x4 at US$445 per thousand board feet, up all of $3 (1%) from a year earlier.
+
+Zoom out to lumber more broadly and the comparison to a year ago looks quite a bit different. Even after January’s decline, the producer price index for lumber was **up 7.2% from January 2024** and softwood lumber was up 9.5%. The lumber index was up 2.4% from just three months earlier, in October.
+
+To put January’s move in dollar terms, on a $10,000 framing package, the 0.6% drop works out to about $57 (using the index values before rounding the percentage). If your replacement cost falls that much, you have a little room to honor an outstanding quote. If it goes the other way and you honor the quote, that $57 comes out of your margin.
+
+## Housing starts fell, permits barely moved
+
+Housing starts fell from a seasonally adjusted annual rate of 1.494 million in December to 1.353 million in January. Building permits went from 1.467 million to 1.463 million.
+
+That puts the gap between permits and starts at 110,000 = 1,463,000 approvals minus 1,353,000 actual starts, both at annual rates. If you’re deciding how much framing lumber to buy, we’d be careful about counting on those approvals for immediate sales.
+
+Fastmarkets reported that buyers “had few immediate needs and were content operating with lean inventories,” and traders disagreed on whether the threatened tariffs would actually go into effect. We’d sooner shorten the time we’re willing to hold a price on a framing package than buy the lumber in anticipation of a sale we haven’t made yet.
+
+*Data note: The FRED series are WPU081 (lumber), WPU0811 (softwood lumber), HOUST (housing starts) and PERMIT (building permits). The index values are what FRED shows today and may be revised.*

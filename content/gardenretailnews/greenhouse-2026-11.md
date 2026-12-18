@@ -49,6 +49,23 @@ links:
     take: "Jennifer Polanz on the Pollinator Partnership's Pollinator Steward Certification and a habitat project she keeps putting off."
 ---
 
-November closed the BFG Supply story. Griffin Greenhouse Supplies finalized the purchase of BFG assets, including five facilities, for $27.4 million.
+The BFG Supply saga came to an end in November when Griffin Greenhouse Supplies closed on its $27.4 million purchase of BFG’s assets, including five facilities.
 
-On the demand side, YipitData's summer recap points to Amazon taking share from big box stores, and the Floral Marketing Fund finds houseplant owners buy less often but own more. A Cleveland store tour gives fall display ideas past the mum.
+If you bought from BFG, we’d start by asking Griffin which of those five facilities will serve your Garden Center and what, if anything, will change about how you buy.
+
+## Houseplant owners are buying less often
+
+A couple of findings caught our attention on the demand side:
+
+1. **Where people buy**: In its summer recap, YipitData found that Amazon gained market share at the expense of the big box stores.
+2. **How often people buy**: The Floral Marketing Fund found that houseplant owners are buying plants less often, but they own *more* plants.
+
+It’s tempting to read the first finding as good news for independent Garden Centers (the big box stores are losing share!), but it tells us where that share went and very little about how independents did.
+
+On the houseplant side, we’d be curious to see how often your existing houseplant customers came back to buy more plants and how many they bought each time. You could sell just as many plants to those customers and still see them in your store a lot less often.
+
+## Fall displays beyond mums
+
+A Cleveland store tour offered up some ideas worth borrowing for fall displays. What we liked about the focus on fall was the reminder that mums aren’t your only option.
+
+When you’re planning next fall’s displays, we’d try a little exercise: If you took the mums out, what else in your Garden Center would you put front and center?

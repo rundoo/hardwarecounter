@@ -14,36 +14,46 @@ sources:
     url: "https://rundocs.com/help/rundoo-ai/ai-agents/"
 ---
 
-Hardware Counter is published by Rundoo, which makes Dooey. Dooey is one example below, next to other systems.
+In its September 1 roundup, Distribution Strategy Group found AI showing up inside the systems businesses already use to receive orders, manage customer relationships and process sales, rather than in a separate assistant app.
 
-## Two ways AI reaches the counter
+For an independent hardware store, we think the choice of what to buy depends in large part on where the information you need is when you sit down at the order desk. Is it in an email thread with a contractor or is it already in your POS?
 
-Distribution Strategy Group's September 1 roundup describes AI being built into the systems where orders are received, customers are managed and transactions are processed, rather than offered as a separate assistant. It covers Conexiom Relay, which turns email threads, spreadsheets, handwritten notes, images and text messages into transaction data that can move into ERP systems. It also covers WizCRM, built for wholesalers and distributors, whose WizPilot assistant helps reps create follow-up tasks and spot customers who may be ready to reorder, and helps managers find aging quotes. WizCommerce turns purchase orders and requests for quotes from emails, PDFs, scans and other formats into structured orders and quotes for review. These tools sit between a customer's messy paperwork and the back-office system.
+*Disclosure: Rundoo publishes Hardware Counter and makes Dooey, one of the assistants Distribution Strategy Group profiled in the roundup.*
 
-The same article profiles Rundoo, which takes the other route and builds the assistant into the system that runs the store. It describes that approach as building the technology into the underlying system used to manage the business, instead of selling an individual AI application.
+## When the information is in the contractor’s email
 
-## What the built-in approach looks like
+If you get a steady stream of purchase orders and requests for quotes from customers, a standalone tool can do a lot of the work of getting what the customer sent you into your back-office system. Two examples from the roundup:
 
-Dooey, Rundoo's assistant, started with reporting on sales and margins and has expanded into ordering, email drafting and sales assignments, according to the roundup. Rundoo's documentation describes two modes. In Chat you ask now, such as which vendors have not shipped in 30 days or how much a contractor account owes. In Routines, you set a schedule and the staff who should receive the result. A routine can email or text a summary, or leave a drafted order waiting in Orders. Just ask Dooey, then check the answer against the report.
+- **Conexiom Relay** turns email threads, spreadsheets, handwritten notes, images and text messages into transaction data for an ERP system. Distribution Strategy Group reported accuracy above 95% across Conexiom’s automation platform. That’s Conexiom’s own figure and it’s for the platform as a whole, not Relay alone.
+- **WizCommerce** takes purchase orders and requests for quotes that come in via email, PDFs, scans and other formats and turns them into structured orders and quotes for you to review before you use them.
 
-Dooey can also create records, such as vendors, customers and custom price rules. Rundoo says it acts under the asking person's own login, shows a plan first before deleting records, changing prices or touching more than about 10 records, and does not sell store data or use it to train models.
+The roundup also covered WizCRM, a customer management system for wholesalers and distributors. Its assistant, WizPilot, helps sales reps create follow-up tasks, identifies customers likely to reorder and surfaces aging quotes for managers.
 
-## Why placement matters
+## When the information is already in your POS
 
-PYMNTS argues that an assistant embedded in the operating layer can see inventory, transactions, customer accounts and purchasing at once, and that its advantage "is not simply intelligence. It is context." The tradeoff is that a built-in assistant works from the records in its own system, while a steady stream of unstructured customer paperwork is the job the order-desk tools are built for.
+Rundoo took the approach of building an assistant into the system a store uses to run the business rather than selling an individual AI app. According to Distribution Strategy Group, Rundoo’s assistant, Dooey, started with reporting on sales and margins and has since expanded into ordering, drafting emails and making sales assignments.
 
-## A fair comparison
+PYMNTS argues that the advantage of putting an assistant in the system that runs the business “is not simply intelligence. It is context.” The assistant can draw on inventory, sales, customer accounts and purchasing records. Of course, it’s also limited by what’s in that system.
 
-- **Standalone intake tools** fit if your problem is a stream of unstructured orders from customers or vendors. Conexiom reports accuracy above 95% across its automation platform, according to the roundup. That is the company's own figure.
-- **Built-in assistants** fit if your problem is finding answers and drafting work from your own store's records.
-- **Both** may be needed by a large distributor, while a single-store owner may only need one.
+Rundoo’s documentation describes two ways to use Dooey:
 
-## Questions to ask
+1. **Chat** is for questions you want answered now, eg which vendors haven’t shipped you anything in 30 days or how much a contractor owes you on their charge account. You can ask Dooey, then pull up the report and compare the two answers.
+2. With **Routines**, you schedule the work and specify which staff members should get the results. A routine can send a summary by email or text, or draft a purchase order and leave it in Orders.
 
-- Does the assistant read live data from the POS, and which permissions does it follow?
-- What can it change, and what needs your approval?
-- Is your data used to train models or shared with other customers?
-- Can you see the source report behind each answer?
-- What is billed per user or per use?
+Dooey can also create vendor and customer records and custom price rules. Rundoo says Dooey acts through the login of the staff member making the request and shows them its plan before deleting records, changing prices or taking an action that affects more than about 10 records. Rundoo says it doesn’t sell store data or use it to train models.
 
-Pick one weekly question you already ask, run it by hand and through the tool, and compare the answers before you trust it with a purchase order.
+## Which would we try first?
+
+If you spend a ton of time getting information out of paperwork that comes in all different formats from customers or vendors, we’d try a standalone intake tool first. If you’re pulling reports from your POS every week to figure out what to put on a purchase order, we’d try an assistant built into the POS that can use those same records to draft it.
+
+A large distributor may need both. If you run a single store, you may only need one.
+
+Either way, here’s what we’d ask the software provider:
+
+- Does the assistant have access to live data in my POS?
+- Whose permissions does it follow? What can it change on its own and what do I have to approve first?
+- Do you use my store’s data to train models? Do you share it with other customers?
+- Does each answer link back to the report it came from?
+- What do I pay per staff member and what do I pay each time I use it?
+
+For the first test, pick a question you already answer every week. Answer it by hand, then ask the assistant the same question. We wouldn’t trust it with a purchase order until we’d compared the two answers.

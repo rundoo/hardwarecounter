@@ -72,6 +72,34 @@ links:
     take: "The alliance's roughly 40 members each do at least $10 million a year, so a buying group like this is the scale you compete against."
 ---
 
-March began with a look back at the fourth quarter. The Independent Retailer Index showed average sales up 0.6% with flat transaction counts, while Home Depot, Lowe's and Tractor Supply posted modest gains and cautious outlooks. NRF forecast 4.4% retail sales growth for 2026, helped by larger tax refunds early in the year. Paint prices rose in every segment, yet J.D. Power found satisfaction with value still holding up.
+Looking back at the fourth quarter, the Independent Retailer Index showed a 0.6% increase in sales on average, with transaction counts flat. Home Depot, Lowe’s and Tractor Supply all posted modest gains and all three were cautious about the year ahead.
 
-Costs and programs filled the rest of the month. Card swipe fees reached a record $198.25 billion in 2025, renewing calls for reform, and Illinois' new PaintCare program has already signed 345 partners. Trex pointed to strong homeowner interest in outdoor living, Hardware Connection urged stores to plan the holidays early, and the month closed with a garden center sale near Kansas City.
+The number we’d pay the most attention to in the March news is the one that didn’t budge. With transaction counts flat, independents got a little more out of each sale on average. If your sales were up for the quarter, how much of that came from checking out more customers and how much came from higher prices on the products you sold them?
+
+## NRF forecasts 4.4% growth for 2026
+
+NRF expects retail sales to grow 4.4% in 2026, with larger tax refunds helping sales early in the year.
+
+That 4.4% is a forecast for retail as a whole. Even if you see that much growth at your hardware store this spring, we’d be a little cautious about counting on the same growth for the rest of the year given the timing of those refunds.
+
+## Paint prices are up in every segment
+
+Despite higher paint prices in every segment, J.D. Power found that customers’ satisfaction with the value they’re getting for their money is holding up.
+
+If you’re debating how much of a cost increase to pass along to your customers, we think that’s encouraging. We’d look at how many gallons you’re selling at the higher prices, too. You can sell fewer gallons and still be up in paint sales dollars.
+
+In Illinois, PaintCare has signed up 345 partners for its new program.
+
+## Swipe fees hit a record $198.25 billion
+
+Card swipe fees totaled $198.25 billion in 2025, a record that’s prompted renewed calls for reform.
+
+We’d pull out your card processing statements for 2025 and divide what you paid in fees by your total card sales. Then do the same for the prior year. If you paid more in fees in 2025, that’ll tell you how much more (if anything) you paid as a percentage of each card sale.
+
+## Outdoor living and a reminder about the holidays
+
+Trex reports strong homeowner interest in outdoor living. For an independent hardware store, we’d be curious how much of that interest is showing up in quotes and how many of those customers are coming back to buy the materials.
+
+And yes, it’s March, but Hardware Connection is encouraging stores to get an early start on planning for the holidays.
+
+One more item to close out the month: a garden center sale near Kansas City.

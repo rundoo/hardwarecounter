@@ -78,6 +78,28 @@ links:
     take: "Its CEO cites persistently soft hard surface demand even as it grows, so a flooring department needs service and install help to stand out."
 ---
 
-October brought new costs and softer demand. A 10% tariff on lumber and timber imports took effect on Oct. 14, cabinet and furniture tariffs are set to rise in January, and single-family permits keep slipping. Retail sales slowed in September, with building and garden supply stores down from a year earlier.
+October brought independent hardware stores higher costs and softer demand. A 10% tariff on lumber and timber imports took effect Oct. 14, single-family permits continued to decline and flooring makers reported soft demand.
 
-Inside the independent channel the news was better. Do it Best and True Value reported fiscal 2025 revenue of $4.7 billion and strong gains in lawn and garden, hardware and farm and ranch. Ace added buy now, pay later at the register, and the penny is fading from bank supply. Farm customers are cautious on spending, and flooring makers report soft demand.
+The better news came from the independent channel. Do it Best and True Value reported $4.7 billion in revenue for fiscal 2025, with strong gains in lawn and garden, hardware and farm and ranch.
+
+## What’s going to cost more?
+
+In addition to the 10% tariff now in effect on lumber and timber imports, tariff increases are planned for January on cabinets and furniture.
+
+If you sell lumber, we’d start with the quotes you have outstanding. For any lumber you’ll need to buy to fill those quotes, check with your vendor on what you’ll pay now and see how much margin you’d make at the price you quoted. A 10% tariff on imports doesn’t tell you how much more (if anything) you’ll pay your vendor.
+
+For cabinets and furniture, we’d ask about January pricing before putting together quotes for jobs that’ll carry over into the new year.
+
+## Where demand is soft
+
+Retail sales growth slowed in September, and sales at building and garden supply stores came in below where they were a year earlier. That’s a combined figure for building and garden supply stores, so we can’t tell from it how garden supply stores did on their own.
+
+For stores that sell to contractors, we’d look at how many quotes you’re getting asked to put together for new single-family homes and how many of those quotes are turning into sales. With permits continuing to decline, you could be winning just as much of the work you quote and still have less work coming your way.
+
+Farm customers are also spending cautiously. That may seem at odds with the strong fiscal 2025 gains Do it Best and True Value reported in farm and ranch, but for purposes of deciding how much inventory to buy now, we’d put more weight on what your own farm customers have been buying lately.
+
+## At the counter
+
+Ace added a buy now, pay later option at the register. If you’re considering offering it, we’d ask what it’ll cost you on a sale and compare that with what you pay when the same customer uses a credit card.
+
+On the cash side, pennies are getting harder to come by at banks. If you’re the one who goes to the bank for change, we’d ask how many rolls you can get before you’re down to the last one in the drawer.

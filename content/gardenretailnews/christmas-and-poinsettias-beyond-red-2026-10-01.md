@@ -13,22 +13,32 @@ sources:
     url: "https://www.greenprofit.com/Article?articleid=28214"
 ---
 
-By mid-November, Green Profit says, big-box retailers have stacked carts full of uniform red 6-in. poinsettias at prices independents can't match. Three Green Profit stories show how garden centers answer that.
+By mid-November, the big-box retailers had carts loaded with 6-in. red poinsettias at prices independent Garden Centers couldn't match. We looked at three stories in *Green Profit* to see what independents were doing about it.
 
-## Poinsettias
+One number that stood out to us: of the 150,000 finished poinsettias Plantpeddler produces in Cresco, Iowa, **only 40% are red**. The other 60% are novelties, marbled poinsettias, bicolors and mixes. As Mike Gooder, CEO of Plantpeddler, put it, "we don't believe in playing the commodity game."
 
-Mike Gooder, CEO of Plantpeddler in Cresco, Iowa, said only 40% of its 150,000 finished poinsettias are red, and the rest are novelties, marbled, bicolors and mixes. He said, "we don't believe in playing the commodity game." When the company added painted poinsettias to its open house, he saw a younger crowd and families arrive.
+## What else can you put on the cart?
 
-Sizes matter too. Kate Terrell of Wallace's Garden Center in Bettendorf, Iowa, grows 10-in. baskets and 12-in. deco pots, and also pixie poinsettias in 4-in. and 5-in. pots. Painted poinsettias are not for everyone. K&W Greenery paints about 300 a year. A January 2026 column found that Smith's Gardentown in Wichita Falls, Texas, won't sell painted ones, and Ken's Gardens in Pennsylvania said they are "not the hot item they were 10 years ago, but some people still want them."
+We'd use Plantpeddler's 40% red as a point of comparison when you sit down to decide how much of each color to grow or buy for next Christmas. And even if you want to stick with red, you can grow (or buy) a bigger plant.
 
-## A Christmas shop that starts in July
+Kate Terrell at Wallace's Garden Center in Bettendorf, Iowa, goes bigger with 10-in. baskets and 12-in. deco pots. She also goes quite a bit smaller with pixie poinsettias in 4-in. and 5-in. pots.
 
-At Bob's Garden Center in Egg Harbor Township, New Jersey, Christmas is roughly 20% of annual sales. Work starts around July 1, when spring hardgoods move out and leftover Christmas stock comes back. The store has about 50 decorated trees and wants most of the shop finished by October 1.
+We think there's a particularly good case for going bigger. A 10-in. or 12-in. poinsettia is a Christmas gift in a way that a 6-in. pot of red poinsettias isn't.
 
-## What it means for an independent garden center
+### What about painted poinsettias?
 
-- **Diversify the color mix.** Plantpeddler's 40% red is a useful benchmark for a store that wants to avoid the commodity.
-- **Grow or buy bigger.** A 10-in. or 12-in. plant is a gift, and a 6-in. red pot is not.
-- **Decide on paint.** It sells in some stores and not in others. Test a small run and record the result.
-- **Commit to the department.** The author of the Bob's story writes that customers have to know you are serious, and that depth is different from owning too much inventory.
-- **Have a leftover plan.** On December 27, one columnist found box-store poinsettias marked down 75%, and a Pennsylvania garden center had reduced its stock by the same amount.
+When Plantpeddler added painted poinsettias to its open house, Gooder noticed younger people coming and families attending together.
+
+The appeal at retail seems pretty limited, though it varies a ton by store. K&W Greenery paints about 300 poinsettias a year.
+
+A January 2026 *Green Profit* column reported that Smith's Gardentown in Wichita Falls, Texas, doesn't sell painted poinsettias at all. According to Ken's Gardens in Pennsylvania, they're "not the hot item they were 10 years ago, but some people still want them."
+
+We'd try a small run and write down how many you painted and how many you actually sold.
+
+## Christmas starts July 1 at Bob's Garden Center
+
+At Bob's Garden Center in Egg Harbor Township, New Jersey, Christmas accounts for roughly 20% of annual sales. Around July 1, as soon as the spring hardgoods are cleared out, the leftover Christmas merchandise comes back out and setup begins. Bob's decorates about 50 trees and aims to have most of the shop done by October 1.
+
+We liked a distinction the author of the *Green Profit* story on Bob's made. If you're going to have a Christmas department, you need enough depth in the department that customers can tell you're serious about Christmas. That's different from buying a ton of inventory.
+
+We'd make a plan now for what you'll do with whatever's left on December 27. One *Green Profit* columnist saw poinsettias at the big-box stores marked down 75% that day. A Pennsylvania Garden Center had cut its poinsettia stock by 75%.

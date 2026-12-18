@@ -43,6 +43,10 @@ links:
     take: "Watters Garden Center in Prescott, Arizona raises money for the education of needy children, pet rescues and food banks. It is a reminder that community work is also local marketing."
 ---
 
-January is when independent garden centers look back at the year just ended and decide how hard to buy for spring. This month's reading says the same thing from several angles: 2024 was soft, and a careful start to 2025 is the sensible plan.
+2024 was a soft year for independent garden centers, and we think you’d be wise to start 2025 a little cautiously. This month’s reading list says pretty much the same thing from several angles.
 
-The rest of the list is the practical side of the season. A petunia brand that turns 30, a Color of the Year that surprised one editor, the winter gift and garden markets, and one Arizona store that treats giving back as part of its marketing.
+The tricky thing about January is that just as you’re sitting down to figure out how you did last year, you’re already making buying decisions for spring. We’d keep that soft 2024 in mind as you decide how much to buy at the winter gift and garden markets.
+
+We’ve also got some practical reading on getting ready for spring, a look at a petunia brand that turns 30 this year and a Color of the Year that caught one of us by surprise.
+
+And in Arizona, we take a look at how one garden center has made giving back to charity part of its marketing.

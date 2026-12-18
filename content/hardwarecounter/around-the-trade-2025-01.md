@@ -78,6 +78,33 @@ links:
     take: "Builders still report cancellations climbing as mortgage rates near 7%. Lean on repair and remodel customers over new-build work this spring."
 ---
 
-January opened with a hard reminder of how local this business is. Wildfires in the Los Angeles area destroyed Altadena Hardware, a store that had served its town for over 80 years, while other independents showed how niche services and steady growth keep customers loyal. Holiday retail sales came in above the National Retail Federation forecast, though shoppers stayed budget conscious. Paint and sundries led cross-purchases in a home improvement study, a good prompt to merchandise related items together.
+In January, the wildfires in the Los Angeles area destroyed Altadena Hardware, which had served the town of Altadena for over 80 years.
 
-The money picture was mixed across segments. Garden centers ended 2024 with sales down about 5%, flooring's share of remodel budgets fell to 6%, and builder confidence sat at 47. LBM dealmaking touched twice as many locations as in 2023, so more of your suppliers may be changing hands. Feed stores get a new path for approving ingredients, and paint dealers who carry PPG's old architectural line should watch the new Pittsburgh Paints name.
+For all the time we spend looking at national retail sales, we got a particularly sad reminder in January of just how local the hardware business is. We think part of what keeps customers loyal to independents is the niche services you offer and the steady growth of your store over the years.
+
+## What else do customers buy?
+
+Holiday retail sales came in above the National Retail Federation’s forecast, though customers were still watching their budgets.
+
+Of more interest to us for those of you deciding what to put where in your store, a home improvement study found that **paint and sundries topped the list of products customers bought along with something else**.
+
+We’d look at those purchases from the other direction, ie, what else was the customer buying when they bought paint or sundries? If you find you sell a particular sundry over and over again with a product in another department, we’d try stocking some of it alongside that product too.
+
+## A soft year for Garden Centers
+
+The financial picture varied quite a bit by segment:
+
+- **Garden Centers** finished 2024 with sales down about 5%.
+- Flooring’s share of the remodeling budget fell to 6%.
+- Builder confidence came in at 47.
+
+If you sell flooring, we’d pay particular attention to that *share* of the budget. Even if your customers spend just as much on a remodel as they did before, you can still see flooring sales fall if less of that money goes toward floors.
+
+## Who owns your vendor?
+
+Dealmaking picked up in lumber and building materials (LBM), with deals covering twice as many locations as in 2023. We’d take a look at the list of locations involved to see if any of your vendors are changing hands.
+
+A couple other changes to keep an eye on, depending on what you sell:
+
+- **Feed**: There’s a new path for getting feed ingredients approved.
+- If you carry PPG’s old architectural paint line, the new name to look out for is **Pittsburgh Paints**.

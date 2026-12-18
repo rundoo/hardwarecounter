@@ -11,18 +11,30 @@ sources:
     url: "https://www.hbsdealer.com/nlbmda-weighs-canadian-duty-dustup"
 ---
 
-The U.S. Department of Commerce has said it plans to raise duties on Canadian softwood lumber to a combined 34.45 percent, up from the 14.5 percent it set in 2024, HBSDealer reported on April 8. The rates are preliminary and will not be finalized until late summer or early fall at the earliest.
+The U.S. Department of Commerce plans to more than double the combined duty on Canadian softwood lumber, from 14.5% set in 2024 to 34.45%, HBSDealer reported April 8. The rates are preliminary, and the earliest we’ll see final rates is late summer or early fall.
 
-The National Lumber and Building Material Dealers Association explained the pieces the next day. The countervailing duty is set to go from 6.74 percent to 14.38 percent. Combined with the higher anti-dumping rate Commerce signaled in early March, the total would more than double to 34.45 percent. NLBMDA said Commerce may still modify the preliminary determination before it becomes final.
+If you run an independent yard, your wholesaler may start quoting you lumber at a price that assumes the full 34.45% well before Commerce settles on a number. We’d ask your wholesaler now how much of the proposed increase they’re figuring into your quotes and whether they’ll adjust the price later if Commerce changes the rate.
 
-Two points keep this from being a simple price increase. First, these duties are separate from tariffs. Duties come out of Commerce's analysis of whether Canadian producers sell below cost and receive subsidies. Tariffs can be enacted by the president. HBSDealer noted that lumber was exempted from the first round of tariffs announced by President Trump but could still be added later, and if so would stack on top of the duty rate. NLBMDA likewise said lumber was spared for now for USMCA-compliant goods, and that additional tariffs may still come.
+## How Commerce got to 34.45%
 
-Second, the two sides disagree sharply. British Columbia Premier David Eby said Commerce would "more than double countervailing duties imposed on Canadian softwood lumber, driving up housing costs for Americans." Andrew Miller, chairman of the U.S. Lumber Coalition, said the 34.45 percent figure "substantiates yet again the everyday egregious harm to the U.S. industry by Canada's abusive dumping and subsidies practices."
+There are two duties on Canadian softwood lumber. As the National Lumber and Building Material Dealers Association (NLBMDA) explained April 9, Commerce proposes raising the countervailing duty from 6.74% to 14.38%. Add in the higher anti-dumping rate Commerce signaled in early March and you get to 34.45%.
 
-NLBMDA's position is that the new duties "will pass down increased costs to consumers and impact small business growth." It has submitted comments to Commerce arguing that additional tariffs "would be duplicative in nature and counterproductive to the administration's broader policy objectives," and has met with lawmakers and with Quebec's economy minister.
+NLBMDA said Commerce could still change its preliminary finding before it makes the rates final.
 
-What it means for an independent yard:
+## Didn’t lumber get a tariff exemption?
 
-The rate is not final, but your supplier may build it into price quotes before the final number is known. Ask your wholesaler how they are treating it, and whether you will see adjustments later if the final rate changes.
+Yes, for now. President Trump exempted lumber from his first round of tariffs. NLBMDA said the current reprieve covers goods that comply with the U.S.-Mexico-Canada Agreement (USMCA).
 
-Do not quote long-dated jobs at a flat lumber price without a price-adjustment clause. The final rate and any added tariffs are unsettled through the summer.
+The 34.45% is all duties, no tariffs. Commerce sets the duties based on its review of whether Canadian producers sell lumber below cost and whether they receive subsidies. The president has the authority to impose tariffs, and HBSDealer reported that Trump could still add lumber. Any tariffs would go **on top of** the combined duty.
+
+## Where the industry stands
+
+British Columbia Premier David Eby said Commerce would “more than double countervailing duties imposed on Canadian softwood lumber, driving up housing costs for Americans.”
+
+U.S. Lumber Coalition Chairman Andrew Miller said the 34.45% rate “substantiates yet again the everyday egregious harm to the U.S. industry by Canada's abusive dumping and subsidies practices.”
+
+NLBMDA said the new duties “will pass down increased costs to consumers and impact small business growth.” In comments submitted to Commerce, the association argued that additional tariffs “would be duplicative in nature and counterproductive to the administration's broader policy objectives,” and it’s met with lawmakers and Quebec’s economy minister.
+
+## Quoting jobs through the summer
+
+If you’re quoting a job today and the contractor won’t need the lumber for months, we’d avoid committing to a flat lumber price. Put a price-adjustment clause in the contract. Through the summer, you’ll still have two open questions: where Commerce lands on the combined duty and whether Trump adds a tariff on top of it.

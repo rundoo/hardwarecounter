@@ -60,6 +60,30 @@ links:
     take: "Mohawk names Paul De Cock CEO effective September 30, so check with your rep on whether anything changes in your program."
 ---
 
-July brought scoreboards. The NRF Top 100 list had Ace Hardware at No. 19 and True Value Co. at No. 67, and the NRF said smaller hardware retailers are doing well on home maintenance and smaller projects. PPG and Sherwin-Williams both reported higher second-quarter sales, with Sherwin-Williams guiding to mid to high single-digit growth for the year. The Independent Home Improvement Conference, set for the end of the month in Orlando, put tariffs, margins, succession and AI on the agenda.
+Ace Hardware ranked No. 19 and True Value Co. No. 67 on the National Retail Federation’s Top 100 list in July. For those of you who run an independent hardware store, we think the more interesting part of the NRF’s analysis was where it saw strength for smaller hardware retailers: home maintenance and smaller projects.
 
-Garden centers got practical advice in Green Profit's July issue, from building a written plan to admitting that organic search and social have real costs. One small New Jersey garden center showed how a café and events can lift a tight space. In flooring, Mohawk posted second-quarter sales of $3.0 billion and announced a CEO change, and released a sustainability report with recycling gains.
+If you’re looking at how your store did in the second quarter, we’d be curious how much of your business came from customers fixing up what they already own and how that held up relative to the bigger jobs.
+
+## Paint makers report higher sales
+
+PPG and Sherwin-Williams both reported sales increases for the second quarter. Sherwin-Williams expects mid-to-high single-digit growth for the full year.
+
+One thing we’d look at in your paint department alongside the sales dollars is how many gallons you sold. If your sales were up for the quarter, how much of that came from selling more paint?
+
+## Tariffs and margins on the agenda in Orlando
+
+The Independent Home Improvement Conference heads to Orlando at the end of July. Tariffs, margins, succession and AI are all on the agenda.
+
+For those of you going to Orlando, we’d take a few examples of products where your cost has gone up and compare notes with other owners on how much of the increase they’ve passed along to customers (and how quickly).
+
+## What organic search costs a Garden Center
+
+In its July issue, *Green Profit* advises Garden Centers to put a plan in writing and to account for the cost of organic search and social media.
+
+We’d include staff time in that calculation. Even if you don’t spend a dime on ads, you’re paying someone to update your website and post on social media (maybe yourself!).
+
+Also in *Green Profit*, a small New Jersey Garden Center makes the case that a café and events can help you get more out of a small footprint.
+
+## Mohawk reports $3.0 billion in sales
+
+Flooring maker Mohawk reported second-quarter sales of $3.0 billion and announced a change in CEO. The company also released its sustainability report, in which it reported gains in recycling.

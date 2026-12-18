@@ -60,6 +60,20 @@ links:
     take: "A 4,300-square-foot showroom became a 1,500-square-foot studio in two days, so a clutter review may take less time than you think."
 ---
 
-June's numbers point to a cautious shopper. Homeowners are doing fewer projects, with participation down to 40%, but each project costs more and most would rather repair than replace. Consumer confidence edged up to 91.2 while more people said jobs are hard to get.
+In June, 40% of homeowners took on a project. Homeowners did fewer projects but spent more per project, and given the choice between repairing something and replacing it, the majority preferred to repair it.
 
-Independents spent the month on practical moves. Hardware Connection named its Beacon Award winners ahead of the IHI Conference, an Ohio hardware store led a flood relief drive, and garden and flooring shops rethought their selling floors, from bigger, bolder displays to smaller, more focused spaces.
+Consumer confidence ticked up slightly to 91.2, though more people said jobs were hard to get.
+
+We read that as a pretty cautious customer. If you own a hardware store, we think the distinction to pay attention to is between what a homeowner is willing to take on and what they’re willing to spend once they’ve decided to do the work. A customer who’d rather repair than replace may still be willing to spend quite a bit on the repair.
+
+## Around the independents
+
+This month we were particularly interested in what independents were doing on their selling floors and in their communities.
+
+- Garden shops and flooring shops reconsidered how they use their selling floors. The approaches ranged from bigger, bolder displays to smaller, more focused spaces.
+- An Ohio hardware store led a flood relief drive.
+- Hardware Connection named its Beacon Award winners ahead of the IHI Conference.
+
+One exercise we’d borrow from the garden and flooring shops: Walk your selling floor with a particular repair in mind. If you came in to do that repair, how much of the store would you have to walk to find everything you needed?
+
+You might find you want a bigger display. Or you might find you’d like to give that repair a little space of its own.

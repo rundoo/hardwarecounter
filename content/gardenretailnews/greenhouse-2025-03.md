@@ -49,6 +49,22 @@ links:
     take: "Five new All-America Selections winners bring the 2025 total to 20. AAS makes marketing pieces anyone in the industry can use."
 ---
 
-March brings the first hard numbers on the 2025 gardener. Axiom's surveys show people still plan to garden, though fewer plan to spend more, and tariff headlines are making shoppers nervous.
+In March we got our first numbers on what gardeners plan to do in 2025. According to Axiom’s surveys, gardeners still plan to garden, but a smaller share expect to spend more and the tariff news is making customers nervous.
 
-The practical pieces are about new money: a managed Shopify option, hanging baskets held for mid-May pickup, compost sold by the loader scoop, and what to do about social media when the algorithm will not cooperate.
+For those of you deciding how much to buy for spring, we’d be careful about reading that as a prediction that gardeners will spend less. A gardener who spent the same amount as last year wouldn’t be among those who expect to spend more, either.
+
+## New money for your Garden Center
+
+We’d start by looking at what customers could buy from you now even if they don’t plan to take it home until mid-May. Hanging baskets, for example. You can take reservations now for pickup in mid-May, and by the time customers come to pick them up you’ll already know how many of those baskets have a home.
+
+If you’d like to take reservations online but don’t particularly want to run an online store, one option to look into is having someone manage a Shopify store for you.
+
+Then there’s compost, which you can sell by the loader scoop. If you’re selling to a novice gardener, we’d put as much thought into how you explain a scoop as you do into how you price it. We’d start with how much ground a scoop of your loader will cover at the depth you recommend.
+
+## When the social media algorithm quits cooperating
+
+If fewer people are seeing your posts, we’d go back through the ones that did well and look at which ones prompted customers to ask about buying something. We’d be particularly interested in the questions that came up over and over again.
+
+How much compost do I need for my garden? Can I reserve a hanging basket now and pick it up in mid-May?
+
+We’d try answering those questions in the next posts and keep track of how many scoops you sell and how many baskets customers reserve, too.

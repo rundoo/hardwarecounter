@@ -13,7 +13,11 @@ sources:
     url: "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/documents/hd-4q24-transcript.pdf"
 ---
 
-Home Depot ended a weak year with a small positive quarter, and it says it expects only about 1% comp growth in 2025. The big box is not counting on housing to help, which matters for any store that sells to remodelers.
+Home Depot’s comparable sales turned positive in the fourth quarter of fiscal 2024, up 0.8% overall and 1.3% in the U.S. Both Pro and DIY sales grew, with Pro ahead of DIY. For the full year, comparable sales were down 1.8%.
+
+For fiscal 2025, Home Depot expects comparable sales to grow about 1%, assuming no change in interest rates or housing turnover. If you sell a lot to remodelers, we’d pay particular attention to what they’re working on. Home Depot saw strength in gypsum, decking, concrete and fencing, but the big kitchen and bath remodels are still stalled.
+
+## The quarter
 
 | Metric | Q4 fiscal 2024 |
 |---|---|
@@ -26,19 +30,26 @@ Home Depot ended a weak year with a small positive quarter, and it says it expec
 | Adjusted EPS | $3.13 vs. $2.86 |
 | Fiscal 2025 guidance | Sales about +2.8%, comps about +1.0% |
 
-Fiscal 2024 comps fell 1.8%. Monthly comps were -1.7% in November, +6.6% in December and -2% in January, and Richard McPhail said holiday timing helped December and hurt the other two months.
+Most of the 0.8% increase in comparable sales came from customers making more purchases. Comparable transactions were up 0.6% and the average ticket was up just 0.2%.
 
-## What they said about the Pro customer
+The monthly numbers were all over the place. Comps were down 1.7% in November, up 6.6% in December and down 2% in January. Richard McPhail said the timing of the holidays helped December at the expense of both November and January.
 
-Ann-Marie Campbell said "For the quarter, all of our Pro cohorts positive comped." Billy Bastek said "both Pro and DIY comp sales were positive with Pro outpacing the DIY customer," with strength in gypsum, decking, concrete and fencing. Ten of 16 departments posted positive comps.
+Weather also had a lot to do with the swings. McPhail said the “weather was horrible in January,” and put little weight on January’s numbers as an indication of how the year would start. We’d expect traffic to be lumpy early in the year and leave some room to adjust inventory purchases accordingly.
 
-## What it means for an independent store
+## The Pro is busy, but the big remodels are still on hold
 
-- **Weather moves the month.** McPhail said "weather was horrible in January," and he would not read much into the exit rate. Expect lumpy early-year traffic and plan inventory accordingly.
-- **Big projects are still stalled.** Bastek said the higher interest rate environment "continues to pressure larger remodeling projects," especially kitchen and bath work that customers finance. Repair and replacement is where the volume is.
-- **Tariffs are coming.** Decker said "we have the best team to manage through any tariff environment." Bastek said prices "really have settled" for now. If costs rise, ask your suppliers for pricing notices early so you are not the last to adjust.
-- **Pro delivery is the battleground.** Home Depot said its Pro investments have driven over $1 billion in annualized incremental sales in 17 markets. Your counter advantage is speed and service on the small and mid-size job.
+Ann-Marie Campbell said, “For the quarter, all of our Pro cohorts positive comped.”
 
-## What to watch next quarter
+Home Depot had positive comps in 10 of its 16 departments. But even with the strength in building materials, Billy Bastek said the higher interest rate environment “continues to pressure larger remodeling projects,” particularly kitchens and baths, which customers often finance.
 
-Home Depot assumes no change in rates or housing turnover in 2025. Decker said turnover is near "that 40-year low" and the company is "not expecting meaningful increase." Watch whether tariff-driven price increases show up on the shelf, and whether big-ticket transactions, up just 0.9%, improve at all.
+For an independent hardware store selling to remodelers, we’d still plan on repair and replacement work accounting for the bulk of the volume. Home Depot isn’t counting on more homes changing hands to help get the bigger jobs going again. Decker said housing turnover was near “that 40-year low” and the company was “not expecting meaningful increase.”
+
+One place we’d watch the competition for those repair and replacement jobs is delivery. Home Depot’s investments in its Pro business have generated over $1 billion in annualized incremental sales across 17 markets. On small and mid-size jobs, we think an independent store still has an advantage in how quickly you can get a contractor through the counter and the service you can give them. We’d look at how quickly you can get them what they need when they can’t come in themselves, too.
+
+## What happens to shelf prices if tariffs push costs up?
+
+For now, Bastek said prices “really have settled” and Decker said “we have the best team to manage through any tariff environment.”
+
+The open question for us is when any tariff-driven cost increases start showing up on Home Depot’s shelves. We’d ask your vendors now for as much advance notice as they can give you on price increases. If your costs go up, you don’t want to be the last store in town to adjust your retail prices.
+
+The other number we’ll be watching next quarter is the **number of transactions over $1,000**. It was up 0.9% in the fourth quarter. We’re curious to see if that picks up even if housing turnover doesn’t.

@@ -14,45 +14,68 @@ sources:
     url: "https://rundoo.ai/dooey/"
 ---
 
+Ace Hardware has put an AI assistant called “Hey ARMA” on staff handheld devices in 2,300 stores to help staff find products and recommend solutions to customers.
 
-## What it actually does
+Independent hardware stores have a few options for getting similar help at the counter, and depending on which POS you use, you may already have an AI assistant built in.
 
-Strip away the marketing and store AI does two jobs. It answers questions from your own data, and it drafts routine work for you to approve.
+We’d break down what AI does for stores today into two uses:
 
-The first job is the bigger one. Ace Hardware's "Hey ARMA" runs on associates' handhelds in 2,300 stores and helps them find products and recommend solutions. FastQuery, built for independent hardware retailers, connects to your POS and inventory system and offers product lookup by voice, text or photo, plus barcode cycle counts that sync back to the POS, according to its App Store listing. Epicor says its Prism agents let users ask questions in plain language inside its ERP, and TechTarget reports they are free up to a usage level and then billed by consumption. One customer there said the tool is "not at 100% yet, but it's getting close."
+1. **Answer questions using your store’s own data.** This is by far the bigger use of the two.
+2. Draft some of the routine work you do, eg putting together a proposed purchase order for you to review.
 
-Dooey, Rundoo's built-in assistant, answers questions such as which vendors haven't shipped in 30 days or how much a contractor account owes. It can also create records like vendors and customers. Rundoo says 90% of its clients use it every week.
+## What you can ask at the counter
 
-## Where it saves time
+FastQuery, built for independent hardware stores, connects to your POS and inventory systems. According to its [App Store listing], staff can look up a product by voice, by typing in a description or by taking a photo. You can also scan barcodes to do a cycle count and sync the count back to your POS.
 
-- **Reorders.** A weekly job that reviews sales and stock and proposes an order for you to check. In Dooey, a routine drafts the list; it does not place the order.
-- **Reports you keep forgetting.** Past-due accounts, negative on-hand, items priced above nearby competitors, delivered by text or email on a schedule.
-- **Dead stock.** "Which SKUs haven't sold in 60 days" is one question instead of a report build.
-- **New staff.** Lookup tools help a new hire answer a customer without hunting for the owner.
+If you’re on Epicor, its Prism agents let you ask questions of your ERP in plain English. TechTarget reports that Prism is free up to a usage threshold, after which Epicor bills you based on how much you use it. One Prism customer described the accuracy to TechTarget as “not at 100% yet, but it's getting close.”
 
-## What data it needs
+Rundoo’s built-in assistant, Dooey, can tell you how much a contractor owes you or which vendors haven’t shipped you anything in the last 30 days. It can also create records, eg add a new vendor or customer. Rundoo says 90% of its clients use Dooey weekly.
 
-AI is only as good as your records. Accurate on-hand counts, clean vendor and cost data, and current customer balances matter more than any model. If your counts are off by a third, the reorder suggestion will be too. Fix receiving and cycle counts first.
+For an owner, we think a good deal of the time savings at the counter comes from *who* can now answer a customer’s question. A new staff member can look up the answer to a question they’d otherwise have to come find you to answer.
 
-## Permissions and privacy
+## Where else you can save time
 
-Ask whether the AI acts under each person's own login. In Dooey, it can only do and see what the person asking can, and it shows a plan and waits for approval before deleting records, changing prices or touching more than about 10 records. Rundoo also says it does not sell store data or use it to train AI models, and that Dooey never sees customer card numbers. Get that kind of statement from any vendor in writing.
+Take dead stock. You could set up a report to find products that haven’t sold in a given period, or you could ask “Which SKUs haven't sold in 60 days” and get the list.
 
-## Where it doesn't help yet
+For reports you want to see over and over again, you can schedule a text or email with, eg, all your past-due charge accounts, products with negative quantities on hand or products you’ve priced higher than nearby competitors.
 
-- **Anything you will quote or send.** Rundoo's own documentation says to verify balances, refund amounts and reorder quantities against the report. That advice applies to every tool.
-- **Complicated questions.** Long multi-filter requests can drop pieces. Break them up.
-- **Paper and email.** Dooey knows what is in Rundoo and the public web, not your filing cabinet.
-- **Ambiguous dates.** "Recently" gets interpreted. Name the dates.
+Then there’s the work you do *after* you’ve looked at a report. If every week you review what you sold and what you still have on hand to decide what to buy, you can have Dooey do that review and put together a proposed reorder list. Dooey stops at the list, it doesn’t place the purchase order.
 
-## Checklist for your next vendor call
+## We’d spend more time on your counts than on your choice of AI model
 
-- Does it read my live POS data, or a copy? How fresh?
-- Does it respect each employee's permissions?
-- What can it change, and what needs my approval?
-- Is my data used to train models, or shared with other stores?
-- What does it cost per user, and is usage billed separately?
-- Can I see the source report behind every answer?
-- Will it work with my current POS, or does it need a move?
+If your on-hand counts are off by a third, your suggested reorder quantities can be off by a third. We’d start by fixing how you receive inventory and how you do cycle counts.
 
-Start small: pick one weekly question you already ask, run it by hand and through the tool for a month, and compare the answers before you trust it with a purchase order.
+The same goes for your vendor and cost data and keeping customer balances current. We think the quality of those records has a much bigger impact on the answers you’ll get than which AI model you pick.
+
+There’s also a limit to which records the assistant can see. Dooey, for example, knows what’s in Rundoo and what’s on the public web. If the answer is in your email or on a piece of paper in your filing cabinet, Dooey doesn’t have it.
+
+## Can a staff member ask for information they can’t normally see?
+
+Ask your POS vendor whether the assistant is tied to each staff member’s login, both for what they can see and what they can change.
+
+Dooey, for example, can see what the person asking the question can see and take the same actions that person can take. For deletions, price changes and changes to more than about 10 records at a time, Dooey shows you what it plans to do first and waits for your approval.
+
+Separately, Rundoo says it doesn’t sell store data or use it to train AI models, and that Dooey never sees customer card numbers. We’d ask any vendor you’re considering for its privacy and data use policy in writing.
+
+## What we’d still check by hand
+
+Rundoo’s own documentation recommends checking balances, refund amounts and reorder quantities against a report. We’d take that advice with any of these tools, particularly before you put a number on a quote or in a message you’re about to send a customer.
+
+A couple things to watch for when asking questions:
+
+- **Long questions with a ton of filters.** The assistant may apply some of the filters and drop others. We’d split these up into simpler questions.
+- “Recently” leaves it up to the assistant to decide how far back to look. Give it the dates you want it to use.
+
+## What we’d ask before buying
+
+1. Will this work with our current POS or do we have to switch?
+2. Are you looking at live POS data or a copy? If it’s a copy, how current is it?
+3. Does the assistant respect the permissions we’ve set for each staff member?
+4. What exactly can it change and which changes require approval first?
+5. Do you use our customers’ data to train AI models? Do you share any of our data with other stores?
+6. What does it cost per staff member and do you bill separately for usage?
+7. Can you show us the report behind each answer?
+
+We’d start with one question you already answer every week. For a month, answer it by hand as you do today and ask the assistant the same question each week, then compare the two answers.
+
+We’d wait until you trust what you’re getting back from that comparison before you let it put together a purchase order.

@@ -13,7 +13,11 @@ sources:
     url: "https://d1io3yog0oux5.cloudfront.net/_813f56d3ece87a0aadfb78cb74e6b5ee/flooranddecor/db/949/8994/file/FND_Q3'26_Earnings_Call_Transcript.pdf"
 ---
 
-Floor & Decor says it is "operating with a supply-house mentality" aimed at flooring contractors, and the Pro share of its sales is now 55%. If you sell flooring or installation materials to installers, a national chain is working on your customer.
+Floor & Decor did 55% of its sales with Pros in Q3 fiscal 2026, up from about 50% a year ago. The national chain plans to slow its expansion from 20 new stores this year to 10 to 15 in 2027, but in September alone its Pro sales grew 9%.
+
+Floor & Decor describes its approach to serving flooring contractors as “operating with a supply-house mentality.” If you sell flooring or installation materials to installers, Floor & Decor is going after your customers.
+
+## Fewer sales at a higher average ticket
 
 | Metric | Q3 fiscal 2026 |
 |---|---|
@@ -25,20 +29,36 @@ Floor & Decor says it is "operating with a supply-house mentality" aimed at floo
 | Q4 to date comps | About -3.8% |
 | Full-year guidance | Comps -3.5% to -2.0%; 20 new stores |
 
-Monthly comps: July -2.3%, August -2.6%, September +0.4%. Diluted EPS was $0.61, up 15.1%.
+Diluted earnings per share rose 15.1% to $0.61.
 
-## What they said about the Pro customer
+Comparable store sales improved each quarter this year, and by the end of Q3 they were actually up year over year. Comps went from -2.3% in July and -2.6% in August to +0.4% in September.
 
-The call states that "Pro sales growth accelerated throughout the quarter, with September growth of 9%." The prepared remarks say the company is focused on "strengthening selling capabilities, increasing quote generation, and improving close rates on project opportunities." Installation materials were 22% of sales and grew 10%, which the company tied to "expanded our share of wallet with Pros" and "broad and deep job-lot inventory availability." A Pro loyalty program is in a pilot in three markets, with a broader launch planned for the first quarter of 2027. CEO Brad Paulsen said it is expected to be a slight headwind to gross margin rate but "accretive from an operating income standpoint."
+On the earnings call, management said, “Pro sales growth accelerated throughout the quarter, with September growth of 9%.”
 
-## What it means for an independent store
+## Where Floor & Decor is winning more of the contractor’s business
 
-- **Installation materials are the front line.** Setting materials, underlayment and tools are where Floor & Decor says it is gaining Pro wallet. Keep deep stock and fast counter service on these.
-- **Quotes and close rates matter.** The chain is training stores to turn quotes into orders. A same-day quote and a contractor price tier is a direct answer.
-- **A loyalty program is coming.** Expect Pro rewards in early 2027. Review your Pro pricing before then.
-- **Expansion is slowing.** The chain plans 10 to 15 openings in 2027, down from 20 this year, because "existing home sales will remain subdued." That eases the pace of new competitors in your trade area.
-- **Freight and price.** Diesel was up approximately 70% year over year, and higher supply chain costs were about a 100 basis point gross margin headwind. Floor & Decor said Q4 could see 120 to 140 basis points of that pressure, so watch for hold-the-line pricing on key SKUs.
+We think **installation materials** are the most immediate competition for an independent hardware store. They accounted for 22% of Floor & Decor’s sales and sales of installation materials grew 10%. It’s a department where the company said it “expanded our share of wallet with Pros.”
 
-## What to watch next quarter
+Floor & Decor credited its “broad and deep job-lot inventory availability.” For setting materials and underlayment in particular, we’d look at your stock from the perspective of an installer walking in to buy enough for an entire job. How often do you have that much on hand?
 
-Fourth quarter to date comps are down about 3.8%, with 30-year mortgage rates "solidly above 7%" per the call. Management says big-ticket demand stays pressured through year-end. Watch the Pro loyalty pilot results and whether Pro growth stays near 9% while homeowner traffic falls.
+We’d prioritize deep stock in setting materials, underlayment and tools, and getting installers in and out of your store quickly when they come to the counter.
+
+The other place we’d look is at what happens when a contractor asks you for a quote. In its prepared remarks, Floor & Decor described its work on “strengthening selling capabilities, increasing quote generation, and improving close rates on project opportunities.”
+
+The chain is training its stores to turn more quotes into sales. We’d make it standard practice to get a quote back to the contractor the same day and use a contractor price tier so your staff knows what price to quote.
+
+### Review your Pro pricing before early 2027
+
+Floor & Decor is piloting a Pro loyalty program in three markets and plans to roll it out more broadly in the first quarter of 2027. CEO Brad Paulsen expects the program to hurt the gross margin rate slightly but be “accretive from an operating income standpoint.”
+
+If you already have a contractor price tier, we’d review it before those rewards roll out, starting with the installation materials your contractors buy over and over again.
+
+## Fewer new stores in 2027
+
+Floor & Decor expects that “existing home sales will remain subdued.” Its plan to open 10 to 15 stores next year vs. 20 this year slows the pace at which independents will see a new Floor & Decor enter their trade area.
+
+For those of you who already have one nearby, we’d watch whether the chain holds the line on pricing on key SKUs as its freight costs climb. Diesel costs were up approximately 70% year over year, and higher supply chain costs took about 100 basis points off Floor & Decor’s gross margin in Q3. That could grow to 120 to 140 basis points in Q4.
+
+September’s positive comps haven’t held up either. Comparable store sales are down about 3.8% so far in Q4, and with 30-year mortgage rates “solidly above 7%,” management expects big-ticket demand to stay under pressure through year-end.
+
+We’ll be watching the results of the Pro loyalty pilot and, as homeowner traffic falls, whether Floor & Decor can keep growing Pro sales anywhere near September’s 9%.

@@ -9,21 +9,28 @@ sources:
     url: "https://www.greenprofit.com/Article?articleid=27427"
 ---
 
-Garden Media Group's Garden Pulse: Spring 2025 Analysis said gardening was holding strong while other industries saw slowing traffic and declining sales. Early spring garden sales were just 3.9% behind 2024 sales, despite generally poor weather, tariff-fueled worry and consumer caution.
+Early spring garden sales came in 3.9% below 2024 amid poor weather, worries about tariffs and caution on the part of consumers. At independent garden centers, though, frontline sales were nearly even with the first three months of 2024 and 27% above the first few months of 2020. Demand was strong for both edibles and ornamentals.
 
-## What the report found
+Garden Media Group’s *Garden Pulse: Spring 2025 Analysis* found that gardening held up as other industries saw traffic slow and sales fall.
 
-Garden Media president Katie Dubow said, "In 2008, 2020 and now again in 2025, we're seeing a familiar pattern." When people face financial or emotional uncertainty, she said, they return to their roots, and she meant it literally. Frontline sales at independent garden centers were nearly identical to the first three months of 2024 and up 27% from the first months of 2020, with strong demand for edibles and ornamentals. National Wildlife Federation wildlife garden certifications rose 12% over the previous year, the highest number of new certifiers in April since 2021. Garden centers using Square saw an 8.6% increase in processing gross profit and a 9.3% increase in transaction volume compared to 2024 as of March 2025.
+“In 2008, 2020 and now again in 2025, we're seeing a familiar pattern,” said Katie Dubow, president of Garden Media. Dubow’s take is that in times of financial or emotional uncertainty, people go back to their roots (literally).
 
-The Garden Center Group's president, Danny Summers, said in the release that retailers should not pull back. He added that, even with tariffs and unpredictable weather, they should stay confident and visible and not discount.
+A few more numbers from the report:
 
-## What it means for an independent garden center
+- At garden centers using Square, transaction volume was up 9.3% and processing gross profit was up 8.6% as of March 2025 compared with 2024.
+- The National Wildlife Federation reported a 12% year-over-year increase in wildlife garden certifications. More people certified a wildlife garden for the first time this April than in any April since 2021.
 
-Garden Media and the Group offered four steps, which are worth keeping on the wall:
+## Should you discount?
 
-- **Reclaim the story.** Present gardening as a response to uncertainty, using signs, email and social posts about staying home and investing in wellness through plants.
-- **Host to grow.** Schedule events, classes and workshops. The report says experiences drive traffic and larger carts.
-- **Stock what sells.** Prioritize high-demand edibles, such as beans, tomatoes and cucumbers, and convenience products like seed tapes and pelleted seed.
-- **Be the local alternative.** Sid Raisch suggested positioning as the local, sustainable option compared with chain stores and imported goods.
+If traffic at your garden center is steady and customers are buying, we think you’d be giving away margin by marking down the products they’re coming in to buy.
 
-Discounting is the opposite of the advice. If traffic is steady and shoppers are buying, a markdown mostly gives away margin.
+Even with tariffs and unpredictable weather, Danny Summers, president of The Garden Center Group, advised independent garden centers to stay confident and visible rather than pull back. He specifically advised against discounting.
+
+## What to do instead
+
+Garden Media and The Garden Center Group recommended four steps for independent garden centers:
+
+1. **“Reclaim the story.”** Talk about why people turn to gardening when they’re feeling uncertain. On signs, in emails and in social posts, make the case for staying home and investing in your well-being through plants.
+2. **“Host to grow.”** Get events, classes and workshops on the calendar. According to the report, these experiences increase both traffic and how much customers put in their carts.
+3. **“Stock what sells.”** Give priority to edibles in high demand, particularly beans, tomatoes and cucumbers. Also give some space to products that make planting easier, like seed tapes and pelleted seed.
+4. **“Be the local alternative.”** Sid Raisch suggested positioning your garden center as the local, sustainable alternative to chain stores and imported goods.

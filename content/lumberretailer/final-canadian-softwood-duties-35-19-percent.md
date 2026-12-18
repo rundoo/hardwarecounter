@@ -11,22 +11,32 @@ sources:
     url: "https://www.hbsdealer.com/us-commerce-dept-finalizes-countervailing-duty-canadian-lumber"
 ---
 
-The U.S. Department of Commerce finished its sixth administrative review of Canadian softwood lumber in two steps, and the rates are higher than before.
+The U.S. Department of Commerce completed its sixth administrative review of Canadian softwood lumber imports into the U.S., raising the combined anti-dumping (AD) and countervailing (CV) duty rate to 35.19 percent for non-selected companies, according to HBSDealer.
 
-On July 28, Building Products Digest reported a final anti-dumping duty rate of 20.56 percent. The review covered lumber imported in calendar year 2023. On Aug. 8, HBSDealer reported the final countervailing duty rate for non-selected companies at 14.63 percent, which is more than double the 6.74 percent set in the fifth review. HBSDealer puts the combined AD/CV rate at 35.19 percent.
+Commerce finalized the rates in two steps. Building Products Digest reported July 28 that the final AD rate was 20.56 percent. On Aug. 8, HBSDealer reported a final CV rate of 14.63 percent for non-selected companies, more than double the 6.74 percent rate from the fifth review. The sixth review covered calendar year 2023.
 
-The two sides responded as expected. Canadian lumber organizations called the measure "unjustified, punitive and protectionist" and said it will add $15,000 to $20,000 to the price of a new home. The U.S. Lumber Coalition's chairman, Andrew Miller, said "that is the enormous extent to which Canadian producers dumped their lumber in the U.S market." The coalition says U.S. mills have added 8.8 billion board feet of capacity since 2016, and that the U.S. industry has the capacity to supply nearly all U.S. lumber demand.
+## What to look for on your next lumber invoice
 
-For dealers, NLBMDA offered its own data. In a recent poll, 87 percent of members said they are moderately or extremely closely monitoring tariffs, and 74 percent said trade uncertainty has negatively affected short-term business operations. In comments to Commerce, it argued that Canadian SPF and other imported species are preferred in many applications and should stay accessible at fair prices, given the lack of readily available domestic alternatives.
+If you buy Canadian softwood lumber from a mill subject to the non-selected company rates, 35.19 percent is the combined duty to plan for. How much of that duty is your vendor passing along to you?
 
-There is a second shoe. Commerce is also running a Section 232 investigation into imports of wood products, including timber, lumber and derivative products. HBSDealer says the investigation is expected to conclude by November at the latest. NLBMDA told Commerce that more tariffs would be duplicative given the new duty rates.
+We’d check incoming invoices by mill, as the amount passed along may vary. If a builder asks how much of a price increase is going toward your margin, it helps to be able to show them what changed on your invoice.
 
-What it means for an independent yard:
+We’d also make a distinction for builders between the duties Commerce just finalized and the additional tariffs that could come out of a separate investigation into wood products imports. The duties are a cost you can check on an invoice today. The tariffs are still an open question.
 
-First, this is a cost you can see coming. Expect a combined 35.19 percent on non-selected companies to show up in what you pay for Canadian lumber. Read your supplier invoices for how it is passed through, and whether it differs by mill.
+## Can U.S. mills supply what you carry?
 
-Second, the claims on both sides are advocacy. The $15,000 to $20,000 figure comes from Canadian organizations, and the capacity argument comes from U.S. producers. A dealer's decision is smaller: what to carry, what to quote and how to hedge.
+The U.S. Lumber Coalition says U.S. mills have added 8.8 billion board feet of capacity since 2016 and the domestic industry can supply nearly all U.S. lumber demand. In response to the review, Andrew Miller, chairman of the coalition, said, "that is the enormous extent to which Canadian producers dumped their lumber in the U.S market."
 
-Third, plan for a November decision. If Section 232 adds tariffs on top, your contracts should allow for it. Put a surcharge or price-adjustment term into long-lead quotes now.
+Canadian lumber organizations called the measure "unjustified, punitive and protectionist" and said it would add $15,000 to $20,000 to the price of a new home.
 
-Fourth, tell your customers the difference between duties and tariffs. Builders who see a price jump will ask whether it is your margin. It helps to show them what changed.
+We’d treat both the housing cost figure and the U.S. producers’ capacity argument as advocacy. For an independent yard deciding what to carry, the question is whether you can get a domestic alternative to the lumber your builders prefer to use.
+
+In comments to Commerce, NLBMDA said Canadian SPF and other imported species are preferred for many applications and should remain available at fair prices where domestic alternatives aren’t readily available.
+
+In a recent NLBMDA poll, 87 percent of members said they were monitoring tariffs moderately or extremely closely, and 74 percent reported that trade uncertainty was already hurting their business in the short term.
+
+## November and your long-lead quotes
+
+Commerce’s Section 232 investigation into imports of timber, lumber and derivative products is expected to conclude by November at the latest, according to HBSDealer. NLBMDA told Commerce that additional tariffs would duplicate the new duties.
+
+We’d use November as a planning date and check now whether your contracts allow you to add any new tariffs to the price. For a long-lead quote you’re giving a builder today, we’d include a surcharge or price-adjustment term that spells out how the price will change if additional tariffs take effect.

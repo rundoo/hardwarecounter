@@ -13,7 +13,9 @@ sources:
     url: "https://www.fool.com/earnings/call-transcripts/2026/11/17/home-depot-hd-q3-2026-earnings-call-transcript/"
 ---
 
-Home Depot's sales growth this quarter came from higher prices and bigger tickets, not more customers, and the company says more price increases are coming. For an independent store, that is the number to watch.
+Home Depot grew sales 4.9% to $43.4 billion in the third quarter of fiscal 2026, and comparable sales to Pro customers grew for the ninth quarter in a row. Higher prices and bigger tickets drove the growth. The average ticket was up 3.0% while comparable transactions were down 0.5%.
+
+And Home Depot plans to raise prices again. Billy Bastek said on the company’s earnings call that “there will be some modest price taken across the portfolio.”
 
 | Metric | Q3 fiscal 2026 |
 |---|---|
@@ -25,22 +27,36 @@ Home Depot's sales growth this quarter came from higher prices and bigger ticket
 | Pro vs. DIY | Both positive, Pro ahead |
 | Full-year guidance | Sales about +4.5%, comps about +1.4% |
 
-Comps by month were 1.1% in August, 3.8% in September and 1.8% in October, according to the call.
+On the call, Home Depot reported comparable sales growth of 1.1% in August, 3.8% in September and 1.8% in October. Richard McPhail, incoming CEO, said the first few weeks of November were consistent with the company’s guidance.
 
-## What they said about the Pro customer
+## Where you have room to raise prices
 
-Ann-Marie Campbell, the incoming president and COO, said: "We are winning with the Pro." She added that "All of our Pro cohorts positively comped in the quarter." Richard McPhail, the incoming CEO, said Home Depot "posted 9 quarters in a row of positive comp in sales to Pro customers." Billy Bastek said Pro and DIY both posted positive comps, "with Pro outperforming DIY."
+If you match Home Depot’s shelf prices on some of what you sell, we’d start with those departments and see which products actually get the “modest” increases Bastek described. Those are the products where you have the least room to raise prices on your own, and an increase at Home Depot could give you some room to improve your margin.
 
-Campbell tied the Pro push to trade credit and the Pro Xtra loyalty program, and said delivery is "available on tens of thousands of products now within 2 hours." Express delivery is now in virtually all stores.
+Home Depot’s own gross margin fell about 60 basis points to 32.8% in the third quarter. Looking ahead to gross margin, McPhail said “the fourth quarter will be a little lower than last year,” reflecting the mix of products Home Depot sells and its acquisitions.
 
-## What it means for an independent store
+## Nine straight quarters of growth with contractors
 
-- **Expect prices to move up.** Bastek said "there will be some modest price taken across the portfolio." That may give you room to hold your own margins, but only where you are not simply matching their shelf price.
-- **Same-day delivery is the Pro benchmark.** Two-hour delivery on tens of thousands of items is a standard your contractors now see. If you deliver, make the cutoff and the window clear. If you do not, a few daily runs on your fastest-moving items may matter more than a wider assortment.
-- **Credit and loyalty are the weapons.** Home Depot is leaning on trade credit and Pro Xtra to keep contractors. Your answer is terms, a fast quote, and a person who knows the job.
-- **Small projects dominate.** Bastek said "customers continue to engage in smaller repair and maintenance projects." McPhail said "housing turnover hasn't moved in 4 years now." Stock for repair work, not for new builds.
-- **Big tickets are moving.** Transactions over $1,000 rose 4.5%, with appliances, storage, hardscapes and faucets named for DIY strength. If you carry those, they are not all lost to the big box.
+“We are winning with the Pro,” said Ann-Marie Campbell, incoming president and COO. “All of our Pro cohorts positively comped in the quarter.”
 
-## What to watch next quarter
+McPhail said Home Depot “posted 9 quarters in a row of positive comp in sales to Pro customers.” Bastek said comparable sales grew for both Pro and DIY customers, “with Pro outperforming DIY.”
 
-Home Depot's gross margin fell about 60 basis points to 32.8%, and McPhail said "the fourth quarter will be a little lower than last year," reflecting product mix and acquisitions. McPhail said the first few weeks of November were consistent with guidance. Watch whether the "modest" price increases reach the categories you compete on, and whether transactions stay negative while ticket carries comps. If traffic does not recover, more promotions could return.
+Home Depot has tied much of its push to keep contractors coming back to trade credit and its Pro Xtra loyalty program. We’d look at what it takes for a contractor to get terms at your store, how quickly they can get a quote and whether they can get ahold of someone who knows the products.
+
+The other place we’d compare your store directly with Home Depot is delivery. Home Depot offers express delivery from virtually all its stores, and Campbell said delivery is “available on tens of thousands of products now within 2 hours.”
+
+So if you offer same-day delivery, can a contractor tell you how late they can call and still get a delivery today? We’d give them both a cutoff and a window for when you’ll be at the job site.
+
+If you don’t deliver today, we think it’s worth looking at a daily run just for the products you sell the most of. For a contractor who needs something today, how soon you can get it there may matter more than how much else you carry.
+
+## Small projects still dominate, but big tickets grew
+
+Bastek said “customers continue to engage in smaller repair and maintenance projects.” As McPhail put it, “housing turnover hasn't moved in 4 years now.”
+
+We’d still lean toward stocking for repair work over new builds. But we wouldn’t assume all those small projects mean customers are spending less than $1,000 a trip. Home Depot saw 4.5% more transactions over $1,000 even as comparable transactions overall fell 0.5%.
+
+Appliances, storage, hardscapes and faucets were among the categories Home Depot named for DIY strength. If you carry any of those, we wouldn’t automatically concede the bigger sales to the big boxes.
+
+## What we’re watching next quarter
+
+We’ll be watching whether comparable transactions turn positive or the average ticket continues to carry comparable sales growth. If traffic stays weak, Home Depot could go back to running promotions on some of the same products you’re watching for price increases.

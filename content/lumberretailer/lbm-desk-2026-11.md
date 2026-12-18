@@ -67,6 +67,28 @@ links:
     take: "Lowe's plans 15 more FBM branches beyond its 370 locations, so watch for new FBM openings near you and for Lowe's Dec. 9 investor update on integration."
 ---
 
-Builder sentiment hit bottom. The NAHB index fell to 25, its lowest since April 2012, even as October housing starts rose 9.9 percent. Madison's put Western S-P-F 2x4 at $400 for the week ending Nov. 6, and the NLBMDA warned of proposed Section 301 tariffs that could reach plywood, OSB, LVL, siding and insulation.
+Builder confidence bottomed out at 25 on the NAHB index, the lowest reading since April 2012. Meanwhile, October housing starts were up 9.9% and dealers and distributors kept buying.
 
-Dealers and distributors kept buying. Builders FirstSource acquired L&P Building Supply in New Mexico, Boise Cascade agreed to buy two Taiga distribution sites in California, and Bloedorns bought County Line Lumber in Colorado. Lowe's said it plans 15 more FBM branches.
+## What dealers and distributors bought
+
+- Builders FirstSource acquired L&P Building Supply in New Mexico.
+- Boise Cascade agreed to buy two of Taiga’s distribution sites in California.
+- Bloedorns bought County Line Lumber in Colorado.
+
+Lowe’s also plans to add 15 FBM branches.
+
+If you own a lumberyard in New Mexico or Colorado, we’d be curious to know what, if anything, changes about how your new competitor quotes a job. In California, you may be on the other side of the counter, buying from one of the two Taiga sites Boise Cascade agreed to buy.
+
+## Lumber prices and proposed tariffs
+
+Madison’s put Western S-P-F 2x4 at $400 for the week ending Nov. 6.
+
+NLBMDA warned that the proposed Section 301 tariffs could affect plywood, OSB, LVL, siding and insulation. The tariffs are still proposed, so we wouldn’t assume your cost on any of those products is going up.
+
+We would, however, pull up the quotes you still have open on those products and check how long you’ve agreed to honor your prices vs. how long your vendors have agreed to honor theirs.
+
+## How much inventory would you buy?
+
+We’d put more weight on the jobs your builders are starting than on how they feel about the market. Granted, the 9.9% increase in October starts doesn’t tell you how many of those jobs are within delivery distance of your yard.
+
+If you’re debating how much lumber to put on your next PO, we’d start with a call to the builders you’ve quoted recently to find out which jobs they got and when they’ll need the lumber.

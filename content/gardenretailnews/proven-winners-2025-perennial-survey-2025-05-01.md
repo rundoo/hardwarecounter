@@ -9,23 +9,20 @@ sources:
     url: "https://www.greenprofit.com/Article?articleid=27342"
 ---
 
-Proven Winners surveyed 14,000 gardeners across the U.S. and Canada for its 2025 Perennial Survey. Green Profit's Ellen C. Wells shared a handful of the key findings. For an independent garden center, several of them are directly useful.
+Of the 14,000 gardeners in the U.S. and Canada who responded to Proven Winners’ 2025 Perennial Survey, **81% said they bought perennials from an independent garden center in 2024**.
 
-## What the survey found
+Ellen C. Wells shared the findings in *Green Profit*, writing, “Independent garden centers continue to dominate the market with 81% of respondents reporting they purchased perennials from an IGC in 2024.”
 
-- **Repeat buyers.** 64% of respondents reported purchasing perennials multiple times per year.
-- **Color matters.** 86% consider flower or foliage color when selecting perennials. Purple was the most popular color, with 42% preferring it.
-- **Not just spring.** 89% buy in April, May and June, but nearly half reported buying perennials in September or October.
-- **Where they buy.** "Independent garden centers continue to dominate the market with 81% of respondents reporting they purchased perennials from an IGC in 2024."
-- **Where they learn.** 73% rely on their local nursery or garden center for information on new perennials.
-- **Favorites.** Echinacea, salvia and hosta are the top three.
+We were particularly interested in how often those gardeners buy perennials. 64% said they buy them multiple times a year, and while 89% said they buy in April, May and June, **nearly half buy in September or October**.
 
-## What it means for an independent garden center
+## What we’d do with this at an independent garden center
 
-- **Plan a second perennial season.** Close to half of buyers shop in September or October. A fall perennial display, with signage on planting time, gives them a reason to return.
-- **Merchandise by color.** With 86% choosing on color, group by color as well as by light and height. If purple sells best, give it prime space.
-- **Be the source of new-plant information.** Nearly three in four rely on their local garden center to hear about new perennials. Use tags, signs, email and social posts to introduce what is new each month.
-- **Count on repeat trips.** A customer who buys perennials multiple times a year can be offered a reminder when new stock arrives.
-- **Stock the top three.** Echinacea, salvia and hosta should be deep in color and variety.
+1. **Give perennials a second season in the fall.** We’d put together a fall perennial display with signs telling customers when to plant, and when the new stock comes in, send a reminder to customers who’ve bought perennials from you before. Nearly half is a lot of gardeners who might come back in September or October!
 
-A reminder about the source: Proven Winners is a plant brand, and the survey was conducted by the company, so its respondents may lean toward people who know those brands. The numbers are still a useful check against what you see at your own register.
+2. Group perennials by color within your light and height groupings. 86% of respondents said they consider flower or foliage color when choosing a perennial. Purple was the favorite at 42%, so we’d give it some prime space.
+
+3. **Tell customers what’s new each month.** 73% of respondents said they rely on their local nursery or garden center for information on new perennials. We’d use tags and signs to point out what’s new while customers are at the store, but you can also give those repeat perennial buyers a reason to come back by showing them what came in this month via email and social posts.
+
+As for what to stock, the top three favorites were **Echinacea, Salvia and Hosta**. We’d stock these three deep and give customers a broad choice of colors and varieties within each.
+
+One caveat before you write your next purchase order: Proven Winners is a plant brand and conducted the survey, so the respondents may skew toward gardeners who are already familiar with Proven Winners. We’d check the numbers against your own sales data, particularly how many of your perennial customers came back in September or October and which colors they bought.

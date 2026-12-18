@@ -17,10 +17,28 @@ sources:
     url: "https://www.trade.gov/press-release/commerce-department-announces-final-results-softwood-lumber-canada-countervailing"
 ---
 
-The producer price index for lumber (WPU081) was 266.293 in August, up 0.8% from 264.248 in July. The softwood lumber index (WPU0811) was 263.714, up 0.9% from 261.368. Housing starts (HOUST) were 1.291 million at a seasonally adjusted annual rate, against 1.432 million in July. Building permits (PERMIT) were 1.347 million, against 1.400 million. Compared with August 2024, WPU081 was up 5.8% and WPU0811 was up 5.5%. Against May, three months earlier, WPU081 was down 1.3%. Permits ran 56 thousand above starts, which is the gap between what builders were approved to build and what they actually began. For scale, a 0.8% move on a $10,000 framing package is about $77, which is the kind of change that separates a quote that holds from one that loses margin.
+The producer price index for lumber (WPU081) rose 0.8% in August, from 264.248 in July to 266.293. The softwood lumber index (WPU0811) rose 0.9%, from 261.368 to 263.714.
 
-On August 8, Commerce announced final countervailing duty results for Canadian softwood, with subsidy rates "ranging from 12.12 percent to 16.82 percent" and a non-selected company rate of 14.63 percent, up from 6.74 percent. Commerce separately announced antidumping rates of 9.65 to 35.53 percent.
+Compared to August 2024, lumber prices were up 5.8% and softwood lumber prices were up 5.5%. But even with the increase in August, the lumber index was still 1.3% below where it was in May.
 
-With both duty rulings final, the cost of Canadian-origin framing lumber has a new floor. Check which of your suppliers carry Canadian product, and ask whether they pass duties through or hold list prices. Quote the cost you would pay today, and give contractors an expiry date.
+## Housing starts fell faster than permits
 
-Index values are as shown in the FRED data today and may be revised.
+Housing starts (HOUST) fell from a seasonally adjusted annual rate of 1.432 million in July to 1.291 million in August. Building permits (PERMIT) fell from 1.400 million to 1.347 million over the same period.
+
+That puts permits ahead of starts by 56,000 at an annual rate. If you sell framing lumber to builders, there’s a distinction here between the jobs your customers got approval to start (permits) and the jobs they actually started (starts). Both fell in August, but builders saw a much bigger drop in jobs getting underway than in approvals.
+
+## Canadian softwood duties are final
+
+On August 8, Commerce announced its final countervailing duty results for Canadian softwood, with subsidy rates “ranging from 12.12 percent to 16.82 percent”. The rate for companies Commerce didn’t select for individual review more than doubled, from 6.74 percent to 14.63 percent.
+
+Separately, Commerce announced antidumping rates ranging from 9.65 percent to 35.53 percent. Both rulings are now final, setting a new cost floor for Canadian-origin framing lumber.
+
+## How long can you honor a framing quote?
+
+On a $10,000 framing package, August’s 0.8% increase works out to about $77 (using the index values before rounding the change to 0.8%). If your replacement cost went up by $77 and you honor the original quote, that $77 comes out of your margin.
+
+For your next contractor quote, we’d start by asking your lumber vendor how much of the framing lumber you buy comes from Canada and whether they’re passing the duties through to you separately or have already factored them into their list prices.
+
+We’d use your current replacement cost to price the package and put an expiration date on the quote.
+
+*Data note: We used the index values available on FRED today. Those values may be revised.*

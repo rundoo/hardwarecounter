@@ -16,33 +16,55 @@ sources:
     url: "https://rundoo.ai/switch/bistrack/"
 ---
 
-Hardware Counter is published by Rundoo. Rundoo is one example below, next to other systems.
+You can now run your POS in a browser and have your POS vendor host your data, so you no longer need a computer in the back room for all your registers to connect to.
 
-## The server in the back room
+A lot of independent hardware, lumber and garden stores still have that computer in the back room. It houses your database, you're responsible for backing it up and keeping it up to date, and if it goes down, so does every register in the store.
 
-A lot of independent hardware, lumber and garden stores still run their POS on a computer in the back office that every register talks to. It holds the database, it needs backups, and someone has to remember to update it. When it fails, every register fails with it.
+One tricky part of shopping for a replacement is that **“cloud” means different things depending on how the vendor sets you up**. Some vendors offer a combination of cloud and on-premises software. And according to Rundoo's comparison page for Epicor BisTrack, you can get BisTrack on Microsoft Azure or run it on your own server. Same product, both options.
 
-The alternative is software that runs in a browser and keeps its data hosted by the vendor. Some vendors straddle both worlds. Epicor's BisTrack, for example, is described on Rundoo's comparison page as available in the cloud on Microsoft Azure or on-premises, so the choice can be made inside one product. The point is that "cloud" is a spectrum, so ask which one you are buying.
+So we'd start by asking the vendor where *your* database will live and whether you'll still have a server to maintain at the store.
 
-## What Rundoo changes at the counter
+*Disclosure: Rundoo publishes Hardware Counter. We're using Rundoo as an example of a browser-based POS below.*
 
-Rundoo runs in a browser, so the register station is plain hardware. Its standard terminal package is a working computer, a barcode scanner and a Stripe card reader. Rundoo's documentation says the contract covers the card reader, which it orders, configures and ships as part of go-live. Everything else is gear you source. A receipt printer and cash drawer are added for cash sales.
+## What stays at the counter?
 
-The browser rule is simple: Rundoo recommends Google Chrome, also supports Microsoft Edge, and supports Safari on macOS and iPadOS for browsing, reporting and most POS flows. Windows 10 and 11 are the most common setups. There is no server to patch. Rundoo's documentation says opening the browser puts you on the latest version, that it ships updates continuously, and that browsers should be kept current.
+With Rundoo, a standard register station consists of a computer, a barcode scanner and a Stripe card reader. If you take cash, you'll also need a receipt printer and a cash drawer.
 
-## What you still own
+According to Rundoo's documentation, the card reader is included in your contract, and Rundoo orders it, configures it and ships it to you for go-live. You're responsible for sourcing the rest of the hardware.
 
-Moving off a server does not remove all local risk. Your internet connection becomes part of the checkout line. Rundoo's guidance is to keep a cellular backup, either a phone hotspot or a dedicated hotspot that its documentation prices at around $50, and to remember that carrier data plans differ on hotspot use. Rundoo's documentation reports that during Hurricanes Helene and Milton in 2024, a number of its clients lost Wi-Fi, but none lost cellular signal.
+Windows 10 and 11 are common setups. Rundoo recommends Google Chrome and also supports Microsoft Edge. If you're on a Mac or an iPad, Rundoo supports Safari for browsing, reporting and *most* POS workflows.
 
-The other local job is the migration. Rundoo says its go-live has three stages: set up the system, confirm the migrated data, and configure the hardware. Confirming customer balances before opening is the step owners tend to underestimate.
+There's no local server to patch. Rundoo updates the software continuously, so according to its documentation, each time you open Rundoo in your browser you're running the latest version. You do still need to keep the browser itself up to date.
 
-## Questions for any vendor
+## What happens if the internet goes out?
 
-- Is the system hosted by the vendor, or is it a server you maintain with remote access added?
-- What happens to a sale when the internet drops, and what does the vendor recommend as backup?
-- Who updates the software and when? Does a Monday update change a screen your staff just learned?
-- Which browsers and operating systems are supported on the register?
-- What does the vendor migrate, and how do you check balances before you go live?
-- What hardware do you keep, and what do you replace?
+With a browser-based system like Rundoo, you need an internet connection to check out a customer. So where you used to need a backup of the database in the back room, now you need a backup way to get online at the counter.
 
-A store with a ten-year-old server does not have to move this month. But it is worth pricing the server's replacement and its backups against a browser-based system before the hardware dies on a Saturday.
+Rundoo recommends using your phone's hotspot or buying a dedicated hotspot (about $50 according to Rundoo's documentation). Check with your carrier first, as data plans vary in how much you can use your phone as a hotspot.
+
+One example from Rundoo's documentation: during Hurricanes Helene and Milton in 2024, multiple clients lost Wi-Fi, but none lost cell service. We'd still want to know how good the cell signal is at your particular counter before counting on it as a backup.
+
+## Before you open on the new system
+
+One piece of the switch we think owners often underestimate is the work of confirming that **each customer owes you what the new POS says they owe you**.
+
+Rundoo breaks go-live into three stages:
+
+1. Set up the system.
+2. Confirm the data that came over from your old system.
+3. Configure the hardware.
+
+For that second step, if you have customers who buy on charge accounts, ask the vendor to walk you through how you'll compare the balances in the new system with the balances in your old one. You'll want to finish that comparison *before* you open for business on the new POS.
+
+## What we'd ask each POS vendor
+
+- **Who hosts my database?** Are you hosting it for me or am I getting remote access to a server I still have to maintain at the store?
+- If the internet goes out in the middle of a sale, what happens to that sale? What do you recommend I use for backup internet?
+- Who updates the POS and when? Could my staff come in Monday morning to a different checkout screen than the one they used Saturday?
+- Which browsers and operating systems do you support at the register?
+- What data will you bring over from my current POS and how will we check customer balances before go-live?
+- Of the hardware I have at each register today, what can I keep and what do I have to replace?
+
+If you've got a 10-year-old server in the back room and it's working fine, we don't think you need to switch POS systems tomorrow. But we'd price out replacing that server and backing it up and compare that with the cost of running a browser-based POS while the server's still working.
+
+You don't want to be doing that math on a Saturday morning with every register down.

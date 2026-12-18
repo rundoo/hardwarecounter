@@ -11,22 +11,32 @@ sources:
     url: "https://www.building-products.com/84-continues-push-into-colorado/"
 ---
 
-84 Lumber has opened two new locations in Colorado and is working on two more, according to HBSDealer on April 29 and Building Products Digest on April 30.
+84 Lumber has opened a lumberyard in Greeley, Colorado, and a component plant in Fort Collins, with two more sites in the works: a component plant in Fort Lupton and a store in Colorado Springs.
 
-The new store is 18,324 square feet at 14902 County Road 64 in Greeley, north of Denver. It includes a lumberyard on 9.8 acres, 7 of them with rail service. It pairs with the company's Denver lumberyard to serve the Denver metro area, the south side of Denver and northern Colorado. Building Products Digest says it will stock core homebuilding materials, like the Denver yard.
+For independent yards along the Front Range that bid on framing packages, we think the bigger news is what 84 Lumber can now bid on. With lumber from a rail-served yard, custom-engineered trusses from a local plant and doors from a dedicated shop, 84 Lumber can bid on the whole job.
 
-The second opening is a 59,400-square-foot component plant at 1800 East Harmony Road in Fort Collins, which adds capacity for custom-engineered trusses. 84 Lumber is also planning another component plant in Fort Lupton and a store in Colorado Springs.
+## The Greeley yard and Fort Collins plant
 
-That would make four Colorado locations working together. Divisional vice president Jorge Espinoza said, "We are excited to return to the area and are committed to expanding our presence in the western United States." He said the four sites will let the company sell "a comprehensive range of products and services, from basic building materials to specialized engineered wood products, custom doors and now, precision-manufactured trusses."
+The new 18,324-square-foot store at 14902 County Road 64 in Greeley, north of Denver, has a 9.8-acre lumberyard, 7 acres of which are rail-served. According to *Building Products Digest*’s April 30 report, the Greeley yard will carry inventory similar to that of 84 Lumber’s Denver yard, with a focus on core homebuilding materials.
 
-The build-up has been steady. An 84,000-square-foot door shop opened in Commerce City in November 2023, and the company operates a 6.8-acre lumberyard that offers concrete siding, laminated veneer lumber and engineered wood design and cut service. It has had a store in Grand Junction since 1979.
+The Greeley and Denver yards will work together to serve the Denver metro area, including the south side of Denver, and northern Colorado.
 
-What it means for an independent yard:
+In Fort Collins, the 59,400-square-foot component plant at 1800 East Harmony Road adds to 84 Lumber’s truss production capacity and gives the company the ability to manufacture custom-engineered trusses locally.
 
-Colorado is now a market where 84 Lumber can offer a full package: lumber from a yard with rail, trusses from a local plant, doors from a dedicated shop. Independents on the Front Range competing for framing packages will see that one company can bid the whole job.
+“We are excited to return to the area and are committed to expanding our presence in the western United States,” said Jorge Espinoza, divisional vice president at 84 Lumber.
 
-Rail access is part of the package. The Greeley yard has 7 acres with rail service, and an independent without rail will have to compete on service, delivery time and relationships.
+Once Fort Lupton and Colorado Springs open, the four new locations will work together to offer what Espinoza described as “a comprehensive range of products and services, from basic building materials to specialized engineered wood products, custom doors and now, precision-manufactured trusses.”
 
-Watch where the next sites go. Any independent in Fort Lupton or Colorado Springs should assume a store or plant is coming and plan around trusses, not just lumber.
+## Where the doors come from
 
-If you are outside Colorado, watch for the same pattern: a store, a component plant and a door shop serving one market, added within a couple of years. The independent's counter is to know the builders better than a newcomer does.
+84 Lumber has been steadily building up its Colorado operations. In November 2023, the company opened an 84,000-square-foot door shop in Commerce City. It also operates a 6.8-acre lumberyard that offers concrete siding, laminated veneer lumber and engineered wood design and cut services.
+
+On the other side of the state, 84 Lumber has had a store in Grand Junction since 1979.
+
+## What we’d watch on the Front Range
+
+If you run an independent yard in Fort Lupton or Colorado Springs, we’d give as much thought to how you’ll compete on trusses as you do to how you’ll compete on lumber. Fort Lupton is getting the plant and Colorado Springs is getting the store, but the point of coordinating the four locations is that a builder can go to one company for the whole package.
+
+And if you don’t have rail access, you’re competing with a yard in Greeley that has 7 acres of it. We’d lean on what you know about the builders you’ve worked with for years, particularly where you can give them better service or get a delivery to the job site when they need it.
+
+Outside Colorado, the pattern we’d watch for is 84 Lumber opening a store, a component plant and a door shop to serve the same market within a couple of years of one another. You likely know your builders a whole lot better than a newcomer does, including which parts of the job they’d prefer to buy from one yard.

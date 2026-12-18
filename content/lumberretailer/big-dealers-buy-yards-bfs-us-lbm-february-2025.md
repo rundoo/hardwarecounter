@@ -13,20 +13,29 @@ sources:
     url: "https://www.hbsdealer.com/us-lbm-makes-michigan-move"
 ---
 
-Builders FirstSource and US LBM each bought independent dealers in the first week of February 2025, HBSDealer reported.
+Builders FirstSource and US LBM bought three independent lumber dealers in the first week of February 2025, [HBSDealer] reported. Builders FirstSource bought O.C. Cluss Lumber & Building Supplies and US LBM bought both Walker Lumber & Supply in Nashville and Goodrich Brothers, Inc. in Pewamo, Michigan.
 
-Builders FirstSource acquired O.C. Cluss Lumber & Building Supplies, a company founded in 1918 with four locations: Greensburg and Uniontown, Pennsylvania, Fairmont, West Virginia, and Oakland, Maryland. It runs pro yards, a door shop in Maryland and Cluss Professional Installation Services. Terms were not released. HBSDealer says the deal followed BFS's purchase of Alpine Lumber in Colorado, and that BFS operates about 600 locations with some 29,000 employees.
+What stood out to us at *Lumber Retailer* is that in all three deals the buyer got more than another lumber yard. In the case of Walker, US LBM got its first location in Tennessee. In Michigan, where the Goodrich purchase brought US LBM to 17 locations, part of what it wanted was the ability to make more of what it sells.
 
-US LBM bought two. Walker Lumber & Supply of Nashville, founded in 1949, is US LBM's first location in Tennessee, and it had been a member of the LMC cooperative since 2022. US LBM president and CEO L.T. Gibson said it "positions us to better support the Southeast region, giving us a presence in an area that continues to see growth." QS Capital Advisors was Walker's exclusive financial advisor. US LBM also bought Goodrich Brothers, Inc. of Pewamo, Michigan, which was founded in 1984 and sells millwork, stairways, doors, windows and hardware. US LBM now operates 17 locations in Michigan as part of its Zeeland Lumber and Standard Supply & Lumber division.
+## What the two companies bought
 
-In both US LBM deals the existing managers stay. Ray Hayles and Scott McMillan will continue to run Walker's day-to-day operations, and Tony Goodrich will continue running Goodrich.
+**O.C. Cluss Lumber & Building Supplies**, founded in 1918, operates four pro yards in three states: Greensburg and Uniontown, Pennsylvania, Fairmont, West Virginia, and Oakland, Maryland. Builders FirstSource also picked up a door shop in Maryland and an installation business, Cluss Professional Installation Services. The companies didn’t release the terms of the deal.
 
-What this means for an independent yard:
+HBSDealer also noted Builders FirstSource’s earlier purchase of Alpine Lumber in Colorado. Builders FirstSource has about 600 locations and some 29,000 employees.
 
-Look at what the buyers acquired. Cluss came with yards in three states, a door shop and an installation business. Goodrich sells millwork and stairways, and US LBM's regional vice president Gene Tomczak said it is "expanding our manufacturing capabilities in Michigan." Walker gave US LBM its first Tennessee location. Each target had something beyond a single yard.
+**Walker Lumber & Supply** was founded in Nashville in 1949 and has been a member of the LMC buying cooperative since 2022. US LBM President and CEO L.T. Gibson said the purchase “positions us to better support the Southeast region, giving us a presence in an area that continues to see growth.”
 
-Second, membership in a buying group did not stop a sale. Walker was an LMC member and still sold. A co-op gives you purchasing leverage and peer support, but it does not decide your succession plan.
+**Goodrich Brothers, Inc.**, founded in 1984, sells millwork, stairways, doors, windows and hardware. US LBM already operates in Michigan through its Zeeland Lumber and Standard Supply & Lumber division. In discussing the Goodrich purchase, US LBM Regional Vice President Gene Tomczak singled out “expanding our manufacturing capabilities in Michigan.”
 
-Third, if you are considering a sale, an advisor matters. Walker used QS Capital Advisors.
+US LBM kept the existing managers at both businesses. Ray Hayles and Scott McMillan will continue to run Walker day to day and Tony Goodrich will continue to lead Goodrich Brothers.
 
-If you do not want to sell, know your numbers. Know what your millwork, installation and door work contribute, because those are lines a buyer can value separately.
+## What’s your door shop worth?
+
+Even if you have no interest in selling your yard, we think it’s worth knowing how much of your profit comes from millwork, how much comes from installation and how much comes from the work you do in your door shop.
+
+A buyer would put a separate value on each of those businesses. If you sell a door you worked on in your shop and your crew installs it, can you tell from your numbers how much you made on the door itself, the shop work and the installation?
+
+If you *are* thinking about selling, a couple things stood out to us about Walker:
+
+1. **Walker was an LMC member when it sold.** A buying group gives you purchasing leverage and a group of peers you can lean on, but it doesn’t get to decide your succession plan. Membership didn’t stand in the way of a sale to US LBM.
+2. Walker hired QS Capital Advisors as its exclusive financial advisor. We’d give some thought to who you want advising you on a sale, particularly if you’re going to put a price on a lumber yard, a door shop and an installation business all at once.

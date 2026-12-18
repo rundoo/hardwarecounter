@@ -49,6 +49,14 @@ links:
     take: "Chris Beytes on how social media went from a pinboard for sales flyers to a retailer's front door."
 ---
 
-August brought hard news for a supplier to the trade. BFG Supply and a group of subsidiaries filed for Chapter 11 on August 18, after late-July word that the company could not secure funding.
+BFG Supply and a group of its subsidiaries filed for Chapter 11 bankruptcy on August 18. The filing followed word in late July that BFG Supply couldn’t secure financing.
 
-There was brighter news from the show floor and the trial gardens. Martha Stewart met Ball CEO Anna Ball at Cultivate'26, and the Penn State trials at Landisville marked their 90th year.
+If you buy from BFG Supply, we’d start with your open purchase orders. We’d ask BFG which products it still expects to ship and when, then use those dates to decide what, if anything, you need to buy from another vendor.
+
+## Martha Stewart visits Cultivate’26
+
+Martha Stewart met with Ball CEO Anna Ball at Cultivate’26.
+
+## Penn State’s trials turn 90
+
+Penn State’s trials at Landisville reached their 90th year!

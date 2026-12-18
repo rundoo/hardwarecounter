@@ -49,6 +49,8 @@ links:
     take: "A checklist for greening up a garden center, from servicing equipment to replacing old shade curtains. Tell customers what you are doing."
 ---
 
-The big news of August is Monrovia's move of its headquarters from California to Dayton, Oregon, even as it keeps large nurseries in California and Georgia. For independents that buy Monrovia's shrubs, it is a signal about where cold-hardy trials are going.
+The biggest news in August was Monrovia’s decision to move its headquarters from California to Dayton, Oregon. Monrovia is keeping its large nurseries in California and Georgia, so if you buy Monrovia shrubs for your Garden Center, we’d read the headquarters move as a signal about where Monrovia will run its cold-hardy trials.
 
-Two stories are about resilience. Wallace's Garden Center in Iowa lost greenhouse space to a fire on May 31 and started rebuilding right away, and the new Young Retailer winner helped double sales at his family's store in five years.
+Two other stories struck us this month, both about resilience.
+
+Wallace’s Garden Center in Iowa lost greenhouse space in a fire on May 31 and started rebuilding immediately. And this year’s Young Retailer winner helped double sales at his family’s store in five years.

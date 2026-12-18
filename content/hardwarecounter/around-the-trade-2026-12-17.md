@@ -108,6 +108,24 @@ links:
     take: "Click-together vinyl, hybrid and laminate with matching trim, aimed at easy installs. Expect customers to ask for it by name."
 ---
 
-Customers are still walking in, but they are buying less. A fresh survey of independent hardware and paint stores shows sales growth stalling and fewer completed transactions, while merchandise costs keep climbing. Store owners in Texas and Massachusetts report the same pattern from the floor: traffic up or steady, baskets smaller, and the wins coming from categories and events outside the big projects.
+Store owners in Texas and Massachusetts are seeing the same thing on the floor. Just as many customers are coming into the store (in some cases more), but they’re spending less per visit.
 
-At the register, two changes matter. Swipe fees remain a fight in Washington, and the end of the penny means a new rounding rule for cash sales. Housing data stays soft, with builder confidence at its lowest since 2012, so repair and remodel work carries more weight for yards and flooring stores.
+A new survey of independent hardware and paint stores found that sales growth is losing momentum, stores are completing fewer sales and the cost of merchandise is going up.
+
+## Where sales are growing
+
+The gains are coming from categories and events outside the big projects.
+
+If traffic at your store is holding up but sales growth has slowed, we’d look at two numbers alongside your foot traffic: how many visits result in a sale and how much customers spend on average when they do buy. You can have just as many people walking in the door and lose sales on both counts.
+
+We’d also look at how much gross profit you’re making on the categories where sales are growing. With merchandise costs going up, a gain in sales dollars may not amount to much of a gain in gross profit.
+
+## Builder confidence hits its lowest level since 2012
+
+The housing data is weak, with builder confidence now at its lowest level since 2012. For lumberyards and flooring stores, that puts more weight on repair and remodel work.
+
+If you sell to contractors who do both new construction and remodels, we’d look at what they’re buying from you for each type of job. Looking at total sales to a contractor alone won’t tell you how much of a slowdown in new construction you’re making up on remodels.
+
+## At the counter
+
+The political fight over swipe fees continues in Washington. On the cash side, the discontinuation of the penny means stores now have a new rounding rule to follow on cash sales.

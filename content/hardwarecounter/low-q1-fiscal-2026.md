@@ -13,7 +13,9 @@ sources:
     url: "https://bullfincher.io/companies/lowes-companies/earnings-call/fy2026-q1"
 ---
 
-Lowe's posted a fourth straight quarter of positive comps, but only just. Pro and appliances held up while DIY customers kept buying less.
+Lowe’s posted its fourth consecutive quarter of positive comparable sales in Q1 fiscal 2026, though just barely. Comparable sales grew 0.6% as demand from Pros and demand for appliances held up but DIY customers bought less.
+
+Sales grew 10.3% to $23.1 billion, but that figure includes acquisitions. On a comparable basis, customers made 0.9% fewer purchases and spent 1.5% more per purchase.
 
 | Metric | Q1 fiscal 2026 |
 |---|---|
@@ -25,19 +27,33 @@ Lowe's posted a fourth straight quarter of positive comps, but only just. Pro an
 | Adjusted EPS | $3.03, up 3.8% |
 | Full-year guidance | Sales $92 to $94 billion, comps flat to up 2% (affirmed) |
 
-## What they said about the Pro customer
+February storms cost Lowe’s roughly 30 basis points of comparable sales growth for the quarter. Comparable sales picked up in March and stayed positive in April, though CFO Brandon Sink said DIY customers were still under pressure to limit discretionary spending.
 
-Ellison said Pro growth continued and that he expects it to keep leading: "we're forecasting that Pro will continue to outperform DIY not only in the second half but for the balance of the year." Pro Extended Aisle "gives us the opportunity to literally extend our product offering our delivery capabilities without having to add inventory to our stores."
+## Where Pro sales are growing
 
-EVP Joseph McFarland said core Pro customers "have concerns about the growing costs associated with labor as they continue to navigate a constrained labor market." Lowe's also said small and mid-size Pros are busy with repair and maintenance work, and that Pro categories grew, led by rough plumbing and electrical.
+Lowe’s said small and mid-size Pros stayed busy with repair and maintenance work. Rough plumbing and electrical led sales growth in Pro categories.
 
-## What it means for an independent store
+Ellison said Pro sales continued to grow and he expects Pros to remain the stronger of the two customer groups: “we're forecasting that Pro will continue to outperform DIY not only in the second half but for the balance of the year.”
 
-- **Lowe's is going after your Pro with technology.** It cut the time to turn a photo or handwritten materials list into a quote "from days to minutes." Quote speed is a place to compete.
-- **Loyalty plus delivery.** Free same-day delivery over $25 for Pro and DIY rewards members is aimed at repeat buyers. Decide what your equivalent is for your top accounts.
-- **Weather and DIY.** February storms cost about 30 basis points for the quarter, and CFO Brandon Sink said DIY discretionary spending remains under pressure. Spring volume may be real but ticket is not growing with it.
-- **Labor is the Pro's problem.** Contractors who cannot hire will value a store that saves them trips and time.
+As for what’s on contractors’ minds, EVP Joseph McFarland said Lowe’s core Pro customers “have concerns about the growing costs associated with labor as they continue to navigate a constrained labor market.”
 
-## What to watch next quarter
+## How much time can you save a contractor?
 
-Lowe's guided second quarter comps to the midpoint of its full-year range and adjusted EPS about 2% lower. Watch fuel and transportation costs and how tariff changes flow into pricing.
+We think that labor shortage is a good reason to take a close look at how long it takes a contractor to get a quote from your store and how many trips it takes to get the materials for a job. When a contractor is short on labor, every trip you can save them frees up time for someone to work on the job.
+
+Lowe’s is using technology to compete on both fronts.
+
+1. **Quote speed.** Lowe’s cut the time it takes to turn a photo or a handwritten materials list into a quote “from days to minutes.” If one of your top accounts sent you a photo of a materials list this morning, how soon would they have a quote back?
+2. **Delivery.** Lowe’s expanded the assortment it can offer and what it can deliver through Pro Extended Aisle. Ellison said the program “gives us the opportunity to literally extend our product offering our delivery capabilities without having to add inventory to our stores.”
+
+Lowe’s also offers both Pro and DIY rewards members free same-day delivery on purchases over $25 to keep them coming back. That’s a pretty low threshold for a contractor who’s missing something for a job.
+
+We’d decide ahead of time what the equivalent benefit is for your top accounts. If you can’t offer free same-day delivery on a purchase just over $25, what *can* a contractor count on you to do to save them a trip?
+
+## What to watch this spring
+
+We’d watch the number of purchases and the average ticket separately at your store. You could have a busy spring without seeing much growth in how much DIY customers spend per visit.
+
+Lowe’s affirmed its full-year guidance and expects second-quarter comparable sales growth at the midpoint of its range for the year, ie 1% growth. It expects second-quarter adjusted earnings per share to fall about 2%.
+
+We’ll also be watching fuel and transportation costs, what changes on tariffs and how much of any tariff change makes its way into prices.

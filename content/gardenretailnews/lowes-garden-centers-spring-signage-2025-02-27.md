@@ -9,22 +9,30 @@ sources:
     url: "https://www.fool.com/earnings/call-transcripts/2025/02/26/lowes-companies-low-q4-2024-earnings-call-transcri/"
 ---
 
-Lowe's told investors on February 26, 2025 that spring is "our biggest season of the year" and that it was ready "with a strong in-stock position." Inventory ended the year up $515 million, which the company said reflected targeted spring seasonal builds made ahead of the season.
+Lowe’s told investors on February 26, 2025, that it’s heading into spring, “our biggest season of the year,” ready “with a strong in-stock position.” Lowe’s attributed its $515 million increase in year-end inventory to stocking up on select seasonal products ahead of spring.
 
-## What they said about the garden center
+In the garden center, Lowe’s is putting together displays by project, with vignettes “for vertical gardens, mailbox displays, tree rings and more,” and adding “interactive signage to help them select the right plants for their space and local growing zone.”
 
-Lowe's is building garden center displays around projects. It described vignettes "for vertical gardens, mailbox displays, tree rings and more," with "interactive signage to help them select the right plants for their space and local growing zone." It also expanded Sta-Green, which it called "our own lawn and garden brand," with updated packaging.
+If you run an independent garden center, we imagine the part about showing customers what the finished project looks like sounds pretty familiar. Lowe’s is taking a page out of your book.
 
-On price, Lowe's relaunched its Lowe's Essentials brand with a handful of products at $10 and below and launch items under $5, including gardening tools and water cans, placed at the front of the store.
+## What else Lowe’s has planned for spring
 
-Loyalty is the other lever. Lowe's said its free MyLowe's Rewards program has 30 million members who outspend nonmembers by "near 50%," and that spring would feature member deals and doorbusters. Management added that "where the weather has cooperated, spring is already off to a good start."
+Lowe’s is expanding Sta-Green, which it calls “our own lawn and garden brand.” It’s also updated the packaging.
 
-## What it means for an independent garden center
+At the front of the store, customers will see gardening tools and water cans priced under $5 at launch as part of the relaunch of Lowe’s Essentials. Some products in the line are priced at $10 and below.
 
-- **Project displays are not new to you.** The big box is copying what independents have always done: show the finished project, not just the products. Keep doing it, and put a person next to it.
-- **Zone signage is a floor, not a ceiling.** A sign can tell a shopper what grows in their zone. Your staff can tell them what grew in their neighbor's yard last year.
-- **Do not chase the $5 tool.** Cart-start items at that price are built to win the first impression. Your margin is in plants, soil and advice.
-- **Start a loyalty program if you do not have one.** Lowe's attributes real spending to its members. Even a simple punch card or email list gives you a way to bring people back in May.
-- **Watch the weather the same way they do.** Lowe's noted early strength only where weather cooperated. Your first big weekend will be weather-driven too, so keep inventory flexible.
+Lowe’s also has member deals and doorbusters planned for spring. Its free loyalty program, MyLowe’s Rewards, has 30 million members, and Lowe’s put the spending premium for members over nonmembers at “near 50%.”
 
-The call gives a picture of how Lowe's plans to meet spring demand. Independents do not need to match it item for item. They need to be clearly better at the parts that a sign cannot do.
+As for how much of that spring inventory is already moving, management said that “where the weather has cooperated, spring is already off to a good start.”
+
+## What we’d do at an independent garden center
+
+1. **Keep the project displays and put a staff member next to them.** We’d consider growing zone signage the baseline now. A sign can tell a customer which plants will grow in their zone. The person standing next to your mailbox display can tell them what grew well around their neighbor’s mailbox last year.
+
+2. **We wouldn’t chase Lowe’s on a $5 tool.** We think the point of putting those tools right up front is to give customers a first impression of low prices and get something in their cart. We’d put the effort where you make your margin, on the plants and soil and the advice that goes with them.
+
+3. If you don’t have a loyalty program, **start one**. The spending comparison Lowe’s gave investors doesn’t tell us how much more those customers spent *because* they joined. We’d be happy to start with a punch card or an email list and see how many of your early spring customers you can get back in May.
+
+4. **Watch the weather and stay flexible on inventory.** The part of Lowe’s early spring sales update we’d pay the most attention to is the qualifier about the weather. We’d expect the weather to dictate when you get your first big weekend, too.
+
+Lowe’s laid out how it plans to win spring business on that call. We don’t think you need to match it product by product. We’d spend more time figuring out what you can do for the customer standing in front of that display that the sign can’t.

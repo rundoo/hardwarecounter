@@ -19,10 +19,29 @@ sources:
     url: "https://eyeonhousing.org/2026/01/builder-sentiment-loses-ground-at-start-of-2026/"
 ---
 
-The producer price index for lumber (WPU081) was 265.325 in January, up 2.4% from 259.127 in December. The softwood lumber index (WPU0811) was 259.987, up 3.9% from 250.132. Housing starts (HOUST) were 1.385 million at a seasonally adjusted annual rate, against 1.378 million in December. Building permits (PERMIT) were 1.393 million, against 1.482 million. Compared with January 2025, WPU081 was up 0.4% and WPU0811 was down 2.8%. Against October, three months earlier, WPU081 was up 2.4%. Permits ran 8 thousand above starts, which is the gap between what builders were approved to build and what they actually began. For scale, a 2.4% move on a $10,000 framing package is about $239, which is the kind of change that separates a quote that holds from one that loses margin.
+The producer price index for lumber rose 2.4% in January, the largest monthly gain since March 2025. Softwood lumber prices rose 3.9%. In the same month, 40% of builders were cutting prices, according to the National Association of Home Builders (NAHB).
 
-Trading Economics reported on January 15 that lumber futures "climbed above $600 per thousand board feet, the highest level in nearly three months," and that 30-year mortgage rates fell to 6.06%. It said higher U.S. duties on Canadian softwood "have raised landed costs." NAHB's January builder confidence fell two points to 37, with 40% of builders cutting prices.
+If you run an independent lumber yard, you're caught between what it costs you to replace the lumber you sell and what your builders are willing to pay for it. For January jobs, we'd **quote at current replacement cost and shorten the time the quote is good for**.
 
-The largest monthly gain since March 2025 arrived while builders were still discounting. A yard sits between those two forces. Quote January jobs at current replacement cost, shorten quote validity, and do not assume that builder price cuts will show up in your supplier's price list.
+## How much did lumber prices move?
 
-Index values are as shown in the FRED data today and may be revised.
+The producer price index for lumber (WPU081) rose from 259.127 in December to 265.325 in January. The softwood lumber index (WPU0811) rose from 250.132 to 259.987.
+
+How big a move is 2.4%? It depends a ton on when you last priced a job.
+
+- **October**: Lumber prices rose 2.4% over the three months from October to January, the same percentage increase as from December to January alone.
+- **January 2025**: Lumber prices were up just 0.4% year over year, and softwood lumber prices were still *down* 2.8% even after January's 3.9% jump.
+
+Say the lumber for a framing package cost you $10,000 in December and your replacement cost moved in lockstep with the lumber index. By January, replacing that lumber would cost you about $239 more ($10,000 × (265.325 / 259.127 − 1)). If you honor the December quote and have to buy the lumber at January prices, that $239 comes out of your margin.
+
+*Note: The index values above are from FRED as of today and may be revised.*
+
+## Builders were still cutting prices
+
+On January 15, Trading Economics reported that lumber futures “climbed above $600 per thousand board feet, the highest level in nearly three months,” and that 30-year mortgage rates fell to 6.06%. Trading Economics also said higher U.S. duties on Canadian softwood “have raised landed costs.”
+
+Housing starts (HOUST) ticked up from a seasonally adjusted annual rate of 1.378 million in December to 1.385 million in January, but building permits (PERMIT) fell from 1.482 million to 1.393 million. That left a gap of just 8,000 between the annual rate of construction approved (permits) and construction begun (starts).
+
+NAHB reported that builder confidence fell two points to 37 in January. And while 40% of builders were cutting their prices, we wouldn't count on those discounts showing up on your vendors' price lists.
+
+We'd start with the framing packages you've already quoted but haven't yet bought the lumber for. Check what your vendor would charge you today against the cost you used for the quote, especially before you agree to extend it.

@@ -54,6 +54,26 @@ links:
     take: "Western retailers can now source Tarkett Home sheet vinyl through Tri-West, so ask your rep about it."
 ---
 
-Second-quarter results from Home Depot, Lowe's and Tractor Supply showed shoppers who are still spending but choosing smaller projects and fewer big discretionary buys. Home Depot's transactions slipped while its average ticket rose, Lowe's pointed to persistent DIY pressure, and Tractor Supply lowered its 2026 outlook. The trade's takeaway for independents is that the fight for pro customers now turns on availability, delivery speed and account relationships.
+Second quarter results from Home Depot, Lowe’s and Tractor Supply suggest consumers are still buying, but they’re favoring smaller jobs and making fewer large discretionary purchases.
 
-At the Independent Home Improvement Conference, AI was high on the agenda, with retailers sharing real uses from a website chatbot to tracing a sales dip. Elsewhere, a New Jersey garden center showed how a new brand, POS and digital marketing can rebuild a business, a Cincinnati flooring independent launched a mobile showroom, and Tarkett Home added Tri-West as a western sheet vinyl distributor.
+Home Depot saw fewer transactions, though its average ticket was up. At Lowe’s, the DIY business remained under pressure, and Tractor Supply lowered its outlook for 2026.
+
+## Competing for pros
+
+With DIY customers taking on smaller jobs, we think the bigger question for independents is how to win more of the business contractors are already doing.
+
+We’d start with a job you lost to a competitor. Did you have all the products the contractor needed in stock? If you did, could you have gotten them to the job site faster than your competitor?
+
+Then there’s the part that’s a little harder to assess on any given job, which is the strength of your relationship with that account. Did you know about the job early enough to get the products in stock and line up delivery?
+
+## How independents are using AI
+
+AI was high on the agenda at the Independent Home Improvement Conference. Among the examples retailers shared were putting a chatbot on their website and using AI to investigate a dip in sales.
+
+Given the second quarter results, we’re particularly interested in the latter. If your DIY sales are down, we’d start by asking AI to look at how often those customers are buying from you and how much they’re spending each time. As Home Depot’s results illustrate, those numbers can move in opposite directions.
+
+## Around the trade
+
+- A New Jersey Garden Center credits a new brand, a new POS and digital marketing with helping it rebuild the business.
+- An independent flooring store in Cincinnati launched a mobile showroom.
+- Tarkett Home added Tri-West as a sheet vinyl distributor in the West.

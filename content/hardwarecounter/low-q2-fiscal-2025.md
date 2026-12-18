@@ -13,7 +13,9 @@ sources:
     url: "https://corporate.lowes.com/sites/lowes-corp/files/low-usq-transcript-2025-08-20.pdf"
 ---
 
-Lowe's posted a positive comp, then announced the biggest move in its Pro strategy: buying a large-contractor supplier. The core store is still selling fewer baskets at higher prices.
+Lowe’s reported $24.0 billion in sales in Q2 fiscal 2025, up from $23.6 billion a year ago. Comparable sales were up 1.1%, though customers made fewer trips to the store. Higher prices helped drive the average ticket up 2.9%, more than enough to offset a 1.8% drop in transactions.
+
+Lowe’s also announced it’s buying Foundation Building Materials (FBM), a vendor to large contractors, for $8.8 billion. Lowe’s expects to close the deal in the fourth quarter, having just closed its acquisition of Artisan Design Group (ADG) in June.
 
 | Metric | Q2 fiscal 2025 |
 |---|---|
@@ -25,17 +27,28 @@ Lowe's posted a positive comp, then announced the biggest move in its Pro strate
 | Adjusted EPS | $4.33 (GAAP $4.27) |
 | Full-year guidance | Sales $84.5 to $85.5 billion, comps flat to +1% |
 
-## What they said about the Pro customer
+## Which contractors is Lowe’s after?
 
-Lowe's said it will buy Foundation Building Materials (FBM) for $8.8 billion, closing in the fourth quarter. The deal, Ellison said, "unlocks our ability to serve the Larger Pro within a $250 billion total addressable market." Lowe's said FBM brings "an extensive base of 40,000 Pro customers." The company also closed its Artisan Design Group (ADG) purchase in June. Management said "we also saw a solid performance in both Pro and DIY in Q2."
+Ellison said the FBM deal “unlocks our ability to serve the Larger Pro within a $250 billion total addressable market.” According to Lowe’s, FBM brings with it “an extensive base of 40,000 Pro customers.”
 
-## What it means for an independent store
+Both FBM and ADG focus on larger builders, so if most of your contractors are small to mid-size, you might be happy to see where Lowe’s is spending its $8.8 billion.
 
-- **Two tiers of Pro.** Lowe's says it will keep serving "small-to-medium Pro customers" through stores and online while FBM and ADG go after larger builders. Your small and mid-size contractors are still the stores' target, so keep them close.
-- **Price is being managed live.** Ellison said "pricing is incredibly dynamic" and called the situation "uncharted waters." Lowe's uses internal elasticity data to set prices, so expect changes item by item. Watch your own price gaps on the top 100 items weekly.
-- **Sourcing shifts.** Ellison said about 60% of goods Lowe's sources come from the U.S. and China is at 20%. Ask your wholesaler what share of your private-label lines is tariff exposed.
-- **Fewer trips again.** Transactions fell 1.8% with ticket up 2.9%. Quality of each visit matters more than traffic.
+But Lowe’s was pretty specific about whom it’s going after in its stores and online: “small-to-medium Pro customers.” And on how that business is doing, management said, “we also saw a solid performance in both Pro and DIY in Q2.”
 
-## What to watch next quarter
+We’d put just as much effort into protecting your relationships with small and mid-size contractors as you did before Lowe’s announced the deal. One place we’d start is the prices those contractors see at your store vs. Lowe’s.
 
-Lowe's expects its second-half comps to be split evenly between Q3 and Q4. Management called July's near 5% comp a "really nice, almost 5% exit rate," partly seasonal. Watch whether positive transactions in July hold into fall.
+## Check the price gaps on your top 100 products weekly
+
+Ellison described the pricing environment as “uncharted waters.” He also said “pricing is incredibly dynamic.”
+
+Lowe’s uses its own data on price elasticity, ie how much more or less of a product customers buy as the price changes, to set prices. So we’d expect Lowe’s to move prices product by product, and we’d check how far apart you are on each of your top 100 products every week.
+
+On sourcing, Ellison put the share coming from the U.S. at about 60% and China at 20%. We’d ask your wholesalers how much tariff exposure they have on their private-label lines in particular.
+
+## What we’re watching this fall
+
+For the quarter, how much customers spent when they made the trip mattered more to Lowe’s sales growth than how often they came in. But by July, **comparable transactions were up too**.
+
+Comparable sales went from down 1.0% in May to up 0.3% in June to up 4.7% in July. Management described July as a “really nice, almost 5% exit rate,” though some of July’s strength was seasonal. Lowe’s expects second-half comparable sales growth to split evenly between Q3 and Q4.
+
+We’re more curious to see whether customers keep making more trips to Lowe’s this fall than they did a year ago.

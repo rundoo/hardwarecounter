@@ -15,7 +15,9 @@ sources:
     url: "https://www.aol.com/articles/tractor-supply-tsco-q3-2026-181525000.html"
 ---
 
-Tractor Supply's farm and rural customer is spending on consumables and seasonal goods, not on larger projects, and the chain is cutting prices on everyday items. If you sell feed, fencing and farm supplies, that is the competitive pressure to plan around.
+Tractor Supply grew net sales 5.1% to $3.91 billion in Q3 fiscal 2026, but sales at comparable stores grew just 0.4% and higher freight costs helped push gross margin down a full percentage point to 36.4%.
+
+Rural stores led the company in comparable sales growth. Farm and rural customers kept spending on consumables and seasonal goods, but they spent less on the bigger projects.
 
 | Metric | Q3 fiscal 2026 |
 |---|---|
@@ -27,20 +29,36 @@ Tractor Supply's farm and rural customer is spending on consumables and seasonal
 | Diluted EPS | $0.43, down 11.6% |
 | Full-year guidance (reaffirmed) | Comps (1%) to flat; sales +2.5% to +3.5% |
 
-Comps were negative in July, modestly positive in August and stronger in September, per the release.
+Comparable store sales (comps) were down in July, up modestly in August and stronger in September. For the quarter, the entire gain in comps came from customers spending a little more per sale (+0.7%) as the number of sales actually fell 0.3%.
 
-## What they said about the farm customer
+## What rural customers are buying
 
-CEO Hal Lawton said: "Across the farm economy, increases in commodity prices and operating costs are influencing purchasing decisions." He said "rural locations returned to more positive comp growth and again outperformed" other density groups. The release names strength in seasonal categories including wildlife supplies, equine and livestock, and truck, tool and hardware, with consumable, usable and edible categories above the company average. Big-ticket and companion animal were weak. Lawton: "Elevated interest rates and reduced housing mobility are weighing on property improvements and larger projects."
+Hal Lawton said Tractor Supply’s “rural locations returned to more positive comp growth and again outperformed” stores in every other population density group.
 
-## What it means for an independent store
+Consumable, usable and edible products grew faster than the company average. Seasonal goods did well, as did wildlife supplies, equine and livestock products. Tractor Supply also saw strength in truck, tool and hardware. Companion animal products were weak, as were big-ticket products.
 
-- **Everyday items are where the price war is.** Lawton said Tractor Supply expects about $100 million in tariff refunds this year and is investing about 40% of that in customer value, with "a significant portion of our price investment" on everyday essentials. Check your feed, bedding and consumable pricing against theirs.
-- **Your edge is not the big ticket.** They are weak there too. Skip heavy investment in tractors, trailers and large durables unless you have a local financing or service angle.
-- **Livestock and equine are working.** If you carry feed and supplies for horses and livestock, that is the category holding up. Stay in stock.
-- **Freight is a real cost.** CFO Kurt Barton: "The largest pressures were higher transportation costs, both in rising fuel costs and carrier rates." Your vendors are facing the same costs. Expect freight surcharges and decide which to pass on.
-- **Tractor Supply keeps adding stores.** The chain is adding stores and says it expects to moderate new openings in 2027 to approximately 85 to 90. It is not walking away from your market.
+Lawton offered some context on the farm customer: “Across the farm economy, increases in commodity prices and operating costs are influencing purchasing decisions.”
 
-## What to watch next quarter
+On big-ticket purchases, he said, “Elevated interest rates and reduced housing mobility are weighing on property improvements and larger projects.”
 
-Barton said current planning assumes "positive comparable sales during the fourth quarter," but called it "our most weather sensitive quarter." Watch whether tariff-funded price cuts spread past everyday essentials, and whether big-ticket sales stay weak into 2027.
+If you’re deciding where to put your inventory dollars, we’d make sure you have feed and supplies for horses and livestock in stock. We’d be wary of tying up a ton of money in tractors, trailers or other large durables unless you have a particular advantage in your market, eg local financing or service you can offer on the equipment you sell.
+
+## Check your feed prices against Tractor Supply’s
+
+Tractor Supply expects about $100 million in tariff refunds this year and plans to put about 40% of that (roughly $40 million) toward better value for customers. The company has already cut prices on everyday products, and Lawton said everyday essentials account for “a significant portion of our price investment.”
+
+If you sell feed, fencing or farm supplies, we’d start by comparing your prices to Tractor Supply’s on feed, bedding and other consumables your customers buy over and over again. Going into Q4, we’d watch how far those price cuts extend beyond everyday essentials.
+
+## What’s coming on your next freight bill?
+
+Tractor Supply’s gross margin fell from 37.4% a year ago to 36.4% this quarter. CFO Kurt Barton said, “The largest pressures were higher transportation costs, both in rising fuel costs and carrier rates.”
+
+Your vendors face much the same freight costs, so we’d ask them now whether they expect to add a freight surcharge. If they do, you’ll have to decide how much to pass along to your customers. We’d want that side-by-side price comparison handy before making the call on feed and bedding in particular.
+
+## Q4 and into 2027
+
+Tractor Supply reaffirmed its full-year guidance of a 1% decline to flat comparable sales and 2.5% to 3.5% growth in net sales. Barton expects “positive comparable sales during the fourth quarter” but also called Q4 “our most weather sensitive quarter.”
+
+Tractor Supply expects to slow the pace of new store openings in 2027, though it still plans to open approximately 85 to 90 stores. There’s no indication it’s pulling out of any markets.
+
+Going into 2027, we’ll be watching whether big-ticket sales pick up. So far, even with rural stores back out in front, Tractor Supply hasn’t seen much of a recovery in spending on larger projects.

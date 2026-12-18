@@ -11,21 +11,41 @@ sources:
     url: "https://www.greenprofit.com/Article?articleid=27345"
 ---
 
-Two Green Profit stories this spring looked at how western gardeners are adapting to heat, water limits and wildfire. Both have lessons for stores in dry parts of the country.
+This spring, Green Profit published two stories on how Western gardeners are adapting to heat, water limits and wildfire. One covered a plant trial comparing three levels of irrigation across six Western locations, the other looked at what gardeners can do to reduce fire risk around their homes.
 
-## The Climate-Ready Plants Trial
+We think there’s a lot in both stories for independent Garden Centers in dry regions, starting with how much difference it makes *where* a low-water plant was tested.
 
-The Climate-Ready Plants Trial is a collaboration among six universities, nurseries and breeding experts, begun in 2020 across six western sites: Davis and Irvine in California, Portland in Oregon, Tucson in Arizona, Logan in Utah and Seattle in Washington. Plants are tested under three irrigation levels, at 20%, 50% and 80% of evapotranspiration.
+## A great hibiscus in Irvine, not so much in Portland
 
-Oregon State's Lloyd Nackey called it "the largest irrigated plant trial in the country." Results vary by place: Hibiscus syriacus Purple Pillar "barely grew beyond its pot size" in Portland but "looked amazing" in Irvine, where the warm season is longer. In California, project manager Jared Sisneroz said that of 24 Penstemon Diabolo plants about 22 survived. Plants that excel on the lowest irrigation earn Blue Ribbon status. A nursery advisory board helps choose the plants, and the project aims to use plants people can find at local nurseries.
+In Portland, Oregon, Hibiscus syriacus Purple Pillar “barely grew beyond its pot size” and in Irvine, California, with its longer warm season, it “looked amazing”!
 
-## Fire-conscious landscaping
+Both cities are sites of the Climate-Ready Plants Trial, which six universities, nurseries and breeding experts started in 2020. The other four sites are Davis, California, Tucson, Arizona, Logan, Utah, and Seattle, Washington.
 
-After the January 2025 Los Angeles fires, California horticulturist Nan Sterman said there is no fireproof plant. "Ice plant, which has been sold for years and years as fire-safe, was toast," she said of a fire area she toured after a big fire around 2007. Colorado's Linda Langelo described firescaping zones in which the first 5 feet around the home should be empty and the next 30 feet should hold low, green, drought-tolerant plants with high irrigation. Langelo said to avoid ladder fuels, such as a grass, a shrub and a tree stacked together. Sterman said "hydrated doesn't necessarily mean high water."
+Researchers compare how plants perform at three levels of irrigation: 20%, 50% and 80% of evapotranspiration. Oregon State’s Lloyd Nackey calls it “the largest irrigated plant trial in the country”.
 
-## What it means for an independent garden center
+In California, project manager Jared Sisneroz counted about 22 survivors out of 24 Penstemon Diabolo plants. The trial awards Blue Ribbon status to the plants that perform best at the lowest irrigation level.
 
-- **Use trial results with a local filter.** A plant that thrived in Irvine may struggle in Portland. Ask a grower or your extension office before you promote it.
-- **Do not label anything fire-safe.** Sterman says no scientific data supports a fireproof plant. Talk about fire-wise landscaping, and explain spacing and irrigation.
-- **Teach the zones.** A handout on the first 5 feet and the next 30 feet is a useful piece of customer education.
-- **Point to plants you can supply.** The trial aims to use plants people can find at local nurseries, so a retailer may be able to stock what has been tested.
+A nursery advisory board helps select plants for the trial. One of the project’s goals is for gardeners to be able to find the plants at their local nurseries.
+
+## What to plant near the house
+
+In Green Profit’s coverage following the January 2025 Los Angeles fires, California horticulturist Nan Sterman made the case that no plant is fireproof. Sterman recalled touring an area that had been through a big fire around 2007.
+
+“Ice plant, which has been sold for years and years as fire-safe, was toast,” Sterman said.
+
+In Colorado, Linda Langelo recommends dividing the area around a home into firescaping zones:
+
+- **First 5 feet from the house:** Leave it empty.
+- **Next 30 feet:** Keep plants low and green, choose drought-tolerant plants and give this zone a high level of irrigation.
+
+Langelo also cautions against creating what are called ladder fuels, eg grass, a shrub and a tree stacked one above the other.
+
+The recommendation to give drought-tolerant plants a lot of irrigation might seem a little odd. On the question of how much water it takes to keep a plant hydrated, Sterman offered this distinction: “hydrated doesn't necessarily mean high water.”
+
+## What we’d do at an independent Garden Center
+
+1. **Check the trial site before promoting a plant.** We’d compare the Blue Ribbon plants with what you already stock and ask your grower which others you can get. Before you promote one as a low-water plant for your area, check with your grower or local extension office on how it does near you. Imagine promoting Purple Pillar in Portland based on how it did in Irvine!
+
+2. **Skip the fire-safe labels.** According to Sterman, there’s no scientific data to support calling any plant fireproof. We’d use *fire-wise landscaping* and spend the time with the customer talking about how far apart they’ll plant everything and how they’ll irrigate it.
+
+We’d put Langelo’s zones on a handout customers can take home. Show the first 5 feet empty, then show how to space the plants in the next 30 feet so the customer can see what you mean about keeping the grass, shrub and tree from forming a ladder.

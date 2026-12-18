@@ -9,23 +9,40 @@ sources:
     url: "https://www.greenprofit.com/Article?articleid=27656"
 ---
 
-Monrovia held a New Plants and Garden Trends webinar, and Green Profit's Ellen C. Wells asked the company for a summary. The trends rest on consumer research with more than 1,400 homeowners, plus media, consumer behavior and the design, food and art industries.
+Monrovia shared four garden design trends for 2026 in its New Plants and Garden Trends webinar: Patio Culture, Exquisite Edibles, Wild But Refined and The Sunday Garden. At the request of Green Profit’s Ellen C. Wells, Monrovia put together a summary of the four trends.
 
-Chief Marketing Officer Katie Tamony said the research shows that "interest in gardening overall is holding steady year over year despite economic worries and pressures." She added, "We see that edible gardening is a top goal for next year across all age groups and the main motivation in gardening continues to be about creating spaces that help us lower our stress."
+Monrovia drew on consumer research with more than 1,400 homeowners and looked at consumer behavior and what’s happening in the media and in the design, food and art industries.
 
-## The four design trends for 2026
+According to Katie Tamony, Monrovia’s Chief Marketing Officer, “interest in gardening overall is holding steady year over year despite economic worries and pressures.”
 
-- **Patio Culture.** Creating a place to relax is a primary motivation, and older gardeners see the space as an extension of the living room. Plants soften the hardscape and add greenery, color and fragrance.
-- **Exquisite Edibles.** More than homeowners growing food when times are tough, people are getting more adventurous and "world aware." Think kiwi, persimmons and figs, and compact, columnar and espaliered fruit trees and bushes.
-- **Wild But Refined.** A continuation of the Modern Meadow trend. People want a wild design with a more curated look, combining natives, pollinators and sustainability with an aesthetic that is natural but not unruly.
-- **The Sunday Garden.** A place to escape that should be easy to maintain, with a soothing backdrop, quiet luxury and a touch of romance. Evergreen hedges, interesting foliage, jasmine and climbing roses.
+“We see that edible gardening is a top goal for next year across all age groups and the main motivation in gardening continues to be about creating spaces that help us lower our stress.”
 
-## What it means for an independent garden center
+For independent garden centers, we’d start with that last point. If the main reason your customers garden is to lower their stress, we think a trip to your garden center can be part of what they look forward to about gardening. Give them a place to sit down on a bench, play some quiet music and make it easy to find what they came for with clear signs.
 
-- **Build a patio corner.** Pair containers, seating, lighting and fragrant plants in one display so a customer can picture the space.
-- **Widen the edible section.** Add fruit trees and shrubs beyond the standard tomato and pepper starts. Compact and espaliered forms fit small yards.
-- **Show a curated meadow.** Natives and pollinator plants arranged in a tidy planting speak to Wild But Refined. Tags that explain which plants are native help.
-- **Offer a no-fuss package.** The Sunday Garden suits low-maintenance plants. A starter set of hedge plants, climbing roses and foliage can be sold together.
-- **Lead with calm.** Stress reduction is the main motivation. Quiet music, benches and clear signs make the shopping trip part of the benefit.
+Here’s what we’d do with each of the four trends.
 
-Green Profit linked to the webinar for details on which Monrovia varieties fit each trend.
+## Patio Culture
+
+Having a place to relax is a primary motivation for gardeners putting together a patio, and older gardeners in particular see the patio as an extension of their living room. Plants give them a way to bring greenery, color and fragrance to all that hardscape.
+
+We’d set up a patio in a corner of the garden center, complete with seating and lighting, and fill the containers with fragrant plants. Give customers a chance to sit down and picture what those plants would look (and smell) like on their own patio.
+
+## Exquisite Edibles
+
+There’s more to the interest in growing food than a response to hard times. Monrovia describes gardeners as more adventurous and “world aware.” Think kiwi, persimmons and figs.
+
+We’d expand the edible section beyond the usual tomato and pepper starts to include fruit trees and shrubs. Monrovia suggests compact, columnar and espaliered forms. If your customers have small yards, we’d make a point of showing them how much room a compact or espaliered fruit tree takes up.
+
+## Wild But Refined
+
+A continuation of the Modern Meadow trend, Wild But Refined combines an interest in natives, pollinator plants and sustainability with a preference for a garden that looks natural but still looks like somebody’s been editing it.
+
+We’d plant a small meadow display at the garden center. Keep the planting tidy so customers can see how to get that wild look without the garden looking like a mess, and use plant tags to explain why you chose each native plant.
+
+## The Sunday Garden
+
+The idea here is a place to escape to that’s simple to keep up. Elements of The Sunday Garden include a soothing backdrop, quiet luxury and a touch of romance. On the plant list are evergreen hedges, interesting foliage, jasmine and climbing roses.
+
+We’d put together a no-fuss starter set of low-maintenance plants for The Sunday Garden. Pick out hedge plants, climbing roses and plants with interesting foliage and give customers the option to buy the whole thing as a bundle.
+
+Green Profit has a link to the webinar if you’d like to see which Monrovia varieties go with each of the four trends.

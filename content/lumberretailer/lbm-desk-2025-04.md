@@ -67,6 +67,28 @@ links:
     take: "Parr Lumber opened its 47th location in Damascus, Or., with a design center and a 48-hour delivery commitment, a service model to match against big-box competition."
 ---
 
-The proposed jump in Canadian softwood lumber duties from 14.5 to 34.45 percent was the main supply story, along with Do it Best's first trade on the new Southern Yellow Pine futures contract.
+A proposed increase would more than double the duties on Canadian softwood lumber, from 14.5% to 34.45%. We think the biggest story for independent yards is what that increase could do to the supply of lumber.
 
-Yard deals continued. Kodiak bought New River Building Supply in North Carolina, Builders FirstSource bought Truckee Tahoe Lumber, and Schockman Lumber Group bought 165-year-old Requarth Co. 84 Lumber opened in Greeley, Colo., and Parr Lumber opened its 47th location.
+## How much Canadian lumber will be available?
+
+If you buy Canadian softwood lumber, we imagine you’re already asking your vendors how much more you’d pay if the proposed duties go into effect. We’d also ask how much lumber they’d still expect to be able to get you at that price.
+
+And if you don’t buy any Canadian lumber? If less Canadian lumber makes its way to the US, we’d expect some of the yards that do buy it to start competing with you for the lumber you buy today.
+
+## Do it Best makes the first trade in Southern Yellow Pine futures
+
+Do it Best made the first trade in the new Southern Yellow Pine futures contract. If your yard buys Southern Yellow Pine and you quote jobs well in advance of buying the lumber, you now have a futures contract for the species you’re quoting.
+
+We’d be curious to hear from yards that plan to use it, particularly how far out you’re willing to commit to a price on a quote today and whether you’d extend that with the new contract.
+
+## Three yards change hands
+
+- **Kodiak** acquired New River Building Supply in North Carolina.
+- Builders FirstSource acquired Truckee Tahoe Lumber.
+- Schockman Lumber Group acquired Requarth Co., which has been in business for 165 years!
+
+## 84 Lumber and Parr Lumber open new locations
+
+84 Lumber opened a location in Greeley, Colo., and Parr Lumber opened its 47th location.
+
+If you compete with one of the yards that changed hands, we’d keep an eye on what the new owner decides to stock locally. In Greeley, we’d start by finding out what your contractor customers can pick up at 84 Lumber that you’d have to special order.

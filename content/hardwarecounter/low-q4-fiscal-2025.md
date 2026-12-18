@@ -13,7 +13,9 @@ sources:
     url: "https://corporate.lowes.com/sites/lowes-corp/files/2026-02/low-usq-transcript_2026-02-25.pdf"
 ---
 
-Lowe's grew comps 1.3% in the holiday quarter, but customer counts fell and a January storm did some of the work. The 2026 outlook is cautious.
+Lowe’s comparable sales grew 1.3% in the holiday quarter, with a fair amount of help from the January winter storms. Lowe’s estimates Fern and Gianna added about half a percentage point to comparable sales for the quarter.
+
+Customers made fewer purchases but spent more per purchase. Across all customers, Lowe’s comparable average ticket was up 3.6% and comparable transactions were down 2.3%. Lowe’s attributed the higher ticket to price increases and a greater share of sales coming from Pros and appliances.
 
 | Metric | Q4 fiscal 2025 |
 |---|---|
@@ -24,19 +26,34 @@ Lowe's grew comps 1.3% in the holiday quarter, but customer counts fell and a Ja
 | Adjusted EPS | $1.98, up 2.6% |
 | 2026 guidance | Sales $92.0 to $94.0 billion, comps flat to up 2% |
 
-## What they said about the Pro customer
+We wouldn’t read too much into January’s 5.8% jump as an indication of where demand is headed. November comps were up just 0.4%, December comps were down 1% and Lowe’s expects comps to be flat to up 2% for fiscal 2026.
 
-Lowe's said Pro grew again, helped by job site delivery, inventory investment and a Pro sales force it is expanding. It also pointed to double-digit Pro comps in primers. A recent survey found that "our core Pro customer indicate they continue to work on smaller ticket repair projects and that their backlogs remain stable."
+Weather is already working against Lowe’s this quarter. The company expects February’s winter storms to bring first-quarter comps in below the midpoint of its full-year range, ie below 1%.
 
-On pricing, CEO Marvin Ellison said: "there's really no major change coming to our strategy relative to price or promotion." CFO Brandon Sink said ticket growth should lead transactions in the first half of 2026 "primarily as we wrap the tariff price increases that we've been implementing."
+## How much of your sales growth is coming from price increases?
 
-## What it means for an independent store
+If your comparable sales are up, we’d start by looking at the same two numbers Lowe’s reported: how much customers spent per purchase and how many purchases they made. Then look at how much of the increase in your average ticket came from raising prices on products hit by tariffs.
 
-- **Weather flattered the quarter.** Winter storms Fern and Gianna added about 50 basis points to quarterly comps. Underneath, transactions fell 2.3%. Do not read the January number as demand.
-- **Price increases carry the comps.** Ticket rose 3.6% on price increases and a mix into Pro and appliances. Your shelf prices on tariff-hit items are probably moving the same way. Know which of your Pro accounts buy on price.
-- **Small jobs, stable backlogs.** Pros are busy with repair work and not big builds. Stock fast-turn repair items.
-- **Appliances are a delivery game.** Lowe's said it is "the only retailer that can deliver and install major appliances next day in virtually every ZIP code in the US." If you sell appliances, delivery speed is what you are up against.
+Lowe’s CFO Brandon Sink expects average ticket growth to outpace transaction growth in the first half of 2026, “primarily as we wrap the tariff price increases that we've been implementing.”
 
-## What to watch next quarter
+Once Lowe’s starts comparing this year’s sales to sales made at those same higher prices last year, some of that ticket growth could go away.
 
-Lowe's said winter storms in February would push first quarter comps below the midpoint of its full-year range. Watch for ticket-led growth to fade as the tariff price increases lap, and for whether Pro Extended Aisle, its link to supplier catalogs, helps it win more planned Pro orders.
+As for what to expect from Lowe’s on pricing, CEO Marvin Ellison said “there's really no major change coming to our strategy relative to price or promotion.”
+
+We’d expect continued pressure on shelf prices for products hit by tariffs and would pay particular attention to how sensitive your Pro accounts are to those increases.
+
+## What kind of work are Pros doing?
+
+Lowe’s Pro business grew again, which the company attributed to job site delivery, its investment in inventory and an expanding Pro sales force. In primers, Lowe’s reported double-digit Pro comps.
+
+What we found most useful for deciding what to stock was this bit from Lowe’s on a recent survey: “our core Pro customer indicate they continue to work on smaller ticket repair projects and that their backlogs remain stable.”
+
+If that sounds like the work your contractors have lined up, we’d give the repair products you turn through fastest priority when deciding what to keep on hand.
+
+For purchases contractors plan ahead of time, we’d keep an eye on Lowe’s Pro Extended Aisle. It links to vendor catalogs and could make Lowe’s a stronger competitor for those purchases.
+
+## If you sell major appliances
+
+Lowe’s says it’s “the only retailer that can deliver and install major appliances next day in virtually every ZIP code in the US.”
+
+That’s Lowe’s claim. The comparison we’d make in your ZIP code is how soon after a customer buys an appliance you can get it to their home *and installed* versus how soon the local Lowe’s can.

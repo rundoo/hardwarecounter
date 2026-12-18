@@ -67,6 +67,18 @@ links:
     take: "EquipmentShare's Forge & Build took over four Mortimer Lumber yards in Michigan, a sign that outside capital is entering the dealer space and succession buyers are no longer only other yards."
 ---
 
-Dealer deals continued in October. Koopman Lumber agreed to buy Lyon & Billard in Connecticut, R.P. Lumber bought Dye Home Improvement in Indiana, EquipmentShare's Forge & Build took over Mortimer Lumber, and Builders FirstSource added two Las Vegas millwork companies.
+Builders FirstSource added two millwork companies in Las Vegas in October and reported a 6.9% decline in third-quarter sales to $3.94 billion.
 
-The market stayed weak but showed a spark. Builders FirstSource third quarter sales fell 6.9% to $3.94 billion, Lowe's closed its FBM purchase, and builder confidence rose five points to 37 as mortgage rates eased to about 6.3%.
+There was a fair amount of deal activity elsewhere in lumber, too. Koopman Lumber **agreed to buy** Lyon & Billard in Connecticut, R.P. Lumber bought Dye Home Improvement in Indiana and Forge & Build (owned by EquipmentShare) took over Mortimer Lumber. Lowe’s completed its purchase of FBM.
+
+## A little better, still weak
+
+Builder confidence jumped five points to 37 and mortgage rates came down to about 6.3%. We’d take both as signs of a slight improvement in a still weak market.
+
+## How did your yard do?
+
+If your sales were down in the third quarter, we’d be curious how much of the decline you’d attribute to the market. It’s tempting to put your sales next to Builders FirstSource’s and figure that if you were down less than 6.9%, you did pretty well.
+
+We’d start a little closer to home. Pick a few of your biggest builder customers whose purchases were down in the third quarter and ask them how much less lumber they bought *in total*. You may already know how much less they bought from you.
+
+If they bought just as much lumber as before, we’d be a lot more interested in who else is selling them lumber (and who’s buying that yard) than in where mortgage rates go from 6.3%.

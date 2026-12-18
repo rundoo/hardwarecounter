@@ -19,10 +19,34 @@ sources:
     url: "https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2025/march-7th/us-opens-section-232-investigation-on-lumber-timbe.html"
 ---
 
-The producer price index for lumber (WPU081) was 278.435 in March, up 3.4% from 269.404 in February. The softwood lumber index (WPU0811) was 287.961, up 4.7% from 274.907. Housing starts (HOUST) were 1.346 million at a seasonally adjusted annual rate, against 1.491 million in February. Building permits (PERMIT) were 1.492 million, against 1.446 million. Compared with March 2024, WPU081 was up 10.6% and WPU0811 was up 12.6%. Against December, three months earlier, WPU081 was up 4.8%. Permits ran 146 thousand above starts, which is the gap between what builders were approved to build and what they actually began. For scale, a 3.4% move on a $10,000 framing package is about $335, which is the kind of change that separates a quote that holds from one that loses margin.
+The producer price index for lumber rose 3.4% from February to March, and softwood lumber prices rose 4.7%. Meanwhile, housing starts fell from 1.491 million to 1.346 million (at a seasonally adjusted annual rate), but builders got permits for more housing in March than they did in February.
 
-Calculated Risk reported futures at $658.00 per 1000 board feet on March 4, up 6.9% from a year earlier, and said the increase "might be due to the tariffs on Canadian lumber." On March 7, Thomson Reuters noted that a March 1 executive order directed Commerce to investigate lumber and timber imports for national security risks, and that "nearly half of US lumber imports come from Canada." The review was expected to take up to 270 days, to November 26, 2025.
+If you have open quotes for framing lumber at February prices, we’d go back and check what it’ll cost you to fill them. On $10,000 worth of framing lumber, the March move in the lumber index comes out to about $335 (using the unrounded index values). That can be the difference between keeping your margin on a framing package and losing it.
 
-A sharp one-month move is the time to re-check open quotes. Contractors holding a February price will ask you to honor it. Decide in advance how long a quote lasts, and which items, such as framing lumber, are priced at order.
+## How much have lumber prices gone up?
 
-Index values are as shown in the FRED data today and may be revised.
+The producer price index for lumber (WPU081) went from 269.404 in February to 278.435 in March. That puts lumber prices up 4.8% since December, with most of that increase coming in March alone.
+
+Softwood lumber (WPU0811) went from 274.907 in February to 287.961 in March. Compared to March 2024, lumber prices were up 10.6% and softwood lumber prices were up 12.6%.
+
+*Note: We’re using the index values FRED shows today. Those values may get revised.*
+
+## Builders got permits for 146,000 more homes than they started
+
+Building permits (PERMIT) rose from 1.446 million in February to 1.492 million in March. So while housing starts (HOUST) fell, builders got approval in March to build 146,000 more homes than they actually started (1.492 million less 1.346 million, at annual rates).
+
+If you’re trying to gauge how much framing lumber your contractors will need, we’d look at both numbers. More construction got approved in March than in February, but less of it got underway.
+
+## Canadian lumber and tariffs
+
+On March 4, Calculated Risk reported lumber futures at $658.00 per 1,000 board feet, up 6.9% from a year earlier, and suggested the increase "might be due to the tariffs on Canadian lumber."
+
+On March 7, Thomson Reuters reported that a March 1 executive order directed Commerce to investigate whether lumber and timber imports pose national security risks. As Thomson Reuters put it, "nearly half of US lumber imports come from Canada."
+
+The review was expected to take up to 270 days, putting the end of the review at November 26, 2025.
+
+## What to do about open quotes
+
+We think a move this big in a single month warrants going back through your open quotes, particularly the ones for framing lumber given how much more softwood prices went up than lumber prices overall.
+
+If you gave a contractor a quote in February, there’s a good chance they’ll ask you to honor the February price. For new quotes, we’d decide ahead of time how long you’ll honor the price and which products (eg framing lumber) you’ll price when the contractor places the order.

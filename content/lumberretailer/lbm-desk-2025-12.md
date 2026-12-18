@@ -67,6 +67,16 @@ links:
     take: "NLBMDA launches Dealers to D.C., a grant program to help more dealers attend its Spring Meeting and Legislative Conference."
 ---
 
-Regional dealers kept expanding through December. Lezzer Lumber reached 15 yards by buying H.P. Starr and Brookside Lumber, Franklin Building Supply bought Snake River Truss in Idaho Falls, and Koopman Lumber named Denise Brookhouse CEO effective January 1.
+Regional lumber dealers continued to grow through December, even as Western SPF 2x4 ended the year at $380 per thousand board feet and builder confidence ticked up just 1 point to 39.
 
-The market ended the year soft. Western SPF 2x4 fell to $380 per thousand board feet, builder confidence rose one point to 39, and Illinois distributor North American Builders Supply filed Chapter 11.
+Lezzer Lumber acquired H.P. Starr and Brookside Lumber, bringing Lezzer to 15 yards. Franklin Building Supply acquired Snake River Truss in Idaho Falls.
+
+At Koopman Lumber, Denise Brookhouse was named CEO and will take over January 1.
+
+## What’s growing in your market?
+
+If you compete with either Lezzer or Franklin, we’d make a distinction between the two acquisitions. Lezzer grew the number of yards it operates. In Idaho Falls, the question we’d be asking is how much of your builders’ truss business Franklin stands to pick up along with their lumber business.
+
+We wouldn’t read the acquisitions as a sign that builders are buying more lumber. For one, those yards were already there! And the market was soft at year-end. On the distribution side, North American Builders Supply, an Illinois distributor, filed for Chapter 11.
+
+Going into January, we’d take a look at the jobs you quoted in December but haven’t sold yet and call the builders. How many of those jobs are they still planning to start, and how many went to another yard?

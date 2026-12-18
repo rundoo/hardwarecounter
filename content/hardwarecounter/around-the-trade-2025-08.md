@@ -78,6 +78,22 @@ links:
     take: "Flooring was one of four Home Depot categories that did not post positive comps, which leaves room for a specialist to win flooring customers."
 ---
 
-Big players reported a cautious summer. Ace posted record second-quarter revenue, but same-store sales slipped on fewer transactions, and Sherwin-Williams said demand remained choppy and trimmed its outlook. Builder confidence held in the low 30s, and building and garden supplies sales were still down from a year earlier.
+Ace reported record second-quarter revenue, but its same-store sales were down and customers made fewer purchases. Sherwin-Williams saw uneven demand and trimmed its outlook. All in all, a cautious summer for some of the biggest names in the industry.
 
-On costs, a federal judge vacated the Fed's debit swipe-fee cap, though the ruling is subject to appeal. Homeowners are doing more of their own projects, and Dutch Boy named Melodious Ivory its 2026 Color of the Year.
+Of the numbers Ace reported, the one we’d check first in your store is **the number of sales**. How many times did you check out a customer this summer compared to last summer? If customers are spending more per sale, you could be doing more revenue and still seeing customers less often.
+
+## Housing and DIY
+
+Builder confidence was in the low 30s and sales in the combined building and garden supplies category were down from a year earlier.
+
+One bit of news we think is encouraging for independent hardware stores: homeowners are doing more of their own projects. We’d ask your staff what homeowners have been coming in for help with lately, then take a look at what you stock for those jobs. If you’re recommending a product to someone who’s never done the work before, it’s a good time to walk them through what else they’ll need to get it done.
+
+## Debit swipe fees
+
+A federal judge vacated the Federal Reserve’s cap on debit card swipe fees. The ruling could still be appealed.
+
+We wouldn’t pencil in a specific increase in your costs based on the ruling alone. We’d start by looking at what you’re paying per debit card sale today and asking your payment processor whether the ruling changes what you’ll pay under your agreement.
+
+## Dutch Boy’s 2026 Color of the Year
+
+Dutch Boy picked Melodious Ivory as its 2026 Color of the Year. If you carry Dutch Boy, we’d make sure your staff knows where to find the color chip.

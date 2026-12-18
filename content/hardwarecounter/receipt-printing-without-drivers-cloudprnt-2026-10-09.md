@@ -12,46 +12,45 @@ sources:
     url: "https://rundocs.com/help/hardware/hardware-setup/"
 ---
 
-Hardware Counter is published by Rundoo. Rundoo is one example below, next to other systems.
+On October 8, 2026, Star Micronics announced in a partner release with Rundoo that its TSP143IV receipt printer connects to Rundoo POS through CloudPRNT and StarIO.Online. Staff can print a receipt from any device running Chrome (including a phone or tablet) to the store's Star printer without installing a printer driver on that device. Online orders can print automatically as they come in.
 
-## The printer problem
+“Rundoo is a great example of what cloud-connected printing can make possible,” said Christophe Naasz, Star's global director of business development.
 
-A browser has no easy way to talk to a thermal printer on the counter. On older systems that meant drivers on every register, a print server, or a utility running in the background, each one more piece to keep working. When one fails, the result is a customer waiting for a receipt.
+*Disclosure: Rundoo publishes Hardware Counter.*
 
-Cloud-connected printing is the newer approach. The printer connects to the network and asks a cloud service for its jobs, so any device with a browser can send a receipt without a driver on that device.
+## How does a receipt get from your browser to the counter?
 
-## What was announced
+There's no simple way for a browser on its own to talk to the thermal receipt printer sitting on your counter. Older systems got around this by installing a printer driver at each register, running a print server or keeping a utility running in the background. When one of those stopped working, you had a customer standing there waiting for a receipt.
 
-On October 8, 2026, Star Micronics published a partner announcement with Rundoo. According to the release, Rundoo connects the Star TSP143IV receipt printer to its POS through CloudPRNT and StarIO.Online, which Star describes as a fully managed cloud printing service that links cloud-based applications to Star printers without the software provider building its own printing infrastructure.
+With CloudPRNT, the printer connects to your network and checks the cloud for new print jobs. So when you submit a receipt from your phone, it's the printer that goes looking for the job.
 
-The specifics from Star's announcement:
+Star describes StarIO.Online as a fully managed cloud printing service. It connects cloud applications to Star printers so each POS vendor doesn't have to build its own printing infrastructure.
 
-- Any device running Chrome, including phones and tablets, can print receipts to the store's Star printer.
-- Online orders can print automatically on arrival.
-- The cash drawer, a CD4 model, is controlled through the same printer.
-- Setup uses the Star Quick Setup Utility: connect to the network, enable CloudPRNT and register with StarIO.Online.
-- The TSP143IV is Rundoo's standard receipt printer.
+“Our merchants can focus on learning a better way to run their business instead of worrying about printer drivers, print servers, or complicated setup,” said Titus Capilnean, Rundoo's head of marketing.
 
-Christophe Naasz, Star's global director of business development, said: "Rundoo is a great example of what cloud-connected printing can make possible." Titus Capilnean, Rundoo's head of marketing, said: "Our merchants can focus on learning a better way to run their business instead of worrying about printer drivers, print servers, or complicated setup."
+## What changes at your store
 
-Rundoo's own documentation matches the cash-drawer point: the drawer plugs into the receipt printer, not the computer, and the cable can be directional, so the end designated for the drawer must go to the drawer.
+The biggest benefit we see for an independent hardware store is fewer moving parts at the counter. If you have three registers, you don't need three separate printer installs. And if a staff member takes a phone out for a curbside pickup, they can print a receipt on the same printer the staff at the counter are using.
 
-## What this changes for a store
+You could also have online orders print in the stockroom as they come in, even when everyone at the counter is busy checking out customers.
 
-The value is fewer moving parts. A counter with three registers does not need three printer installs, and a phone used for curbside pickup can print a receipt. The same path helps an online order print in the stockroom while staff are busy.
+There's still some setup to do on the printer itself. For the TSP143IV, Rundoo's standard receipt printer, you use the Star Quick Setup Utility to connect the printer to your network, enable CloudPRNT and register the printer with StarIO.Online.
 
-It does not remove all printer work. Labels are a separate matter. Rundoo uses Zebra mobile printers over Bluetooth for phone label printing, and desktop label printers follow other setup rules.
+The receipt printer also controls the cash drawer (a CD4 model). Rundoo's documentation spells out a detail that's easy to miss: the drawer plugs into the receipt printer, not the computer, and the cable can be directional. If there's an end marked for the drawer, that end has to go into the drawer.
 
-## Other vendors
+## What about labels?
 
-Ask each vendor which printer models it supports and whether a receipt needs software installed on each register.
+Labels are a separate printing setup. For example, Rundoo supports printing labels from a phone using Zebra mobile printers connected over Bluetooth. Desktop label printers have different setup requirements.
 
-## Questions to ask
+## What we'd ask during a POS demo
 
-- Which receipt printers are supported, and is any driver or print server needed?
-- Can a phone or tablet print a receipt?
-- Do web orders print automatically?
+If you're comparing browser-based POS systems, we'd ask each vendor to show you how to print a receipt and walk you through what has to be installed at each register.
+
+- Which receipt printer models do you support?
+- Do I need a driver or any other software at each register? Do I need a print server?
+- Can I print a receipt from a phone? How about a tablet?
+- Can web orders print automatically as they come in?
 - How does the cash drawer open?
-- Who supports the printer when it stops: the POS vendor, the printer maker, or you?
+- If the printer stops printing, who figures out what's wrong: you, the printer maker or me?
 
-Buy the printer after the demo, not before, and confirm it on the vendor's list.
+We'd buy the printer *after* the demo, not before. Check that the exact model you're buying is on your POS vendor's list of supported printers.

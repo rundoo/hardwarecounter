@@ -17,10 +17,36 @@ sources:
     url: "https://eyeonhousing.org/2025/11/builder-sentiment-relatively-flat-in-november-as-market-headwinds-persist/"
 ---
 
-The producer price index for lumber (WPU081) was 259.469 in November, up 0.1% from 259.115 in October. The softwood lumber index (WPU0811) was 251.402, up 0.1% from 251.036. Housing starts (HOUST) were 1.319 million at a seasonally adjusted annual rate, against 1.273 million in October. Building permits (PERMIT) were 1.414 million, against 1.418 million. Compared with November 2024, WPU081 was down 1.5% and WPU0811 was down 6.7%. Against August, three months earlier, WPU081 was down 2.6%. Permits ran 95 thousand above starts, which is the gap between what builders were approved to build and what they actually began. For scale, a 0.1% move on a $10,000 framing package is about $14, which is the kind of change that separates a quote that holds from one that loses margin.
+Lumber prices rose 0.1% in November, as did softwood lumber prices. Housing starts were up and building permits were down slightly, though builders still got permits for 95,000 more homes than they started.
 
-NAHB's November survey showed builder confidence "rose one point to 38." It also reported that "41% of builders reported cutting prices in November, a record high in the post-Covid period," and that 65% were using sales incentives.
+For independent lumber yards, we think the bigger news came from the National Association of Home Builders (NAHB). In its November survey, **41% of builders reported cutting prices**, the highest percentage in the post-Covid period. We’d expect some of that pricing pressure to make its way to your yard.
 
-Builders cutting prices to sell homes push that pressure back onto suppliers. Expect contractors to push for tighter pricing on bids, and more requests for job pricing. Know your margin floor by product before the call, and hold it on commodity lumber by shortening quote windows, not by discounting.
+## Lumber prices
 
-Index values are as shown in the FRED data today and may be revised.
+The producer price index for lumber (WPU081) went from 259.115 in October to 259.469 in November, up 0.1%. The softwood lumber index (WPU0811) went from 251.036 to 251.402, also up 0.1%.
+
+Go back a little further and prices are down:
+
+- Lumber prices were down 2.6% from August, just three months ago, and 1.5% from November 2024.
+- Softwood lumber prices were down **6.7% from November 2024**.
+
+How much is a 0.1% move on a $10,000 framing package? Using the lumber index before rounding the percent change, it’s about $14 = $10,000 × (259.469 / 259.115 − 1). Small changes in what you pay for lumber can determine whether you hold the margin you quoted on a job or give some of it up.
+
+*Note: The index values above are what FRED shows today and may be revised.*
+
+## Housing starts and building permits
+
+Housing starts (HOUST) rose from 1.273 million in October to 1.319 million in November at a seasonally adjusted annual rate. Building permits (PERMIT) slipped from 1.418 million to 1.414 million.
+
+That leaves a gap of 95,000 homes (1.414 million − 1.319 million) for which the rate of approvals exceeded the rate at which builders actually started construction.
+
+## What we’d do about job pricing
+
+NAHB said builder confidence “rose one point to 38.” But NAHB also reported that “41% of builders reported cutting prices in November, a record high in the post-Covid period,” and 65% of builders offered sales incentives.
+
+When a homebuilder cuts the price of a home, we’d expect them to come back to you looking for a tighter price on their bid. We’d also expect more contractors to call asking for job pricing.
+
+We’d do two things before those calls come in:
+
+1. **Know your margin floor by product.** If a contractor wants a better price on the whole framing package, you want to know going into the call which products you have room to move on and by how much.
+2. On commodity lumber, we’d shorten the time you’ll honor the quote rather than discount the lumber. That way you’re committing to today’s price for less time and you still have the margin you quoted.

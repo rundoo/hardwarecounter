@@ -14,39 +14,58 @@ sources:
     url: "https://rundocs.com/help/integrations/true-value/"
 ---
 
-Hardware Counter is published by Rundoo. Rundoo is one example below, next to other systems.
+In an October 13 Q&A with The Hardware Connection, Rundoo co-founder and CEO Nick Hershey identified an early blind spot: "the critical role that distributors, manufacturers and buying co-operatives play."
 
-## What a founder underestimated
+Hershey said Rundoo had either completed integrations or was working on them with distributors Orgill and House-Hasson, manufacturers Benjamin Moore and PPC, and buying co-operatives ALLPRO and Ace.
 
-In a Q&A in The Hardware Connection published October 13, Rundoo co-founder and CEO Nick Hershey said that what he didn't fully appreciate at the start was "the critical role that distributors, manufacturers and buying co-operatives play." He said Rundoo has fully integrated or is integrating with distributors like Orgill and House-Hasson, manufacturers like Benjamin Moore and PPC, and buying co-operatives like ALLPRO and Ace.
+*Disclosure: Rundoo publishes Hardware Counter.*
 
-A POS that cannot talk to your co-op makes you retype what the co-op already knows: SKUs, UPCs, costs and what is on the truck.
+If your POS doesn't talk to your co-op, you know how much of the same information your staff ends up typing over and over again: SKUs, UPCs, costs and, when the truck comes in, what was on the truck.
 
-## Four integration styles
+If you're comparing POS systems, we'd pay particular attention to **what comes back from the co-op after you send a purchase order**. A POS that lets you send the PO electronically may still leave your staff typing in what came on the truck.
 
-Rundoo's documentation shows that "integration" can mean different things. The four below carry different amounts of automation.
+## What counts as an integration?
 
-**Orgill EDI.** Rundoo sends a purchase order to Orgill as an EDI 850 instead of, or in addition to, an emailed PDF. When Orgill ships, a notification arrives in Rundoo as a pending EDI shipment that staff attach to a draft PO with one click, with vendor, lines and quantities pre-filled. The documentation says it is available to Orgill dealers with an EDI account, and that Rundoo Support starts the thread with Orgill to provision a store that never had EDI.
+We found four different styles of connection in Rundoo's documentation, all under the heading of “integration.” How much of the work the POS does for you varies quite a bit.
 
-**True Value.** The connection uses True Value's proprietary EZ Connect over SFTP. Orders go out as files, and shipment files come back as inbound POs under Ordered, ready to receive. It requires an existing EZ Connect account.
+### Orgill EDI
 
-**Do It Best.** Rundoo pairs a Do It Best vendor record to the co-op's catalog and member account. Each Rundoo location carries its own member number, and the catalog is searchable so products can be pulled in without typing SKUs. Rundoo's documentation focuses on catalog pull-in and ordering, and says support completes pairing on Do It Best's side.
+You can send a purchase order to Orgill electronically in a format called EDI 850 instead of (or in addition to) emailing a PDF.
 
-**Benjamin Moore.** Catalog sync, orders by email or EDI and rebate reporting, as covered elsewhere on this site.
+When Orgill ships, you get a notification inside Rundoo that you have a pending EDI shipment. With one click, a staff member can attach the shipment to a draft PO and Rundoo fills in the vendor, product lines and quantities.
 
-## What to compare
+Orgill dealers need an EDI account. If your store hasn't used EDI before, Rundoo Support starts the thread with Orgill to get you set up.
 
-Integrations are not binary. Compare these points across vendors:
+### True Value
 
-- Is the catalog searchable inside the POS, or imported once?
-- Does the order go out electronically, and do shipments come back?
-- Does receiving pre-fill from the shipment?
-- Who handles the co-op's side of provisioning, you or the vendor?
-- Is it live, in progress, or planned for your co-op?
-- Does it cover both locations if you run more than one?
+Rundoo uses True Value's EZ Connect service to send purchase order files and get shipment files back via SFTP. The shipment files come into the POS as inbound POs already marked *Ordered* and ready to receive.
 
-## A caution
+You'll need an existing EZ Connect account.
 
-A store needs an account with its co-op before any of this works, and much of the setup time is spent waiting on the co-op's side, according to Rundoo's documentation. Hershey also advised making a plan before switching: "Before you sign a contract, map out the journey from today to the go-live day."
+### Do It Best
 
-Ask for a receiving demo with a real invoice from your co-op, and watch whether anyone retypes a number.
+Rundoo pairs your vendor record with the Do It Best catalog and your member account. Each location in Rundoo gets its own member number, and Rundoo Support completes the pairing on the Do It Best side.
+
+You can search the co-op catalog from inside the POS and pull in products without typing in SKUs. The documentation we reviewed focuses on pulling in products and placing purchase orders, so if you're a Do It Best member, we'd ask to see what happens when the truck arrives.
+
+### Benjamin Moore
+
+The Benjamin Moore integration includes catalog sync, purchase orders by email or EDI, and rebate reporting. We cover that integration elsewhere on Hardware Counter.
+
+## What we'd ask in a POS demo
+
+Whether you're looking at Rundoo or another system, we'd start by asking which of your co-ops the POS works with and what's live today, what's in progress and what's planned. If you run two locations, ask to see how the integration works for both.
+
+Then walk through a purchase order with the POS vendor:
+
+1. **Catalog:** Can staff search the co-op catalog inside the POS or is it a one-time import?
+2. **Ordering:** Can you send the PO to the co-op electronically?
+3. **Shipment:** When the co-op ships, does it send a file back to the POS with what it shipped?
+4. **Receiving:** Which fields on the PO does the POS fill in from that shipment file?
+5. Who gets the co-op side of the connection set up, you or the POS vendor?
+
+That last question is worth asking before you pick a go-live date. None of these connections work without the requisite account on your end, and Rundoo's documentation identifies the co-op side of setup as a source of delays.
+
+Hershey's advice on switching systems: "Before you sign a contract, map out the journey from today to the go-live day."
+
+We'd bring a real invoice from your co-op to the demo and ask the POS vendor to walk you through receiving that shipment. Watch for any number on the invoice that someone has to type in again.

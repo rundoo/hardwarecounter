@@ -19,10 +19,34 @@ sources:
     url: "https://www.ghy.com/trade-compliance/nafta-binational-panel-softwood-lumber-decision/"
 ---
 
-The producer price index for lumber (WPU081) was 270.805 in March, down 0.5% from 272.101 in February. The softwood lumber index (WPU0811) was 268.274, down 0.8% from 270.326. Housing starts (HOUST) were 1.522 million at a seasonally adjusted annual rate, against 1.346 million in February. Building permits (PERMIT) were 1.363 million, against 1.540 million. Compared with March 2025, WPU081 was down 2.7% and WPU0811 was down 6.8%. Against December, three months earlier, WPU081 was up 4.5%. Permits ran 159 thousand below starts, which is the gap between what builders were approved to build and what they actually began. For scale, a 0.5% move on a $10,000 framing package is about $48, which is the kind of change that separates a quote that holds from one that loses margin.
+Lumber prices fell 0.5% in March after climbing enough earlier in the year that they were still 4.5% above December prices. Housing starts picked up, but building permits fell, and by the end of March builders were starting construction at a faster pace than they were getting approvals for it.
 
-NAHB's March survey showed builder confidence rising one point to 38, with 37% of builders cutting prices and incentives at 64%. GHY, a trade compliance firm, reported on March 24 that a NAFTA Article 1904 panel decision issued March 6 upheld some parts of Commerce's countervailing duty determination and sent other parts back, with a redetermination due by June 4, 2026.
+For independent lumber yards, we’d pay particular attention to **how long you’ll honor a quote**. Even a small move in lumber prices can eat into your margin on a framing package, and a March decision on lumber duties left open the possibility of a rate change in either direction.
 
-A remand does not change the duty you pay today. It does mean the rate could be revised later, and that refunds or increases could follow. Treat duty news as a reason to keep quote windows short and watch for supplier surcharges, not as a reason to change prices ahead of a ruling.
+## Lumber prices
 
-Index values are as shown in the FRED data today and may be revised.
+The producer price index for lumber (WPU081) fell from 272.101 in February to 270.805 in March, down 0.5% for the month and 2.7% from March 2025.
+
+Softwood lumber prices fell a bit more. The softwood lumber index (WPU0811) went from 270.326 in February to 268.274 in March, down 0.8% for the month and 6.8% from March 2025.
+
+So how much does a 0.5% move matter on a $10,000 framing package?
+
+Using the lumber index values before rounding the percentage, that’s about $48 ($10,000 × (272.101 − 270.805) / 272.101). March’s move was in your favor if you quoted the package in February and your cost followed the index down. If your cost goes up by that much while the quote is still good, the $48 comes out of your margin.
+
+## Housing starts rose, permits fell
+
+Housing starts (HOUST) rose from a seasonally adjusted annual rate of 1.346 million in February to 1.522 million in March. Building permits (PERMIT) went the other way, from 1.540 million to 1.363 million.
+
+That puts the annual rate of new approvals 159,000 homes below the rate of construction starts. If you’re buying lumber for upcoming jobs, we’d be careful about counting on March’s pace of starts to continue given how far permits fell.
+
+In NAHB’s March survey, builder confidence rose 1 point to 38, but 37% of builders were cutting prices and 64% were offering incentives.
+
+## Lumber duties haven’t changed
+
+Trade compliance firm GHY reported March 24 that a panel reviewing Commerce’s countervailing duty determination under NAFTA Article 1904 upheld some of Commerce’s findings and sent others back to Commerce for another look. The panel issued its decision March 6 and gave Commerce until June 4, 2026, to issue a redetermination.
+
+**The remand doesn’t change what’s due today.** A later rate revision could result in refunds or an increase in duties.
+
+We wouldn’t change prices ahead of the ruling. We’d shorten the window on framing quotes and keep an eye on any surcharges your vendors add while those quotes are still good.
+
+*Data note: The lumber indexes, housing starts and building permits are from FRED. The values shown are current as of publication and may be revised.*

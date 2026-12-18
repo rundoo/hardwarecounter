@@ -19,10 +19,35 @@ sources:
     url: "https://eyeonhousing.org/2026/04/builder-sentiment-posts-notable-decline-on-economic-uncertainty/"
 ---
 
-The producer price index for lumber (WPU081) was 280.362 in April, up 3.5% from 270.805 in March. The softwood lumber index (WPU0811) was 282.875, up 5.4% from 268.274. Housing starts (HOUST) were 1.414 million at a seasonally adjusted annual rate, against 1.522 million in March. Building permits (PERMIT) were 1.423 million, against 1.363 million. Compared with April 2025, WPU081 was up 2.1% and WPU0811 was up 0.9%. Against January, three months earlier, WPU081 was up 5.7%. Permits ran 9 thousand above starts, which is the gap between what builders were approved to build and what they actually began. For scale, a 3.5% move on a $10,000 framing package is about $353, which is the kind of change that separates a quote that holds from one that loses margin.
+Producer prices for lumber rose 3.5% from March to April, and softwood lumber prices rose 5.4%. Housing starts fell from 1.522 million to 1.414 million at a seasonally adjusted annual rate, but builders got permits for more homes in April than they did in March.
 
-Trading Economics reported on April 28 that futures "fell to $564 per thousand board feet, the lowest in seven weeks." It said that, including the existing 10% Section 232 tariff, total effective duties on Canadian imports were "expected to remain near 35.9%" and that sawmill utilization was around 64%. NAHB's April survey showed builder confidence down four points to 34, with 62% of builders reporting suppliers had raised material costs due to higher fuel prices.
+If you quoted a $10,000 framing package in March and your cost went up by the same percentage as the lumber index, by April you’d be paying about $353 more for the package. That’s enough to make the difference between holding your margin on the quote and giving up a good chunk of it.
 
-The index rose in a month when futures fell. That gap is why quotes should follow your own cost, not a headline. Fuel-driven cost increases reach yards through delivered pricing, so check freight lines on supplier invoices and consider a fuel line on delivered quotes.
+## How much have lumber prices gone up?
 
-Index values are as shown in the FRED data today and may be revised.
+Depends a ton on when you start the clock. Softwood lumber prices went up 5.4% in a month but were up just 0.9% over April 2025!
+
+Here are the producer price indexes from FRED:
+
+- **Lumber (WPU081)** rose from 270.805 in March to 280.362 in April, up 3.5% for the month and 2.1% over April 2025. In the three months from January to April, the index rose 5.7%.
+- **Softwood lumber (WPU0811)** rose from 268.274 in March to 282.875 in April, up 5.4% for the month and 0.9% over April 2025.
+
+*Note: These are the values in FRED as of today. They may be revised.*
+
+And while the lumber index went up, lumber futures went down. On April 28, Trading Economics reported that futures “fell to $564 per thousand board feet, the lowest in seven weeks.”
+
+Trading Economics put sawmill utilization at around 64% and reported that, with the existing 10% Section 232 tariff on Canadian imports, total effective duties were “expected to remain near 35.9%” on those imports.
+
+## Builders got more permits but started fewer homes
+
+Building permits (PERMIT) rose from 1.363 million in March to 1.423 million in April. With housing starts (HOUST) at 1.414 million, that puts permits ahead of starts by 9,000 at an annual rate.
+
+For a lumber yard, the appeal of tracking permits is getting a look at construction that’s approved but hasn’t started yet. We wouldn’t count the 9,000 as homes waiting to break ground, though, because the homes builders started in April may have gotten their permits before April.
+
+Builder confidence fell four points to 34 in the National Association of Home Builders’ April survey. And 62% of builders said their vendors had raised material costs because of higher fuel prices.
+
+## What we’d check before quoting a framing package
+
+We’d give your own costs a lot more weight than either the 3.5% increase in the lumber index or the seven-week low in futures. For starters, pull up your March and April invoices from your lumber vendor and compare the freight lines.
+
+Higher fuel prices can make their way into what you pay to get lumber delivered to your yard even if the price you pay per thousand board feet hasn’t budged. And if you’re delivering the package to the job site, you may want to break out fuel as a separate line on your quote.

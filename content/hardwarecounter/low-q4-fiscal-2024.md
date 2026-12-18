@@ -13,7 +13,9 @@ sources:
     url: "https://corporate.lowes.com/sites/lowes-corp/files/2025-02/low-usq-transcript-2025-02-26.pdf"
 ---
 
-Lowe's ended 2024 with its first positive comp in a while, and the gain came from Pros, online and storm rebuilding while DIY customers held back on big projects.
+Lowe's finished fiscal 2024 with its first increase in comparable sales in a while, up 0.2% in the fourth quarter on $18.6 billion in sales. Pro comparable sales were up high single digits for the second quarter in a row, online sales grew 9.5% and rebuilding after the hurricanes gave sales a boost. DIY customers were still holding off on big projects.
+
+The hurricane demand alone added roughly a full percentage point to comparable sales, so without it Lowe's would have finished the quarter in the red. December was the only month comparable sales grew, up 4.8% between declines of 2.5% in November and 2.2% in January.
 
 | Metric | Q4 fiscal 2024 |
 |---|---|
@@ -25,19 +27,30 @@ Lowe's ended 2024 with its first positive comp in a while, and the gain came fro
 | Adjusted EPS | $1.93 (GAAP $1.99) |
 | 2025 guidance | Sales $83.5 to $84.5 billion, comps flat to +1% |
 
-Hurricane-related demand added roughly 100 basis points to the quarter's comp.
+## Which contractors is Lowe's after?
 
-## What they said about the Pro customer
+Lowe's was pretty specific about who it's going after: “the small to medium Pro.”
 
-Lowe's reported high-single-digit Pro comps for the second quarter in a row. Management said it is "gaining momentum with our Pro customer through a flywheel effect." The redesigned loyalty program, MyLowe's Pro Rewards, launched nationwide the week before the call and is aimed at "the small to medium Pro." Bill Boltz said Pro comps were positive in every merchandising division, led by building materials, lumber and millwork.
+The week before the earnings call, Lowe's rolled out its redesigned loyalty program, MyLowe's Pro Rewards, nationwide. Management said Lowe's was “gaining momentum with our Pro customer through a flywheel effect.” Bill Boltz said Pro comparable sales grew in every merchandising division, led by building materials, lumber and millwork.
 
-## What it means for an independent store
+For independent hardware stores, we think the second consecutive quarter of high-single-digit Pro growth deserves more attention than the 0.2% overall increase. Knowledgeable staff at the counter and the credit terms you extend to contractors can give you a real advantage. But Lowe's is going after those same contractors with rewards points, jobsite delivery and online ordering.
 
-- **Your contractors are being courted.** Lowe's is putting points, jobsite delivery and online ordering behind the small and mid-size Pro. Know what you offer your top accounts that a rewards app does not: a counter person who knows their jobs, and credit terms.
-- **Big projects are still waiting.** Comparable transactions declined 1.3%, "with DIY discretionary pressure persisting especially in larger ticket interior projects." Do not stock deep for kitchen and interior remodels. Repair and replacement items turn faster.
-- **Tariffs are the open question.** CFO Brandon Sink said tariffs are "not explicitly included or incorporated in our guide," and "our teams are already activating against the tariffs that have been enacted." Ask your suppliers now which items will move in price and when.
-- **Appliances and tools sold.** Boltz said DIY seasonal offers "hit the mark in categories like appliances, tools, storage, and holiday gifts." Gift and replacement categories can still win with the right price.
+We'd take a look at how easy it is for a contractor who already buys from you on credit to place a sale online and get the materials delivered to the jobsite.
 
-## What to watch next quarter
+## We'd still be careful about stocking up for kitchen remodels
 
-Lowe's guided first-quarter comps to land about 200 basis points below the bottom of its full-year range, with some spring demand shifting into the second quarter. Watch whether Pro growth holds when weather and tariff pricing both start to matter.
+The average comparable ticket at Lowe's grew 1.5%, but the number of comparable transactions fell 1.3%. Lowe's described the quarter as one “with DIY discretionary pressure persisting especially in larger ticket interior projects.”
+
+We'd be reluctant to stock too deeply for kitchens and other big interior remodels while homeowners are still putting those projects off. We'd favor products for repairs and replacements where you can turn the inventory faster.
+
+That said, DIY customers did buy appliances and tools. Boltz said Lowe's “hit the mark in categories like appliances, tools, storage, and holiday gifts.” We think there's room to win some of that gift and replacement business at the right price, even on a bigger purchase like an appliance.
+
+## What's in the 2025 outlook?
+
+Lowe's expects $83.5 billion to $84.5 billion in sales for fiscal 2025 and comparable sales anywhere from flat to up 1%. For the first quarter, Lowe's expects comparable sales growth to come in about 200 basis points below the bottom of that range, ie down about 2%, with some spring demand shifting into the second quarter.
+
+One variable still up in the air is what tariffs will do to prices. CFO Brandon Sink said tariffs were “not explicitly included or incorporated in our guide,” adding that “our teams are already activating against the tariffs that have been enacted.”
+
+We'd ask your vendors now which products they expect tariffs to affect, how much they expect prices to move and when.
+
+Next quarter we'll be watching the weather, what happens to pricing as tariffs take effect and whether Lowe's can put together another quarter of high-single-digit growth with small and mid-size contractors.

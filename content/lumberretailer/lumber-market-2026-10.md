@@ -21,10 +21,30 @@ sources:
     url: "https://www.cantechletter.com/newswires/west-fraser-announces-third-quarter-2026-results-and-indefinite-curtailments-in-its-osb-and-lumber-portfolios/"
 ---
 
-The producer price index for lumber (WPU081) was 275.975 in October, down 2.4% from 282.639 in September. The softwood lumber index (WPU0811) was 277.715, down 3.9% from 288.901. Housing starts (HOUST) were 1.282 million at a seasonally adjusted annual rate, against 1.197 million in September. Building permits (PERMIT) were 1.297 million, against 1.398 million. Compared with October 2025, WPU081 was up 6.5% and WPU0811 was up 10.6%. Against July, three months earlier, WPU081 was down 5.2%. Permits ran 15 thousand above starts, which is the gap between what builders were approved to build and what they actually began. For scale, a 2.4% move on a $10,000 framing package is about $236, which is the kind of change that separates a quote that holds from one that loses margin.
+Lumber prices fell 2.4% in October, and softwood lumber prices fell 3.9%. Housing starts picked up, but building permits fell and 43% of builders said they were cutting prices.
 
-Trading Economics reported on October 26 that lumber "decreased to 514.00 USD/1000 board feet, the lowest since September 2024." NAHB's October survey showed builder confidence down three points to 29, with 43% of builders cutting prices. On October 28, West Fraser announced indefinite curtailments at its Huguley OSB mill in Alabama and its Leola, Arkansas lumber mill.
+We think it’s a buyer’s market for independent lumber yards. We’d renegotiate terms with vendors, but with builder demand still weak, we’d put more weight on inventory turns than on how low we could get the cost per board foot by buying more.
 
-A buyer's market is a time to renegotiate vendor terms, but not to over-buy. Builder demand is weak, with 43% discounting, so turns matter more than unit cost. Pass lower costs through to contractors in new quotes, and watch for supply responses as mills curtail.
+## How far have lumber prices fallen?
 
-Index values are as shown in the FRED data today and may be revised.
+The producer price index for lumber (WPU081) fell from 282.639 in September to 275.975 in October, down 2.4% for the month and 5.2% from July, just three months ago. The index for softwood lumber (WPU0811) fell from 288.901 to 277.715, down 3.9% for the month.
+
+On October 26, Trading Economics reported that lumber “decreased to 514.00 USD/1000 board feet, the lowest since September 2024.”
+
+If you’re comparing costs on a framing package you quoted a year ago, though, lumber prices are still up 6.5% from October 2025 and softwood lumber prices are up 10.6%.
+
+*Note: The index values above are what FRED shows today and may be revised later.*
+
+## Housing starts picked up, permits fell
+
+Housing starts (HOUST) rose from a seasonally adjusted annual rate of 1.197 million in September to 1.282 million in October. Building permits (PERMIT) went the other direction, from 1.398 million in September to 1.297 million in October.
+
+That leaves a gap of just 15,000 between the annual rate of housing units approved for construction and the rate at which builders actually started construction (1.297 million less 1.282 million).
+
+In NAHB’s October survey, builder confidence fell 3 points to 29 and 43% of builders reported cutting prices.
+
+## What we’d do at the yard
+
+1. **Renegotiate terms with vendors.** We’d use the October price declines to ask for better terms, but we’d be wary of buying extra inventory to get them. With 43% of builders cutting prices, we’d rather turn the lumber faster than pay a little less per board foot and sit on it.
+2. **Pass lower costs on to contractors in new quotes.** On a $10,000 framing package, October’s 2.4% drop in the lumber index works out to about $236 (using the unrounded change in the index). Depending on your margin, $236 can be enough to make a quote work that didn’t work in September.
+3. Keep an eye on how mills respond to lower prices. On October 28, West Fraser announced indefinite curtailments at its Huguley OSB mill in Alabama and its Leola lumber mill in Arkansas. We’d watch for additional curtailments before counting on another drop in costs.

@@ -78,6 +78,30 @@ links:
     take: "Tarkett Home will focus mainly on residential carpet and hard surface for core distributors. If you carry the line, ask your rep what stays available."
 ---
 
-Contractors are asking for more from their suppliers. Coverage in Hardware Connection shows pros wanting after-hours online ordering, delivery tracking and delivery photos, and the survey figures put selection and availability at the top of why they choose an LBM dealer. Store owners reported a mix on sales: a Georgia hardware store was up roughly 25% to 28%, while an Indiana home center was flat and slightly down on customer accounts.
+Contractors are asking more of the stores they buy from, according to coverage from Hardware Connection. Pros want to be able to buy online after hours, track a delivery and see photos of what you delivered.
 
-On the product side, Dunn-Edwards added direct-to-metal paints for contractors and Cloverdale built a program around custom palettes for partner businesses. Tarkett said it will scale back its residential line, citing higher material costs and low home sales and renovation activity. Houseplant buyers, meanwhile, are responding to social media, and the 2027 Hardlines Supplier Event opened registration for March in Las Vegas.
+As for how pros choose a lumber and building materials (LBM) dealer, survey results put both **selection and availability** among the top factors.
+
+We’d start by asking a few of your contractors what they do when they realize after you close that they need materials for the morning. Do they wait until you open or go online and buy from someone else? And if they can already buy from you online, can they tell how much you have on hand?
+
+## Sales up in Georgia, flat in Indiana
+
+We heard pretty different sales reports from store owners. A hardware store in Georgia reported sales up about 25% to 28%, and a home center in Indiana reported flat sales with customer accounts down slightly.
+
+The Indiana report made us curious how many of your customers are buying from you this year compared to last. If sales are flat but fewer customers are buying from you, the ones who are still coming in are spending more on average. We’d want to know which customers stopped coming in.
+
+## New paints for contractors, fewer residential options from Tarkett
+
+Dunn-Edwards introduced new direct-to-metal paints for contractors, and Cloverdale has a program for businesses it partners with to put together custom color palettes.
+
+If you sell paint to contractors, we’d ask what they’re using on metal today and where they’re buying it. You may already sell them the paint for the rest of the job.
+
+Tarkett plans to trim its residential line, citing higher material costs, weak home sales and little renovation activity. If you carry Tarkett, we’d check which products you’ll still be able to get before quoting a job off a sample in your store.
+
+## What houseplant buyers are seeing online
+
+Social media is influencing which houseplants customers want to buy. If a customer pulls out their phone to show you a plant you don’t carry, we’d keep a running list of those requests to look at before you put together your next purchase order.
+
+## On the calendar
+
+Registration is open for the 2027 Hardlines Supplier Event, which takes place in March in Las Vegas.

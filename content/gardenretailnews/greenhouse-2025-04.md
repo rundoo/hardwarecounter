@@ -43,6 +43,22 @@ links:
     take: "Cuphea is a Southern favorite slowly moving north, with new breeding from major and smaller firms. A heat-tolerant plant to try in your own market."
 ---
 
-April's best data point is Proven Winners' 2025 Perennial Survey. Of 14,000 gardeners, most bought perennials more than once a year and four in five bought from an independent garden center in 2024.
+Proven Winners surveyed 14,000 gardeners for its 2025 Perennial Survey and gave us what we think was April’s best data point: **four in five respondents bought from an independent garden center in 2024.**
 
-The rest is about running the business: stores that have changed their hours to fight burnout, a destination competitor worth studying, fire-conscious landscaping, and what the April 3 tariffs mean for the horticulture supply chain.
+As for perennials specifically, most respondents buy them more than once a year.
+
+If you run an independent garden center, we’d be curious to see how often your perennial buyers come back for more. Look at the customers who bought perennials from you in 2024. What percent of them bought perennials from you again later that year?
+
+The distinction here is that the survey tells us most respondents buy perennials more than once a year, but it doesn’t tell us whether they go back to the same store!
+
+## Changing store hours to fight burnout
+
+Some garden centers changed their hours to fight burnout. If you’re considering doing the same, we’d start by looking at sales by hour alongside the hours you and your staff actually work. How much time would you get back if you closed earlier, and how much of the day’s business would you put at risk?
+
+We also found a destination competitor we think is worth studying. We’d look at what would get a customer to drive past another garden center to shop there.
+
+## Fire-conscious landscaping and the April 3 tariffs
+
+We covered fire-conscious landscaping and what the April 3 tariffs could mean for the horticulture supply chain.
+
+On tariffs, we’d start with the purchase orders you already have out to vendors. Ask which prices, if any, have changed and whether those changes apply to products you’ve already ordered or just to your next PO.

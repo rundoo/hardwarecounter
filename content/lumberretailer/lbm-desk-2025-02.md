@@ -67,6 +67,20 @@ links:
     take: "BlueLinx is opening greenfield distribution centers aimed at a 70-30 specialty-to-structural mix, so ask your wholesaler how that shift affects the products you buy."
 ---
 
-US LBM entered Tennessee with Walker Lumber & Supply and added Goodrich Brothers in Michigan. Builders FirstSource bought O.C. Cluss Lumber, 84 Lumber opened a Delaware component plant, and BlueLinx said its greenfield expansion was on track.
+US LBM entered Tennessee with Walker Lumber & Supply and added Goodrich Brothers in Michigan. Builders FirstSource bought O.C. Cluss Lumber, 84 Lumber opened a component plant in Delaware and BlueLinx said its greenfield expansion was “on track”.
 
-The market backdrop was softer. NAHB's builder index dropped to 42, and Builders FirstSource reported Q4 sales down 8.0 percent and based its 2025 outlook on flat single-family starts. On the technology side, HBSDealer profiled how Dodson Lumber moved to cloud-based Epicor BisTrack.
+All this expansion comes against a softer market. The NAHB builder index came in at 42 and Builders FirstSource reported an 8.0% decline in Q4 sales. For its 2025 outlook, Builders FirstSource assumed flat single-family starts.
+
+## What we’d ask your builders
+
+If you’re putting together a sales forecast for your yard, we think flat single-family starts is a reasonable place to start. But we’d be curious how much of your sales forecast you could put together just by asking your biggest builders what they plan to start this year vs. what they started last year.
+
+We’d ask a follow-up, particularly if you’re near one of the yards that just changed hands: **Which of those jobs can we quote?**
+
+You could have the same number of homes going up in your market this year as last year and have a pretty good year if you pick up more of those jobs. And if you’re in Delaware, we’d be curious which builders plan to get a quote from 84 Lumber’s new component plant.
+
+## A move to the cloud
+
+HBSDealer published a profile of Dodson Lumber, which moved to the cloud-based version of Epicor BisTrack.
+
+If you’re already running BisTrack and considering the same move, we’d put Dodson Lumber on your list of yards to call. We’d be particularly interested in what, if anything, the staff at the sales counter had to learn to do differently.

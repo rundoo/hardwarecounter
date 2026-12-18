@@ -11,20 +11,38 @@ sources:
     url: "https://www.hbsdealer.com/housing-starts-improve-october"
 ---
 
-The Census Bureau and HUD reported on Dec. 17 that privately owned housing starts in November were at a seasonally adjusted annual rate of 1,191,000. That is 7.1 percent below the revised October estimate of 1,282,000 and 9.7 percent below the November 2025 rate of 1,319,000. Single-family starts were 786,000, 6.5 percent below revised October at 841,000. Starts in buildings with five or more units were 389,000.
+Privately owned housing starts fell 7.1% in November to a seasonally adjusted annual rate of 1,191,000, down from a revised 1,282,000 in October, the Census Bureau and HUD reported Dec. 17. Starts were down 9.7% from 1,319,000 in November 2025.
 
-Permits are the leading indicator. Building permits were at a rate of 1,191,000, which is 8.2 percent below the revised October rate of 1,297,000 and 15.8 percent below November 2025's 1,414,000. Single-family permits were 743,000, down 4.4 percent from 777,000. Completions were 1,109,000, down 12.4 percent from October and 23.1 percent from a year earlier.
+Building permits fell 8.2% from a revised October rate of 1,297,000 to 1,191,000 in November (the same rate as starts). Compared with November 2025, when the rate was 1,414,000, **permits were down 15.8%**.
 
-Look at the confidence intervals. Census attaches 90 percent intervals to starts changes: 7.1 percent (plus or minus 12.6 percent) below October, 9.7 percent (plus or minus 11.9 percent) below last November, and 6.5 percent (plus or minus 10.2 percent) for single-family. In each case the interval contains zero. Census says that means it is uncertain whether there was an increase or decrease. The release also notes that it may take three months to establish an underlying trend for permits and six months for total starts.
+For independent yards selling framing lumber and trim, we’d pay more attention to that 15.8% decline than to the 7.1% drop in starts. Permits are the leading indicator here because builders pull permits before they buy lumber. And the November drop in starts falls well within the Census Bureau’s margin of error.
 
-October was also revised. HBSDealer reported on Nov. 18 that October starts were 1,309,000, up 9.9 percent from September, and NAHB chairman Bill Owens said the gain "does not necessarily signal a sustained recovery." Census now puts October at 1,282,000. The first estimate was revised down.
+## Single-family starts and permits
 
-What it means for an independent yard:
+Single-family starts fell 6.5% to an annual rate of 786,000 from a revised 841,000 in October. Single-family permits fell 4.4% to 743,000 from 777,000.
 
-Do not trade on one month. The starts decline is inside the error range, so it neither confirms a downturn nor cancels October's gain. The year-over-year permit drop of 15.8 percent is the number a framing and trim yard should take more seriously, since permits come before the lumber orders.
+Starts in buildings with five or more units came in at an annual rate of 389,000.
 
-Use local data. Single-family permits are filed with your own county or city. Pull the last six months of permits in your delivery area. A yard in a market with rising permits can ignore the national number.
+Builders completed housing units at an annual rate of 1,109,000 in November, down 12.4% from October and 23.1% from a year earlier.
 
-Mind the 2027 redesign. Census says that with the January 2027 release on Feb. 18, 2027, the Survey of Construction completes a sample redesign, and estimates will use the new sample. Check its note before comparing new numbers with old.
+## How much of October’s gain did we lose?
 
-Next up: the December report is scheduled for Jan. 20, 2027.
+On Nov. 18, HBSDealer reported that October starts were up 9.9% from September to an annual rate of 1,309,000. At the time, Bill Owens, chairman of the National Association of Home Builders, cautioned that the increase “does not necessarily signal a sustained recovery.”
+
+Census has since revised that first October estimate down to 1,282,000. But the November figures don’t erase October’s increase or prove we’re in a downturn.
+
+Take a look at the margins of error Census gives for starts at a 90% confidence level:
+
+- **Total starts, October to November:** down 7.1%, plus or minus 12.6%.
+- Total starts, November 2025 to November 2026: down 9.7%, plus or minus 11.9%.
+- Single-family starts, October to November: down 6.5%, plus or minus 10.2%.
+
+All three intervals include zero, which Census says means there’s uncertainty as to whether starts actually increased or decreased. Census also notes it can take three months to establish a trend in permits and six months for total starts.
+
+## What we’d check before buying lumber
+
+We wouldn’t make a lumber buying decision for an independent yard based on one month of national data. We’d pull the last six months of single-family permits filed with the counties and cities you deliver to.
+
+If builders in your delivery area have been pulling more permits, you can discount that 15.8% national decline for your yard.
+
+The December report is scheduled for Jan. 20, 2027. A heads-up for the report after that: Census will complete its Survey of Construction sample redesign with the January 2027 report, due Feb. 18, 2027. The estimates in that report will use the new sample, so we’d read the Census note on the redesign before comparing January’s figures with December’s.

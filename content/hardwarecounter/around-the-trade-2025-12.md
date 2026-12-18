@@ -66,6 +66,24 @@ links:
     take: "Rigid core is called the fastest-growing segment in resilient flooring. If you carry flooring, check how much of your floor space it gets."
 ---
 
-Customers were cautious in December. A homeowner survey found that most people thought it was a bad time to start a project over $25,000, and more than half did their projects themselves. Builders stayed gloomy too, with sentiment below 50 every month of the year and 40% of them cutting prices in December. Building and garden supply stores trailed total retail sales in November.
+Homeowners were cautious in December, particularly about taking on a big project. In a survey of homeowners, a majority thought it was a bad time to take on a project costing more than $25,000. But over half of the homeowners surveyed were doing projects themselves.
 
-Small stores found traffic in local stories. A hardware store brought back an 80-year-old Santa, another built a miniature of its redesigned store, and garden centers sold poinsettias on size, color and design. Paint stores can look to Illinois, where PaintCare launched with over 250 expected drop-off sites. On the cost side, a Fed report shows merchants paid 49.9% of debit card fraud in 2023.
+Builders were down on the market, too. The builder sentiment index came in below 50 every month of the year and in December, 40% of builders cut their prices. In November, sales at building and garden supply stores lagged retail sales overall.
+
+For an independent hardware store, we think the most interesting part of the homeowner survey is how much work people are doing themselves. If you’re trying to figure out what to stock, we’d start by asking your staff what projects homeowners have been coming in for help with.
+
+## What brought customers in over the holidays
+
+Some of the small stores that drew customers in over the holidays did it by telling a story about the store itself. One hardware store brought back an 80-year-old Santa. Another made a miniature version of its newly redesigned store.
+
+What we like about the Santa in particular is that if you’ve been shopping at that hardware store for years, you may well have a story of your own about him.
+
+Garden Centers gave customers a choice of poinsettias by size, color and design. If you sell poinsettias, we’d look back at which sizes sold best and then, within each size, which colors and designs customers went for. That’s a much more useful starting point for next year’s buying than how many poinsettias you sold in total.
+
+## PaintCare comes to Illinois
+
+PaintCare launched in Illinois and expects to have more than 250 drop-off locations in the state. If you sell paint in Illinois, we’d check which locations near your store are already taking paint so your staff knows where to send customers who ask what to do with the leftovers.
+
+## Who pays for debit card fraud?
+
+According to a Fed report, merchants covered 49.9% of debit card fraud losses in 2023. That’s across merchants, so it won’t tell you how much of the loss you’d cover on a fraudulent debit card sale at your store. We’d ask your payment processor to walk you through an example.

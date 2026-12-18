@@ -14,38 +14,72 @@ sources:
     url: "https://rundoo.ai/switch/paladin/"
 ---
 
-Hardware Counter is published by Rundoo. Rundoo is one example below, next to other systems.
+In an interview PYMNTS published September 1, Rundoo CEO Nick Hershey took issue with the idea that independent supply stores are reluctant to use technology.
 
-## A high-stakes purchase
+“It's not a tech-averse market.” Hershey added, “It's just a tech-deprived market.”
 
-PYMNTS published an interview with Rundoo's CEO, Nick Hershey, on September 1. He said independent supply stores are not hesitant about technology: "It's not a tech-averse market." He added: "It's just a tech-deprived market." The report notes that replacing the system of record means replacing infrastructure owners depend on to keep the doors open, and PYMNTS CEO Karen Webster framed the switch as a change-management investment. Hershey compared the decision to trusting a company to "perform surgery on my business."
+PYMNTS CEO Karen Webster described switching vendors as an investment in change management. Hershey compared what he's asking a store owner to let him do to surgery: “perform surgery on my business.”
 
-That framing is useful for any buyer, regardless of vendor. Here are ten questions that separate a good migration from a painful one.
+When you replace your POS, you're replacing the system of record for your business, the core operating infrastructure you rely on to keep the store open. You may be totally comfortable using new technology and still want to know, down to the penny, how much each customer will owe you the morning you open on the new system.
 
-## The questions
+We think the answers to these 10 questions will help you tell a relatively smooth switch from a painful one, regardless of which vendor you're considering.
 
-**1. What data comes over?** Ask for a list. Rundoo's comparison pages for Epicor Eagle and Paladin list products, customers, sales history, vendors, inventories, pricing tiers, financing terms, product categories, detailed aging and customer balances as supported. Eagle's page also lists custom pricing and jobs, and Paladin's lists jobs. Ask every vendor for the same grid for your current system, and ask what has to be re-entered.
+*Disclosure: Rundoo publishes Hardware Counter. We've used Rundoo as one example below.*
 
-**2. How are balances confirmed?** Rundoo's go-live guide includes confirming migrated customer balances before opening, so every account starts owing exactly what it should. Ask for aging reports from old and new systems side by side.
+## 1. Which of my data will you bring over, and what will I have to re-enter by hand?
 
-**3. What does go-live look like?** Rundoo's go-live has three stages, run with an implementation contact: set up the system, confirm migrated data and configure hardware. Rundoo's site cites typical go-live in 3 to 6 weeks. Ask for a calendar with your busy season on it.
+Ask for an itemized list specific to the system you're on today. For example, on its comparison pages for Epicor Eagle and Paladin, Rundoo lists support for bringing over products, customers, sales history, vendors, inventories, pricing tiers, financing terms, product categories, detailed aging and customer balances.
 
-**4. What hardware do I keep?** A browser-based system may reuse your computers and scanners but need a different card reader.
+Both pages also list jobs. The Epicor Eagle page lists custom pricing.
 
-**5. Which of my co-ops and distributors are integrated?** Ask for the list, and whether each is live, in progress or planned.
+We'd ask each vendor for that same grid for your current system, with a column for everything you or your staff will have to re-enter by hand.
 
-**6. How does support work?** Ask who answers, how fast, and whether you pay by the hour.
+## 2. How will we confirm that every customer owes exactly what they owed before the switch?
 
-**7. What are the real costs?** Include users, locations, payments and hardware, plus anything billed by usage.
+Rundoo's go-live guide calls for checking customer balances after the data comes over and before you open for business.
 
-**8. How do I leave?** Ask how you export your data if you decide to switch again.
+We'd ask to see the aging reports from your old system and the new one side by side. You want to see that the balances match for *each customer*, not just that the total amount owed to the store is the same.
 
-**9. What does the vendor plan?** Ask for the roadmap, and the dates behind it. Then ask for a written plan from today to go-live before you sign.
+## 3. What happens between now and the morning we open on the new POS?
 
-**10. Who else like me has moved?** Talk to a store in your segment that moved in the last year.
+Rundoo describes three stages you'll work through with your implementation contact: setting up the system, confirming the data that came over and configuring the hardware. Its website puts the typical time to go live at 3 to 6 weeks.
 
-## Staying neutral
+Ask the vendor to put those steps on a calendar with your busy season on it, too. There's a big difference between going live 3 weeks *before* your busy season and 3 weeks *into* it.
 
-No vendor will score perfectly. Epicor Eagle and Paladin are established systems, and many owners have good reasons to stay. The right comparison is your own data in each system, not a feature list.
+## 4. Which of my hardware can I keep?
 
-Run a pilot with one real week of your sales, and bring the person who closes the drawer at night.
+With a browser-based system, you may be able to keep your computers and scanners but still have to replace your card readers. Have the vendor go through what you have at the store and tell you what you'll need to buy.
+
+## 5. Which of my co-op and distributor integrations are live today?
+
+Give the vendor your list of co-ops and distributors and ask them to mark each integration **live**, **in progress** or **planned**.
+
+If an integration you rely on today is in progress, keep it on the list for question 9.
+
+## 6. When my staff calls support, who answers?
+
+Ask how quickly you can expect to hear back and whether the vendor bills you by the hour for that person's time.
+
+## 7. What will it cost to run my store on your system?
+
+Have the vendor price it out for the number of staff who'll use the system and the number of locations you operate. Include payment processing, the hardware you'll need to buy (question 4) and any charges that vary with usage.
+
+## 8. If I decide to switch again, how do I get my data out?
+
+Pull out the list from question 1 and have the vendor walk you through how you'd export that same data if you decided to leave.
+
+## 9. What's on your roadmap, and when do you plan to have it ready?
+
+Ask for dates, particularly for anything on the roadmap you're counting on having when you open on the new system.
+
+We'd want to see two things in writing before signing: the vendor's roadmap with dates and the plan for getting *your store* from today to go-live. If your distributor integration is on the first, check where its expected completion date falls on the second.
+
+## 10. Can I talk to a hardware store owner who made the switch in the last year?
+
+Ask for a reference in your segment. We'd go back through the calendar from question 3 with that owner to see how closely it matched what actually happened at their store.
+
+## Before you sign
+
+We wouldn't expect any vendor to get a perfect score. Epicor Eagle and Paladin are established systems, and plenty of owners have good reasons to stay on them.
+
+We think you'll get a much better comparison out of seeing your own data in each system than you will out of comparing feature lists. Ask each vendor to pilot one real week of sales from your store, and bring along the person who closes the drawer at night.

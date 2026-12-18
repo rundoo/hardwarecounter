@@ -23,10 +23,34 @@ sources:
     url: "https://www.newswire.ca/news-releases/canfor-announces-closure-of-darlington-and-estill-sawmills-854902700.html"
 ---
 
-The producer price index for lumber (WPU081) was 266.567 in June, down 1.2% from 269.699 in May. The softwood lumber index (WPU0811) was 266.343, down 1.9% from 271.479. Housing starts (HOUST) were 1.379 million at a seasonally adjusted annual rate, against 1.289 million in May. Building permits (PERMIT) were 1.399 million, against 1.416 million. Compared with June 2024, WPU081 was up 6.6% and WPU0811 was up 7.7%. Against March, three months earlier, WPU081 was down 4.3%. Permits ran 20 thousand above starts, which is the gap between what builders were approved to build and what they actually began. For scale, a 1.2% move on a $10,000 framing package is about $116, which is the kind of change that separates a quote that holds from one that loses margin.
+Lumber prices fell 1.2% in June and are down 4.3% since March, though they’re still 6.6% higher than they were last June. Softwood lumber prices fell a bit more (1.9%) and are up a bit more (7.7%) year over year.
 
-Calculated Risk reported futures at $593.00 per 1,000 board feet on May 30, up 17% from a year earlier. Madison's index, reprinted by Lesprom, was US$488 per thousand board feet for the week ending June 13, up $4 from the prior week. NAHB's June builder confidence was 32, and 37% of builders cut prices, the highest share since NAHB began tracking it. On June 26, Canfor said it would "permanently close the Estill and Darlington sawmills in South Carolina, effective August 2025," removing 350 million board feet of annual U.S. capacity.
+For an independent lumberyard, we’d price quotes off your latest vendor invoices, keep inventory tight on dimensions you’re slow to sell and avoid committing to prices too far out. Builder demand is weak, but we’re also losing 350 million board feet of annual U.S. sawmill capacity.
 
-Futures and the PPI pointed different ways, so price from your actual supplier invoices. Weak builder demand with capacity leaving is a mixed signal. Keep inventory tight on slow dimensions and avoid long price commitments.
+## How much did prices move on a framing package?
 
-Index values are as shown in the FRED data today and may be revised.
+The producer price index for lumber (WPU081) fell from 269.699 in May to 266.567 in June. On a $10,000 framing package, assuming your costs moved with the index, that’s a difference of about $116.
+
+If you’re doing the math and getting a slightly different number, the 1.2% is rounded. We used $10,000 × (269.699 − 266.567) / 269.699.
+
+In June that move was in your favor if you quoted the package in May and bought the lumber in June. A move of the same size in the other direction would’ve cost you $116 in gross profit to honor the quote. That’s the number we’d weigh against your margin when deciding how long to hold a quote open.
+
+For softwood lumber specifically, the producer price index (WPU0811) fell from 271.479 in May to 266.343 in June.
+
+*Note: We used the index values FRED shows today. Those figures may be revised.*
+
+## Futures and producer prices
+
+Going into June, lumber futures were at $593.00 per 1,000 board feet on May 30, up 17% year over year, according to Calculated Risk. And for the week ending June 13, Madison’s index rose $4 to US$488 per thousand board feet, as reprinted by Lesprom.
+
+Those figures are a little tricky to compare. The 17% increase in futures is over a year, Madison’s $4 increase is over a week and the 1.2% drop in producer prices is over a month. Even the producer price index points in different directions depending on whether you start in March or last June. We’d go by what your vendor invoiced you for the dimensions on the quote.
+
+## Housing starts rose, permits fell
+
+Housing starts (HOUST) rose from a seasonally adjusted annual rate of 1.289 million in May to 1.379 million in June. Building permits (PERMIT) fell from 1.416 million to 1.399 million, so the gap between approved builds and actual starts was down to 20,000 in June.
+
+We’d be reluctant to buy much more lumber on the strength of June’s starts. NAHB put June builder confidence at 32 and reported that **37% of builders were cutting prices**, the highest share since NAHB started tracking it.
+
+On the supply side, Canfor said June 26 it would “permanently close the Estill and Darlington sawmills in South Carolina, effective August 2025,” taking 350 million board feet of annual U.S. capacity out of the market.
+
+That leaves us with a mixed signal. Weak builder demand makes us wary of stocking up on slow-moving dimensions, and with less sawmill capacity come August, we wouldn’t count on being able to buy those dimensions any cheaper when it comes time to fill a quote.

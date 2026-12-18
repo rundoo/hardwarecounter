@@ -49,6 +49,10 @@ links:
     take: "Andrew Bunting on bark, berries and stems that keep the winter garden interesting, starting with paperbark maple."
 ---
 
-October followed up on the BFG Supply bankruptcy. Griffin Greenhouse Supplies was named stalking horse bidder for BFG assets, which matters to the many customers who needed a new supplier.
+Griffin Greenhouse Supplies was selected as the stalking horse bidder for BFG Supply’s assets, a development in the BFG bankruptcy we think is a big deal for a lot of BFG customers.
 
-Another greenhouse grower took on private equity, and the Garden Center Group's Fall Event toured Cleveland-area stores. Chris Beytes also lists eight things he is confident will hold true for horticulture.
+If you buy from BFG and need to find another vendor, you’ll want to know who ends up buying those assets. Griffin’s bid sets the starting point for the sale, so we know who’s bidding but we don’t yet know who’ll end up with the assets.
+
+Also in October, another greenhouse grower took on private equity and the Garden Center Group took attendees on a tour of Cleveland-area stores as part of its Fall Event.
+
+And for those of you thinking about what’s likely to stay the same in the horticulture business, Chris Beytes has a list of eight things he’s confident will hold true.

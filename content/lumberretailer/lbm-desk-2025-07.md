@@ -67,6 +67,18 @@ links:
     take: "Commerce set the anti-dumping rate at 20.56% for the sixth review, so expect Canadian SPF cost pressure and talk to your suppliers about pricing."
 ---
 
-Independent yards kept consolidating in July. Bliffert Lumber merged with Jauquet Lumber in Green Bay, Hammond Lumber agreed to buy 15 Ware-Butler locations in Maine, and Weyerhaeuser added distribution centers in Spokane and Billings.
+Independent lumberyards continued to consolidate in July. Bliffert Lumber and Jauquet Lumber merged in Green Bay, and Hammond Lumber agreed to buy 15 Ware-Butler locations in Maine.
 
-The market stayed soft. Builders FirstSource reported net sales of $4.2 billion, down 5.0%, builder confidence sat at 33, and the Commerce Department set a 20.56% anti-dumping rate on Canadian softwood lumber.
+On the distribution side, Weyerhaeuser added distribution centers in Spokane and Billings.
+
+The market was soft. Builders FirstSource reported $4.2 billion in net sales, down 5.0%, and builder confidence stood at 33.
+
+The Commerce Department set the anti-dumping rate on Canadian softwood lumber at 20.56%.
+
+## What we'd check at your yard
+
+If you buy Canadian softwood lumber, we'd start with the quotes you have out with builders. Ask your vendor what you'd pay for the lumber today and when the price takes effect, then use that cost to calculate how much you'd make on each job at the price you quoted. We wouldn't assume your cost changed by 20.56%.
+
+If you're near Spokane or Billings, we'd ask Weyerhaeuser what you can get from the new distribution center and how soon you can get it. If you can get lumber replenished faster, you may be able to carry less of it, a particularly nice option to have in a soft market.
+
+As for the mergers, if you compete with Bliffert or Jauquet in Green Bay, we'd ask builders who got their last job and what figured into their decision. We'd be particularly curious whether you're losing quotes to another yard or the jobs simply aren't getting started.

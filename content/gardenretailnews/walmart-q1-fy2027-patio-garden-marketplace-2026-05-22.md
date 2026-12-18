@@ -9,22 +9,30 @@ sources:
     url: "https://www.fool.com/earnings/call-transcripts/2026/05/21/walmart-wmt-q1-2027-earnings-transcript/"
 ---
 
-Walmart's May 21, 2026 call, for the first quarter of fiscal 2027, mentioned patio and garden by name. CFO John Rainey said Walmart U.S. comp sales were up 4.1%, and described the company's U.S. marketplace as having "nearly 50% net sales growth."
+Walmart credited patio and garden with helping drive what CFO John Rainey described as “nearly 50% net sales growth” for its U.S. marketplace. On Walmart’s May 21, 2026 earnings call for the first quarter of fiscal 2027, the company reported Walmart U.S. comparable sales were up 4.1%.
 
-## What they said
+Speaking about the marketplace, Rainey said “general merchandise categories performed especially well as expanded assortment contributed to strong results in areas like patio and garden, sporting goods, furniture and toys.”
 
-On the marketplace, Rainey said "general merchandise categories performed especially well as expanded assortment contributed to strong results in areas like patio and garden, sporting goods, furniture and toys." He added that in the quarter, Walmart saw "the highest level of general merchandise share gains in 5 years," with general merchandise growth up mid-single digits.
+General merchandise sales grew in the mid-single digits, and Rainey reported “the highest level of general merchandise share gains in 5 years” for Walmart.
 
-On price, CEO John Furner said Walmart was "continuing to lean into rollbacks and seasonal value programs," with "about 7,200 rollbacks in place." It also pointed to a grilling basket, "a basket of grilling essentials that feeds 8 people at under $5 per person," as outdoor summer activities got under way.
+## How much of Walmart’s garden aisle do you carry?
 
-On delivery, Rainey said the company "can now reach approximately 60% of the U.S. population in 30 minutes or less," and that over 36% of store-fulfilled delivery orders in the U.S. were delivered in under three hours.
+The distinction we’d make for independent Garden Centers is that Rainey credited marketplace sellers with expanding Walmart’s patio and garden assortment. We wouldn’t necessarily read that as an indication that live plants in Walmart stores drove the growth.
 
-## What it means for an independent garden center
+We’d expect you to see more price comparisons on hard goods. Your customers can now shop a pretty broad assortment of pots, planters, tools and outdoor decor at Walmart in a few taps.
 
-- **Patio and garden growth is coming through the online assortment.** The call ties the category to marketplace sellers, not necessarily to live plants in store. A shopper can find pots, planters, tools and outdoor decor at Walmart with a few taps, so expect comparison shopping on hard goods.
-- **Price is the message.** Rollbacks and the under-$5-per-person grilling basket are built for the price-sensitive customer. Do not try to win the cheapest-basket contest. Win on selection, quality and the staff who explain it.
-- **Speed is part of their pitch.** Delivery in 30 minutes or less is a feature a single store cannot match across a metro. If you deliver, own the things that take expertise: planting a tree, installing a bed, setting up a pollinator garden.
-- **Know which items overlap.** Walk Walmart's garden aisle and list your top 20 hard goods SKUs against theirs. Decide which you stock for convenience and which you drop.
-- **Use the marketplace idea carefully.** A wider online assortment works for a mass retailer. For an independent, the better version is a curated one: what you grew, what you tested and what works in your zip code.
+We’d take a walk down your local Walmart’s garden aisle and compare what you find there (and on its marketplace) with your top 20 hard-goods SKUs. Some products may be worth stocking simply for the convenience of a customer buying them along with their plants. Where you carry the same product as Walmart and can’t see any particular advantage to buying it from you, we’d consider dropping it.
 
-Furner said that overall the business was "performing how we expect."
+## About 7,200 rollbacks
+
+CEO John Furner said Walmart was “continuing to lean into rollbacks and seasonal value programs” with “about 7,200 rollbacks in place” as customers begin their outdoor summer activities. Walmart also pointed to “a basket of grilling essentials that feeds 8 people at under $5 per person” as an example of how it’s appealing to price-sensitive customers.
+
+We wouldn’t compete with Walmart on who can put together the cheapest basket for the summer. We think you have a much better shot at winning on selection, quality and how much your staff knows about what you sell.
+
+On selection in particular, we’d borrow a little from Walmart’s marketplace model. Where a mass retailer can offer a much broader assortment online, we’d be picky about what makes it into yours. Tell customers which plants you grew yourself, what you’ve tested and what you’ve found works particularly well in your zip code.
+
+## What happens after you deliver the tree?
+
+Rainey said Walmart “can now reach approximately 60% of the U.S. population in 30 minutes or less” for delivery. Of the U.S. deliveries Walmart fulfilled from its stores, over 36% arrived in under three hours.
+
+Speed is part of Walmart’s pitch, and we have a hard time imagining a single Garden Center matching 30-minute delivery across a metro area. But if a customer is paying you to deliver a tree, we’d find out if they’d like to pay you to plant it while you’re there. The same goes for installing a bed or setting up a pollinator garden.

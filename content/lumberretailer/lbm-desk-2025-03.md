@@ -67,6 +67,20 @@ links:
     take: "Hancock Lumber is rebuilding its Brunswick, Me., yard to 30,000 square feet while staying open, proof that an independent can reinvest in its yard during a soft market."
 ---
 
-Deals and expansions continued. QXO agreed to buy Beacon Roofing Supply for $124.35 per share, Wilson Lumber acquired Nashville Lumber, Kodiak launched Ponderosa Building Supply in Idaho, and R.P. Lumber announced its 89th store in Quincy, Ill.
+Tariffs dominated the lumber market. President Trump ordered a review of timber and lumber imports under Section 232 and reinstated 25 percent tariffs on Canada and Mexico.
 
-Tariffs dominated the market. President Trump ordered a Section 232 review of timber and lumber imports and put 25 percent tariffs on Canada and Mexico back on, the Northeastern Retail Lumber Association said dealers could not quote accurately, and NAHB's builder confidence fell to 39.
+The Northeastern Retail Lumber Association reported that dealers couldn’t accurately quote prices. The National Association of Home Builders (NAHB) put builder confidence at 39.
+
+## What can you quote a builder?
+
+We think the tricky part for an independent lumber yard is the time between when you give a builder a quote and when you buy the lumber to fill it. You know what your vendor will charge you today, but if the builder comes back ready to buy, how much will you have to pay then?
+
+We’d start with the quotes you already have out. For each, check how much of the lumber you have on hand and ask your vendor how long they’ll honor their price on the rest. We’d pay particular attention to jobs where you’ve promised the builder a price for longer than your vendor has promised you one.
+
+## Deals and expansions continued
+
+QXO agreed to buy Beacon Roofing Supply for **$124.35 per share** and Wilson Lumber acquired Nashville Lumber.
+
+Kodiak launched Ponderosa Building Supply in Idaho, and R.P. Lumber announced its 89th store in Quincy, Ill.
+
+If you sell to builders around Quincy, we’d be curious how far you deliver today to get to those customers and how far R.P. Lumber will have to drive from its new store to get to the same jobs.

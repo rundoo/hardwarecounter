@@ -11,40 +11,56 @@ sources:
     url: "https://rundocs.com/help/rundoo-ai/ai-agents/"
 ---
 
-Rundoo makes Dooey, which is the example used below.
+Rundoo’s AI assistant, Dooey, can answer questions about your yard using live store data, create records and draft a purchase order for your buyer to review. According to Rundoo’s documentation, even if you schedule Dooey to put together a purchase order every week, it won’t place it. Your buyer reviews the draft, makes adjustments and submits the PO.
 
-## Start with the questions you already ask
+We think the place to start in an independent yard office is with the questions you find yourself asking every week. You already know what you want to ask, you just may not know which report will give you the answer.
 
-The yard office asks the same questions all week. Who owes us money, what has not moved in 60 days, what should we reorder, who stopped buying. Each one usually means finding the right report, setting its filters and exporting it. Assistants that answer from live store data go after that work first, and it is a fair place to start because a wrong answer is easy to spot and nothing in the system changes.
+## Which report do I need?
 
-## What Dooey answers
+Who owes me the most money? What haven’t I sold in 60 days? What do I need to reorder this week? Which customers quit buying from me?
 
-Rundoo's documentation says Dooey is grounded in the store's own sales, inventory, customers and receivables data. Its examples include "which customers have the highest outstanding balances," "which SKUs haven't sold in 60 days" and "what should I reorder this week." The documentation describes it as a shortcut when you know the question but not which report to open.
+Typically, to answer each of these you’d pick a report, set up the filters and export the results. An AI assistant with access to your live store data gives you a shortcut.
 
-## What Dooey does
+Dooey, for example, draws on your sales, inventory, customer and receivables data. Here are a few examples of questions you can ask it, straight from Rundoo’s documentation:
 
-Dooey can also create records, such as a vendor, a customer, a product, a tag, a unit of measure or a custom price rule. The limits are the part to compare across vendors:
+- "which customers have the highest outstanding balances"
+- "which SKUs haven't sold in 60 days"
+- "what should I reorder this week"
 
-- Dooey acts under the asker's own login, so it is bound by that person's permissions. If a staffer cannot change prices, asking Dooey does not get around it.
-- For deleting records, changing prices or touching more than roughly 10 records at once, Dooey shows the plan and waits for a go-ahead.
-- Customers, products and vendors cannot be permanently deleted, only deactivated.
-- Rundoo's documentation says Dooey does not second-guess a prompt. Ask it for the wrong vendor and it creates the wrong vendor.
+We like these as a starting point because if you ask a question you’re used to answering every week, it’s pretty easy to spot a wrong answer. And even if the answer is way off, nothing in your system has changed.
 
-## Routines: the scheduled version
+## Who can change a price?
 
-A routine is Dooey set up to run on a schedule. Rundoo offers three types: Daily Summary, Order and Report. A Daily Summary reviews yesterday and texts what is worth noticing. An Order routine drafts a purchase order, and the documentation says it does not place the order. It drafts the list for a person to review, adjust and submit. The documentation also says a routine delivers only to assigned staff by text or email, and that asking in Chat to "email me this every day" will not schedule anything. That takes a routine.
+Dooey can create quite a few things in your system, including a vendor, customer, product, tag, unit of measure and custom price rule. It uses the login of the person asking, so if a staff member doesn’t have permission to change prices, asking Dooey to change them won’t get around that.
 
-## What this means for a yard
+For certain actions, Dooey shows you what it plans to do first and waits for your go-ahead:
 
-Three jobs fit well. A morning summary for the owner. A weekly reorder draft that a buyer edits, which matters when lead times and lumber prices both move. And a standing report on overdue contractor accounts.
+- Changing prices
+- Deleting records
+- Making changes to more than roughly 10 records
 
-## Questions for any vendor
+*Note: Dooey can only deactivate customers, products and vendors. It can’t permanently delete them.*
 
-- Is the assistant part of the system of record, or does it read an export?
-- Whose permissions does it use?
-- Which actions need a human go-ahead?
-- Can it place an order, or only draft one?
-- Where does my data go, and is it used to train models? Rundoo's documentation says it does not sell store data or use it to train AI models.
-- Can it be scheduled, and who receives the result?
+One caveat in Rundoo’s documentation we’d pay particular attention to: Dooey doesn’t second-guess what you ask it to do. If you ask it to create the wrong vendor, it’ll create the wrong vendor.
 
-Start with read-only questions, watch the answers for a month, then add the write actions you trust.
+## What we’d put on a schedule
+
+Rundoo calls a scheduled Dooey run a *routine*. There are three types, and we see a use for each in a yard office:
+
+1. **Daily Summary**: Dooey looks at yesterday’s activity and texts you what stood out. We’d put this on the owner’s phone for a morning read.
+2. **Order**: We’d have Dooey draft a weekly purchase order for the buyer. Lumber prices and lead times change, so we’d leave it to the buyer to adjust the list before submitting the PO.
+3. **Report**: We’d set up a standing report on overdue contractor accounts.
+
+Routine results go by text or email only to the staff you assign to the routine. One detail that’s easy to miss: if you get a report you like in a chat and type "email me this every day", you haven’t actually scheduled anything. You have to set up a routine.
+
+## What to ask your software vendor
+
+If you’re evaluating an AI assistant for your yard, we’d ask the vendor to walk you through a few things:
+
+- Is the assistant part of the system where you keep your store records, or does it read an export?
+- Whose permissions does it use? Which changes require a person’s go-ahead?
+- If I ask it to reorder lumber, will it place a purchase order or just draft one?
+- Where does my store data go, and does anyone use it to train AI models? Rundoo, for example, says in its documentation that it doesn’t sell store data or use it to train AI models.
+- Which of the things you just showed me can I put on a schedule, and who gets the results?
+
+We’d spend the first month asking read-only questions and checking the answers against the reports you’d ordinarily use. After that, we’d start letting the assistant make changes to your records, but only the ones you trust it to make.

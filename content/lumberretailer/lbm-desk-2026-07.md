@@ -67,6 +67,17 @@ links:
     take: "Kingsley Lumber & Hardware outgrew its home of nearly 90 years and moved to a larger Traverse City yard with an outdoor living showroom and large product displays."
 ---
 
-Consolidation set the tone in July. QXO closed its $17 billion TopBuild acquisition, Do it Best Group announced it will move True Value's headquarters from Chicago to Fort Wayne, and Big C Lumber of Indiana bought Priebe's Creative Woodworking in Michigan.
+QXO completed its $17 billion acquisition of TopBuild in July, and Do it Best Group announced it will move True Value’s headquarters from Chicago to Fort Wayne. Closer to home for independents in the Midwest, Indiana’s Big C Lumber bought Priebe’s Creative Woodworking in Michigan.
 
-Demand stayed soft. Builders FirstSource posted a Q2 net loss of $3.9 million on $3.9 billion in sales, NAHB builder confidence slipped to 34, and Hood Industries said it will close its Wiggins, Miss., plywood mill after storm damage. The NLBMDA also flagged a new 50 percent tariff on certain Canadian building products.
+All this consolidation came in a month when demand was soft. Builders FirstSource reported a net loss of $3.9 million on $3.9 billion in sales for the second quarter, and the National Association of Home Builders (NAHB) reported that builder confidence fell to 34.
+
+## How much room do you have on margin?
+
+We think the more interesting of the two $3.9 figures is how small one is relative to the other. For every $1,000 Builders FirstSource did in sales in Q2, it lost $1.
+
+That’s *net* margin. You can’t tell from those figures what Builders FirstSource made on a sheet of plywood, much less what you should charge for one. But with demand soft, we’d take a look at how much gross margin you’d give up to win a job and how much more you’d have to sell to make up for it.
+
+## Two things to check with your vendors
+
+1. **Canadian building products.** The NLBMDA flagged a new 50 percent tariff on *certain* Canadian building products. We’d ask your vendors which products you buy from them are subject to the tariff and when you’ll see any change in cost. Then pull the outstanding quotes you’ve given builders that include those products.
+2. **Plywood.** Hood Industries plans to close its plywood mill in Wiggins, Miss., due to storm damage. If your vendor gets plywood from Wiggins, ask where they’ll get it once the mill closes and what it’ll cost to get it to your yard.

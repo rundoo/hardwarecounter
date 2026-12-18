@@ -49,6 +49,28 @@ links:
     take: "Katie Elzer-Peters says maximalism suits garden centers. Louisa Zimmermann-Roberts of Thanksgiving Farms advises more-is-more displays that look like a garden."
 ---
 
-June brought two leadership and ownership stories. Dümmen Orange and Syngenta Flowers announced a joint venture of their global flower businesses, and AmericanHort named a new president and CEO to follow Ken Fisher.
+Dümmen Orange and Syngenta Flowers announced a joint venture covering their global flower businesses, and AmericanHort named a new president and CEO to succeed Ken Fisher.
 
-On the retail side, a New Jersey garden center that closed after 42 years comes back as a seasonal market, and a Florida nursery shows what growing most of its own product allows.
+Those are the two big stories in June on ownership and leadership. At the store level, a New Jersey Garden Center that closed after 42 years is reopening as a seasonal market, and a Florida nursery gives us a look at what you can do when you grow most of what you sell.
+
+## Dümmen Orange and Syngenta Flowers announce a joint venture
+
+The scope of the joint venture is pretty broad, encompassing the two companies’ global flower businesses.
+
+For those of you who buy from either company, the first question we’d ask your vendor is whether anything about how you buy for next season will change. We don’t yet know what, if anything, will change for independent Garden Centers.
+
+## AmericanHort names Ken Fisher’s successor
+
+AmericanHort has named a new president and CEO to succeed Ken Fisher. What we’re curious to hear from the new CEO is where independent Garden Centers fall on AmericanHort’s list of priorities and what the organization plans to do on their behalf.
+
+## A New Jersey Garden Center reopens as a seasonal market
+
+After closing its doors following 42 years in business, a New Jersey Garden Center is reopening as a seasonal market.
+
+We think the interesting question for an owner considering a similar change is how much of your annual gross profit you’d give up by closing for part of the year versus how much you’d save by doing so. Some of the expenses you incur to keep a Garden Center open you’ll continue to incur even when it’s closed.
+
+## Growing most of what you sell
+
+A Florida nursery grows most of its own product, giving us a look at how much of the decision about what to put out for sale, and when, you can take into your own hands.
+
+If you buy most of what you sell, you’re choosing from what your vendors decided to grow. Grow it yourself and you get to make that decision too (granted, now you have to make it a lot earlier!).

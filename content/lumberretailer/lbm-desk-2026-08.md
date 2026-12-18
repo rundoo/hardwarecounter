@@ -67,6 +67,20 @@ links:
     take: "Kuiken Brothers will acquire Paramus Building Supply and its two locations in Paramus and Bergenfield, New Jersey."
 ---
 
-Independent and regional yards kept trading. Bliffert Lumber and East Side Lumber of Hartford, Wis., merged effective Aug. 1, Kuiken Brothers bought Paramus Building Supply, and Builders FirstSource acquired Innovative Construction Group from PulteGroup. Do it Best Group also announced a point-of-sale partnership with Epicor.
+Bliffert Lumber and East Side Lumber of Hartford, Wis., merged effective Aug. 1. Kuiken Brothers bought Paramus Building Supply, and Builders FirstSource bought Innovative Construction Group from PulteGroup.
 
-The macro picture was weak. Overall housing starts fell 12.4 percent in July to a 1,239,000 annual rate, builder confidence edged up to 35, and Madison's put Western S-P-F 2x4 at $516 per thousand board feet for the week ending July 31.
+It’s been an active stretch for deals among independent and regional yards, even as overall housing starts fell 12.4 percent in July to an annualized rate of 1,239,000.
+
+## What we’d watch at your yard
+
+If you compete with one of the yards that changed hands, we’d be curious to see what, if anything, changes for the builders who buy there. The next time you quote a job for a builder who also buys from that yard, ask who’s handling their quotes now and how long it’s taking to get one back.
+
+On the software side, Do it Best Group announced a point-of-sale partnership with Epicor. If you’re a Do it Best member considering a POS switch, we’d ask Do it Best what the partnership would let you do in Epicor that you can’t do in your current system.
+
+## Housing starts fell, builder confidence ticked up
+
+Builder confidence rose slightly to 35, but the housing picture is still weak. The number we’d want to put next to July’s 12.4 percent decline in starts is how many jobs your builders expected to start in July and how many they actually started.
+
+If a builder you quoted in July hasn’t bought the lumber yet, it’s worth a call to find out whether the job got pushed back or another yard got the sale. Both look the same in your July sales numbers, but in the former case you may still need the lumber on hand.
+
+For a price reference, Madison’s put Western S-P-F 2x4 at $516 per thousand board feet for the week ending July 31.

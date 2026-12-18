@@ -55,6 +55,8 @@ links:
     take: "National Garden Bureau names hot peppers a Year Of plant, with fun facts for signage."
 ---
 
-December coverage was mostly about Christmas. One story pitches the poinsettia as a design item rather than a commodity, and another tours a North Carolina store with 11 themed Christmas rooms.
+Christmas got most of our attention in December. In one story we looked at the poinsettia as a design item rather than a commodity, and in another we toured a North Carolina store with 11 themed Christmas rooms!
 
-There is also leadership news at AmericanHort, a grower licensing deal and a few ideas to keep sales moving after the holidays.
+If you run an independent Garden Center, we think it’s worth looking at those two stories together. Take your favorite Christmas room from the tour. Which poinsettia would you put in it? Now go through the other 10 rooms and see how often you’d pick the same plant.
+
+We also covered leadership news at AmericanHort and a grower licensing deal, and put together some ideas for keeping sales moving after the holidays.

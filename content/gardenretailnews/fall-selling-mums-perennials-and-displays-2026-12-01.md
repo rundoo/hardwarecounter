@@ -15,20 +15,40 @@ sources:
     url: "https://www.greenprofit.com/Article?articleid=28334"
 ---
 
-"Fall is for Planting" is an industry slogan that Green Profit traced back to the 1960s. In November 2025, Jennifer Polanz asked whether customers are listening: "I feel a little bit like we're trying to make fetch happen." Fall weekends compete with football, apple picking and kids' sports, and she suggested the answer might be convenience.
+Green Profit traced the industry slogan “Fall is for Planting” back to the 1960s. In November 2025, Jennifer Polanz questioned whether customers were buying it.
 
-## Three ways to sell fall
+“I feel a little bit like we're trying to make fetch happen.”
 
-**Fall decor.** Polanz pointed to the amount of fall decorating that happens from August through October, and to porch and patio pots seen on the Garden Center Group Fall Event tour. Goth gardening, a dark and moody look, remains popular on the National Garden Bureau website.
+Between football, apple picking and kids’ sports, there’s a lot competing for a spot on your customers’ fall weekend calendar. Polanz suggested that part of the answer may be making it more convenient for them to buy.
 
-**Hardy perennials instead of mums.** Andrew Bunting wrote that most garden mums cannot be planted effectively as permanent garden plants and are often discarded after a short season. He recommended fall-blooming perennials such as asters, including Symphyotrichum Raydon's Favorite, October Skies, Bluebird and Purple Dome, as well as Montauk daisy and hardy begonia. Fall perennials can flower in September, October, November and sometimes December.
+We see three ways to do that at an independent Garden Center, and we’d start with something Polanz pointed out customers are already doing from August through October: decorating for fall.
 
-**Displays.** In a 2026 photo roundup from a Northeast Ohio retail tour, Polanz praised the celosia display at Bremec Garden Centers and said she would like to see coleus and ornamental grasses join the mums in the fall palette, Petitti for a cart showing the fall porch package and very large mums, and Boyert's Greenhouse & Farm for signs showing when mums will bloom.
+### 1. Sell the whole porch
 
-## What it means for an independent garden center
+Porch pots and patio pots were on display on the Garden Center Group Fall Event tour. And if you’re looking for ideas for what to put in them, goth gardening, with its dark, moody aesthetic, is still a popular topic on the National Garden Bureau website.
 
-- **Sell the porch, not just the planting.** A loaded cart that shows the whole porch package makes the purchase easy.
-- **Add a hardy mum-lookalike.** Put an aster next to the mum with a sign that says it returns every year.
-- **Post bloom times.** The Boyert's signs help customers buying for a specific date.
-- **Widen the palette.** Celosia, coleus and ornamental grasses can carry fall color past the mum bench.
-- **Send your fall results to a trade editor.** Polanz asked for retailers' strategy, and shared results help the industry.
+The display we’d borrow for this fall comes from Polanz’s 2026 photo roundup of a retail tour in Northeast Ohio. One of her favorites was a cart at Petitti loaded with a whole porch’s worth of fall decor, including some very large mums.
+
+We’d load up a cart and put it on display so a customer who comes in for a mum can see what else would go with it on the porch. And if they like the whole thing, you’ve just made the buying decision super easy!
+
+### 2. Put an aster next to the mum
+
+What beats a garden mum if your customer actually does want to plant something this fall?
+
+Andrew Bunting makes the case that most garden mums don’t make particularly good long-term garden plants and often get thrown away after a brief stint on display. He recommends fall-blooming perennials, including:
+
+- Asters (*Symphyotrichum* ‘Raydon's Favorite’, ‘October Skies’, ‘Bluebird’ and ‘Purple Dome’)
+- Montauk daisy
+- Hardy begonia
+
+Depending on the perennial, you can get blooms in September, October, November and sometimes even December.
+
+We’d try selling a hardy mum lookalike as an add-on. Put an aster right next to the mums with a sign that says “returns every year.”
+
+### 3. Show customers when the mums will bloom
+
+Another of Polanz’s picks from Northeast Ohio was the signage at Boyert's Greenhouse & Farm showing when the mums would bloom. If you’re decorating the porch for a particular weekend in October, that’s a pretty important piece of information to have when you’re standing at the mum bench trying to pick one out.
+
+We’d post bloom times and give customers a few more places to find fall color beyond the mum bench. Polanz liked the celosia display at Bremec Garden Centers and would like to see more coleus and ornamental grasses alongside the mums in the fall palette.
+
+Polanz asked to hear what retailers are doing to sell more in the fall. Once you know how it went at your Garden Center, send your results to a trade editor so the rest of us can learn from them, too.

@@ -49,6 +49,12 @@ links:
     take: "After record heat, Danziger pitches its PAZZAZ portulaca series for 2027 heat and drought programs."
 ---
 
-September's issue had a milestone and a closing. Monrovia held a week of events in Dayton, Oregon, for its 100th year, while Earl May Garden Centers said it is closing seven of its 28 stores across four states.
+Monrovia celebrated its 100th year with a week of events in Dayton, Oregon, and Earl May Garden Centers is closing seven of its 28 stores across four states.
 
-Trend and award coverage rounds it out: Garden Media Group's 2027 report, Farwest winners, Monrovia's new giveaway plan for retailers and how Gen Z discovers products.
+That’s a quarter of Earl May’s stores. If you’re near one of the seven, we’d start by looking at what customers could buy there that they can’t buy at your Garden Center. Of those products, which would you want to carry?
+
+## In the September issue
+
+We cover Monrovia’s giveaway plan for retailers and the winners at Farwest. If you’re thinking about bringing in any of the Farwest winners, we’d give some thought to how customers will find out you carry them.
+
+On that front, we take a look at how Gen Z discovers new products. We also cover Garden Media Group’s 2027 report.

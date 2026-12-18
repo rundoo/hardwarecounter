@@ -67,6 +67,18 @@ links:
     take: "Bohnhoff Lumber is closing Oct. 30 after 116 years and five generations, so nearby yards can approach its hardwood and specialty customers now."
 ---
 
-Trade policy was a main worry. The NLBMDA wrote to Congress about the Section 338 tariffs on Canadian building materials, citing a member survey in which nearly 87 percent of dealers reported higher supplier prices. Builder confidence fell three points to 32, and Madison's described the softwood lumber market as quiet but firm.
+Trade policy was a main worry for lumber dealers. NLBMDA wrote to Congress about tariffs on Canadian building materials, citing Section 338. In an NLBMDA member survey, nearly 87% of dealers said their vendors had raised prices.
 
-Deal flow continued. Builders FirstSource bought Gleckler & Sons in Florida, ABMDA added two distributors and Do it Best Group said it will close its Montgomery, N.Y., distribution center. Bohnhoff Lumber of Los Angeles announced it will close after 116 years.
+Builder confidence fell 3 points to 32, and Madison's described the softwood lumber market as “quiet but firm.”
+
+For an independent yard, we’d start with the quotes you still have out to builders. If a vendor has raised prices since you put together a quote, how much margin would you make on that sale at what it would cost you to replace the materials today?
+
+The distinction we’d make with the survey is that nearly 87% tells you how many dealers saw prices go up, not how much prices went up or how much of the increase was due to tariffs. For the quotes you have out, we’d go back to the latest prices from your vendors.
+
+## Deals and distribution
+
+Deal activity continued. Builders FirstSource acquired Gleckler & Sons in Florida, and ABMDA added two distributors.
+
+Do it Best Group announced it will close its distribution center in Montgomery, N.Y. If you get deliveries out of Montgomery, we’d ask Do it Best which distribution center will serve your yard and whether your delivery days or the cutoff for submitting a purchase order will change.
+
+In Los Angeles, Bohnhoff Lumber announced it will close after 116 years in business.

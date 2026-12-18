@@ -72,6 +72,26 @@ links:
     take: "Shaw's increase ships March 30, so quote open jobs now and note price validity dates on estimates."
 ---
 
-Tariffs set the tone for February. A 10% tariff on Chinese imports took effect on Feb. 4, while 25% tariffs on Canada and Mexico were paused for 30 days. Shaw told partners it would raise select prices an average of 7%, and the lumber and gypsum numbers in the coverage show why yards and building supply counters are watching closely.
+A 10% tariff on imports from China went into effect Feb. 4. The 25% tariffs on imports from Canada and Mexico were both put on pause for 30 days.
 
-The hardware channel kept moving. Do it Best and True Value prepared their first joint spring market, Orgill held its own in New Orleans, and Ace posted record 2024 revenue with bigger tickets but fewer transactions. January retail sales slipped 0.9% from December, though remodelers stay positive and more gardeners call gardening their me time.
+Tariffs got most of the attention in February, but if you’re deciding what to do about pricing at your store, we’d start with the notices you’re getting from your vendors. Shaw, for example, told partners it plans to raise prices on select products by an average of 7%.
+
+## Which prices should you change?
+
+We’d be careful about applying that 7% across the board, even just to the Shaw products you carry. First, Shaw is only raising prices on *some* products and second, 7% is the *average* increase on those products. We’d pull up the products on the notice and compare what you’ll be paying Shaw for each to what you’re charging customers today.
+
+If you run a lumberyard, we’d keep an eye on the lumber figures during the 30-day pause. If you’ve got a building supply counter, we’d add gypsum to that list.
+
+## Do it Best and True Value prep for their first joint spring market
+
+Do it Best and True Value are getting ready for their first spring market together. Orgill is holding its own market in New Orleans.
+
+Ace reported record revenue for 2024, and the part we found particularly interesting is that Ace did it with *fewer* sales. Customers spent more per sale.
+
+If you had a record year too, we’d be curious to see how you got there. Divide your revenue for the year by the number of sales to get your average sale, then compare both the average and the number of sales to the prior year. If you’re seeing what Ace saw, it’s worth digging into which customers are buying less often.
+
+## January retail sales fell 0.9% from December
+
+Remodelers still have a positive outlook, and more gardeners are associating gardening with “me time.”
+
+That last one gave us an idea for spring. If you’re putting together a promotion for gardeners, we’d try talking about how much they’ll enjoy the time they spend in the garden, not just how good it’ll look when they’re done.

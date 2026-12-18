@@ -67,6 +67,16 @@ links:
     take: "Single-family permits slipped for a seventh straight month; year to date they total 565,208, down 5.7%."
 ---
 
-Independent yards kept trading hands in September. Mitchell Lumber bought two Juneau yards, National Lumber bought Fisher Lumber in Rockville, RoMac bought Thomas Lumber in Orlando, and Preston Feather bought Barden Lumber in Boyne City.
+Independent lumber yards continued to change hands in September. Mitchell Lumber bought two yards in Juneau, National Lumber bought Fisher Lumber in Rockville, RoMac bought Thomas Lumber in Orlando and Preston Feather bought Barden Lumber in Boyne City.
 
-Big players and policy moved too. Home Depot finished its $5.5 billion GMS deal, Interfor cut about 12% of normal output, August housing starts fell to 1,307,000, and a 10% tariff on softwood lumber was set for October 14.
+On the (way) bigger end of the deals, Home Depot completed its $5.5 billion acquisition of GMS.
+
+For those of you who compete with one of the yards that changed hands, we’d start by looking at the quotes you’ve lost to that yard. If you’re losing jobs to the same yard a few months from now, it’ll be helpful to know whether you’re losing them on the same products and by roughly the same amount.
+
+## A 10% tariff on softwood lumber starts October 14
+
+Interfor cut production by about 12% of its normal output and on the demand side, housing starts fell to 1,307,000 in August.
+
+Of the three numbers, the one we’d want to know before putting together a quote today is one we don’t have: **how much more (if anything) will your vendor charge you for softwood lumber come October 14?**
+
+We’d pull up the quotes you’ve already given contractors that’ll still be good October 14 and check how much of the lumber you’d have to buy to fill them. If you have it all in the yard, you can figure out your margin on the job today. If you still have to buy a good chunk of it, we’d go through those quotes with your vendor first.

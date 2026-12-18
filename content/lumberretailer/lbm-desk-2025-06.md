@@ -67,6 +67,19 @@ links:
     take: "Employee-owned Mead Lumber, with 53 locations in nine states, remodeled its Pratt, Ks., yard and showroom, a reminder that store reinvestment is a strategy in a soft market."
 ---
 
-Demand softened in June. Builder confidence fell to 32, May housing starts slid 9.8 percent to 1,256,000, and 37 percent of builders cut prices. Madison's Lumber Reporter said lean inventories nudged prices slightly higher, with Western SPF 2x4 at $450.
+Demand softened in June, but lumber prices were up slightly. May housing starts fell 9.8% to 1,256,000 and builder confidence came in at 32, with 37% of builders cutting prices.
 
-Consolidation and capacity moves continued. Spahn & Rose agreed to buy Whit Davis Lumber Plus, 84 Lumber planned its 11th California location, QXO bid $95.20 per share for GMS, and Canfor closed two South Carolina mills.
+So how did lumber prices go *up*? Madison’s Lumber Reporter pointed to lean inventories. Western SPF 2x4 came in at $450.
+
+If you’re buying lumber for an independent yard, we wouldn’t count on getting a better price on your next PO just because your builders are cutting theirs. We’d check what it’ll cost to replace the lumber you have on hand before cutting prices on your quotes.
+
+## Two Canfor mills close in South Carolina
+
+Canfor closed two mills in South Carolina. If you buy lumber from either mill, we’d ask your vendor where your next load is coming from and when you can expect it.
+
+Consolidation continued in June, too:
+
+- Spahn & Rose signed a purchase agreement to acquire Whit Davis Lumber Plus.
+- QXO bid $95.20 per share for GMS.
+
+And 84 Lumber plans to open its 11th California location.

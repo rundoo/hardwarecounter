@@ -11,19 +11,36 @@ sources:
     url: "https://www.greenprofit.com/Article?articleid=27455"
 ---
 
-Spring 2025 was uneven, and Green Profit's two reports on it agree on one thing: weather decided the weekend. In May, Jennifer Polanz wrote that early indications showed consumers turning out to buy "despite the constant news drumbeat of economic turmoil," when the weather was good. Chris Beytes' weekly survey told the same story from the sales floor.
+Spring 2025 was uneven, and how well your garden center did on any given weekend had a lot to do with the weather. That was the common finding in two spring reports from *Green Profit*, both in the weekly scores Chris Beytes gathered from retailers and growers and in the reports from the sales floor.
 
-## What the numbers showed
+There was plenty of concern about what the economic news would do to sales. But when the weather was good, consumers were still buying, as Jennifer Polanz wrote in May, “despite the constant news drumbeat of economic turmoil.”
 
-Beytes collects weekly scores from retailers and growers on a 10-point scale. From the first weekend of the survey, March 29 and 30, through Memorial Day, Minnesota's weekly scores were 7, 8, 6, 7, 8.5, 9.8 (Mother's Day), 3.2 and 8.8, an average of 7.1. North Carolina averaged 9.0 over the same period. Judy Mitchell of Mitchell's Greenhouse called one Easter weekend "10-plus," with the second-biggest and third-biggest days ever. Abe VanWingerden of Metrolina Greenhouses said his big-box retailers in North Carolina were up 24.2% over the previous year at one point, and later only 4.1%, which dropped his score from 10 to 7.
+## From a 9.8 to a 3.2 in Minnesota
 
-Mother's Day was one of the best since the pandemic: the U.S. scored 8.9 and Canada 8.5, against 10-year averages of 8.3 and 8.6. The weekend of May 17 and 18 was cold and wet in Washington. David Vos of Vander Giessen Nursery in Lynden, Washington, scored it a 6 and said the weather "really kept people out of their gardens."
+Beytes asked retailers and growers to score each weekend on a 10-point scale starting March 29 and 30. Here’s how Minnesota scored from that first weekend through Memorial Day:
 
-The Garden Center Group's Weekly Department Report showed transaction counts down in a couple of southern regions at the end of April, except in the Southwest, while average sale was mostly flat to up.
+7, 8, 6, 7, 8.5, **9.8**, **3.2**, 8.8.
 
-## What it means for an independent garden center
+The 9.8 was Mother’s Day weekend. Minnesota averaged 7.1 for the period compared with a 9.0 in North Carolina.
 
-- **Plan for weather, not around it.** Keep inside displays, classes and pre-orders ready for the cold or wet weekend so a bad forecast does not empty the week.
-- **Track your own weekly score.** A simple score and a note, like the ones in the survey, make it easier to compare weekends across years.
-- **Watch transactions and average sale together.** Flat average sale with fewer transactions points to traffic, which is where events and email help.
-- **Protect the weekend after Mother's Day.** One grower hoped to avoid the drop he saw the year before. Stock and staffing should not tail off after the peak.
+Even in North Carolina, the pace of sales growth varied quite a bit. Abe VanWingerden of Metrolina Greenhouses reported that sales at big-box retailers in the state were up 24.2% year over year at one point. Later that spring they were up 4.1%, and his weekend score went from a 10 to a 7.
+
+Judy Mitchell of Mitchell’s Greenhouse gave Easter weekend a “10-plus.” The greenhouse had both its second-biggest day ever and its third-biggest day ever that weekend!
+
+## Mother’s Day and the weekend after
+
+Mother’s Day was one of the strongest weekends since the pandemic. The U.S. scored an 8.9, well above its 10-year Mother’s Day average of 8.3. Canada came in at 8.5, just below its 10-year average of 8.6.
+
+The following weekend, May 17 and 18, was cold and wet in Washington. David Vos of Vander Giessen Nursery in Lynden, Washington, gave it a 6 and said the weather “really kept people out of their gardens.”
+
+## How much did customers spend when they did come in?
+
+At the end of April, The Garden Center Group’s Weekly Department Report showed lower transaction counts in a couple of regions in the South, with the Southwest an exception. The average sale was mostly flat to higher.
+
+For an independent garden center, we think it’s especially useful to look at those two numbers together. If your average sale held steady but you had fewer transactions, you’ve got a traffic problem. That’s where we’d put some effort into events and email to give customers a reason to come in.
+
+## What we’d plan for next spring
+
+1. **Have a plan for a cold or wet weekend.** Get indoor displays, classes and pre-orders ready ahead of time so that when you see a bad weekend forecast, you still have a chance to protect the week’s sales.
+2. Give each weekend a score out of 10 and jot down a note about the weather and what you saw on the sales floor. When you compare sales with the same weekend a year ago, you’ll be glad to know if you’re comparing against a 9.8 or a 3.2.
+3. **Protect the weekend after Mother’s Day.** One grower specifically wanted to avoid a repeat of the drop in sales the year before right after Mother’s Day. We’d keep up both stock and staffing past the peak. In Minnesota, even after that 3.2, the next weekend came in at an 8.8.

@@ -72,6 +72,30 @@ links:
     take: "Mohawk's Flooring North America sales fell 1.2% in Q2, so ask your reps what pricing and program support they are offering."
 ---
 
-July brought a second round of cost pressure for paint stores. Pittsburgh Paints announced a 5.8% increase starting August 15, following an increase of up to 9% that took effect July 1. At the same time, June retail sales slowed on tariff worries, and building and garden supply sales were down 5.33% from a year earlier. Hiring stayed hard, and Orgill's HR chief urged retailers to widen their recruiting channels.
+Pittsburgh Paints announced another price hike in July, this time 5.8% effective August 15. That follows an increase of up to 9% that took effect July 1.
 
-Outside the store, the signals were soft. Farm bankruptcies in the first quarter already topped all of 2024, framing lumber hit its lowest price since last October, and Harvard's remodeling indicator points to just 1.2 percent growth by mid-2026. Mohawk reported flat second-quarter sales, and Gardener's Supply filed for Chapter 11.
+If you carry Pittsburgh Paints and updated your prices in July, we’d pull those same products up again and check what your margin will be on August 15. We’d also go through any outstanding quotes you expect to fill with paint you’ll buy at the higher cost.
+
+## Building and garden supply sales down 5.33%
+
+Retail sales slowed in June, with tariff worries cited as a drag on spending. Sales at building and garden supply stores fell 5.33% compared to last June.
+
+If you’re comparing your store’s June sales to last June’s, we’d look at both how much product you sold and how much you sold it for. On the paint side, neither of the Pittsburgh Paints increases above took effect until after June.
+
+## A little growth in remodeling
+
+Harvard’s remodeling indicator projects just 1.2% growth by mid-2026. And framing lumber prices fell to their lowest level since last October.
+
+If you sell a lot of framing lumber, we’d pay particular attention to how much lumber your contractors are buying. If you’re passing along the lower prices, you could sell just as much lumber as you did last fall and see your sales dollars go down.
+
+## Farm bankruptcies already above the 2024 total
+
+More farms filed for bankruptcy in the first quarter alone than in all of 2024. If a good portion of your charge account business is with farms, we’d take a look at which of those customers are taking longer to pay you than they did last year.
+
+## Where are you looking for staff?
+
+Hiring is still tough, and Orgill’s HR chief urged retailers to expand the number of places they look for staff. We’d start by asking your current staff where they heard about the job and, maybe more interestingly, where else they looked for work.
+
+## Company news
+
+Mohawk reported flat sales for the second quarter. Gardener’s Supply filed for Chapter 11 bankruptcy.

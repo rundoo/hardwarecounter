@@ -49,6 +49,10 @@ links:
     take: "National Garden Bureau announces the 2026 Green Thumb Awards, with Professional's Choice and People's Choice tracks."
 ---
 
-February brought the full Axiom study. Nearly half of gardeners spent more time in the garden in 2025, and half plan to spend more time in 2026. That is useful data for spring planning.
+In February, Axiom released its full study of gardeners and how much time they’re spending in the garden. Nearly half of gardeners said they spent more time gardening in 2025, and half plan to spend more time gardening in 2026.
 
-Elsewhere, Proven Winners says goodbye to a longtime marketer, a Pacific Northwest greenhouse takes on a private equity partner, and an advice column asks what your garden center is worth if the owner steps away.
+We think both figures are useful as you plan for spring at your garden center. You can look back at what you sold in 2025, a year when nearly half of gardeners increased their time in the garden, and use that as a starting point for deciding what to stock this spring. How much more time gardeners plan to spend in the garden and how much more they’ll spend at your store are, of course, two different questions!
+
+Elsewhere in the industry, Proven Winners says goodbye to a longtime marketer, and a greenhouse in the Pacific Northwest has a new private equity partner.
+
+On the subject of what a garden center is worth, an advice column poses a question we think is worth asking even if you have no plans to sell: **What would your garden center be worth without you there to run it?**

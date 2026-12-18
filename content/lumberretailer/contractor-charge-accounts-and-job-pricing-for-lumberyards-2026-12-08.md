@@ -17,38 +17,56 @@ sources:
     url: "https://rundocs.com/help/customers-jobs/statements/"
 ---
 
-Rundoo makes the system used as the example below.
+A builder has a spec house going up on one street and a remodel underway on another, and expects to get the same contractor pricing at your yard regardless of which job the materials are for.
 
-## One contractor, several jobs
+In Rundoo, the yard software we’re using as an example here, each job has its own pricing tier setting, and the job inherits *none* of its settings from the builder’s account. So if you’ve set up contractor pricing for the builder, you still need to check the pricing on the spec house and the remodel.
 
-A yard's best customers buy on account across more than one project. The builder has a spec house on one street and a remodel on another, wants each tracked, and expects the same contractor price on both. Yard software has to carry terms, credit and pricing at two levels, the contractor and the job.
+Your yard’s top customers buy on account, and you need to be able to track payment terms, credit and pricing for both the contractor and the individual job. We think one of the more useful things to find out in a software demo is **what you’ll have to do over again every time that contractor starts a new job**.
 
-## Terms decide who is a charge account
+## What makes a customer a charge account customer?
 
-In Rundoo, a finance term combines a reference date and a number of net due days. Statement terms, such as Net 30 Statement, roll a month of invoices into one statement and start the clock on the statement date. Invoice terms, such as Net 7 Invoice, start the clock on each sale and produce no statement. Rundoo's documentation says the finance term is what makes a customer a charge account. There is no separate toggle.
+According to Rundoo’s documentation, assigning a finance term to a customer gives them a charge account. There’s no separate switch to turn on charge accounts.
 
-## Statements
+A finance term consists of a date to start counting from and the number of days until payment is due. The date you pick also determines whether you’ll have a statement to send.
 
-Rundoo generates a statement run once a month, but sending it is a manual step. Its documentation says the run is generated for you and you send it, by mail or by email. Check how any system handles that step, since a statement that never goes out is a bill that never gets paid.
+- **Net 30 Statement**: Rundoo groups the invoices for the month on a statement and the builder has 30 days from the statement date to pay.
+- **Net 7 Invoice**: The 7 days start over with each sale, so each invoice has its own due date. Rundoo doesn’t produce a statement.
 
-## Jobs carry their own settings
+If you bill monthly, we’d spend some time in the demo on the last step of billing. Rundoo creates a statement run every month, but **someone at your yard has to send the statements**, either by mail or by email. If nobody sends the statement, you run the risk of not getting paid.
 
-This is the detail that catches people. In Rundoo, a job belongs to exactly one customer, and every customer has a default job, usually named Main Account, for untagged sales. A job has its own settings tab, and those do not inherit from the parent. The documentation lists financing, pricing tier, statement settings, checkout requirements such as Require PO and fee and tax exemptions.
+We’d ask to see what your staff will need to do to send the statements and, for the builder above, whether a statement can group activity by job.
 
-So a job can carry a $1,000 credit limit while its parent sits at $20,000, and a sale tagged to the job draws against the job's limit. If a contractor shows less available credit than expected, the documentation says to check the job first. Customer credits are the exception: they pool on the parent.
+## The builder has a $20,000 credit limit and the job has a $1,000 credit limit
 
-The job is picked on the cart after the customer is attached. It cannot be changed on a completed sale, and jobs cannot be deleted, only set to Inactive.
+In Rundoo, each job belongs to exactly one customer and every customer has a default job, typically called Main Account. If you don’t specify a job on a sale, it goes on Main Account.
 
-## Price tiers and exceptions
+Each job has a Settings tab separate from the customer’s. In addition to the pricing tier, you can set financing, statement settings, checkout requirements (eg, Require PO), fee exemptions and tax exemptions there. None of these carry over from the customer.
 
-Rundoo assigns each customer one pricing tier, such as Retail or Contractor. Tiers are either manual, with a price typed per product, or rule-based, derived from a reference tier by a rule like a percentage off. Where a rule does not cover a product, that product rings at the Tier 1 price.
+Let’s say you give the builder a $20,000 credit limit but set a $1,000 limit on the remodel. When your staff selects the remodel in the cart, the sale counts against the $1,000 limit. If the available credit at checkout looks awfully low for a builder you’ve extended $20,000 to, check the job first.
 
-Per-customer exceptions are custom prices. They can target one customer, narrowed to a job, or every customer with a tag, and they can cover one product or a vendor, department or class. At the cart, an active custom price wins over the tier.
+*One distinction: Customer credits are pooled on the builder’s account, not split up by job.*
 
-## What to ask
+At checkout, your staff adds the customer to the cart and then selects the job. We’d make sure everyone at the counter knows to check which job they’ve selected **before completing the sale**. Once the sale is complete, you can’t change the job.
 
-- Can terms, credit limits and finance charges be set per customer and per job?
-- Does a setting on the contractor cascade to the jobs, or must you repeat it?
-- Can a statement group activity by job?
-- What does the price rule hierarchy look like when a contractor has a tier and a special price?
-- Can you export every job with its settings to audit them?
+When the builder wraps up the remodel, you can mark the job Inactive. You can’t delete it.
+
+## Which price does the builder get?
+
+Each customer in Rundoo gets one pricing tier, eg, Retail or Contractor. There are two ways to set up a tier:
+
+1. **Manual**: You type in a price for each product.
+2. **Rule-based**: You pick another tier to base your prices on and apply a rule, eg, a percentage discount off that tier. For a product the rule doesn’t cover, Rundoo uses the Tier 1 price.
+
+Now let’s say you’ve agreed to a special price on a product for the spec house only. You can set a custom price for the builder and narrow it to that job. **An active custom price takes precedence over the tier price in the cart.**
+
+You can also set a custom price for all customers with a particular tag, and rather than setting it product by product, you can set it for an entire vendor, department or class.
+
+## What we’d ask a yard software vendor to show us
+
+We’d use the same builder with the same two jobs for the whole demo, starting with both jobs getting identical contractor pricing.
+
+1. Where do we set payment terms, credit limits and finance charges for the builder? Which of those can we also set for each job?
+2. If we change a setting on the builder’s account, which jobs get the change automatically and which do we have to update ourselves?
+3. Can a monthly statement group the builder’s invoices by job? Once the statement run is ready, what do we have to do to get it in the builder’s hands?
+4. Give the builder a special price on a product for the spec house. Add that product to the cart for the spec house and then for the remodel. Which price wins out over the contractor tier, and on which job?
+5. Can we export all the jobs with their settings so we can check what we’ve set up for every builder at the yard?

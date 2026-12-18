@@ -13,7 +13,19 @@ sources:
     url: "https://corporate.lowes.com/sites/lowes-corp/files/low-usq-transcript-2026-08-19.pdf"
 ---
 
-Lowe's said competitors used tariff refund money to discount seasonal goods in July and it chose not to match. Comps were barely positive and full-year guidance came down.
+Lowe's says several of its competitors used their tariff refunds to discount grills, patio and live goods in July, and Lowe's chose not to match some of those promotions. Comparable sales fell 1.2% in July, leaving Lowe's barely above zero for Q2 fiscal 2026 (+0.2%). Lowe's cut its full-year comparable sales outlook from flat to up 2% to flat.
+
+Here's how CEO Marvin Ellison put it:
+
+> We believe we had competitors, plural, that received tariff refunds and decided to take pricing action.
+
+And on Lowe's decision not to match:
+
+> We did not choose to match some of those promotions because they were not in our financial plan, nor did we think it was financially prudent to match them.
+
+We'd take a page out of Lowe's book here. If you sell grills, patio or live goods, we'd expect prices to bounce around a bit, and we wouldn't chase the lowest price on those products. Defend your margin and move on.
+
+## How bad was July?
 
 | Metric | Q2 fiscal 2026 |
 |---|---|
@@ -25,21 +37,24 @@ Lowe's said competitors used tariff refund money to discount seasonal goods in J
 | Adjusted EPS | $4.40, up 1.6% (includes $0.11 tariff refund benefit) |
 | Full-year guidance | Sales $92.0 billion, comps flat (was flat to up 2%) |
 
-The July 4th timing shift added about 75 basis points to June and took the same from July.
+Some of what looks like a pretty big swing from June (+1.7%) to July (-1.2%) was just where July 4th fell on the calendar. Lowe's estimates the timing added about 75 basis points to June and took about 75 basis points out of July. Back that out and June was up about 0.95% and July was down about 0.45%.
 
-## What they said about the competition
+For the quarter, the average ticket was up 2.3% but customers made 2.1% fewer purchases on a comparable basis. CFO Brandon Sink said the weakness in transactions was "largely centered around DIY," particularly in weather-sensitive outdoor and seasonal categories. Most of the weakness around Memorial Day was in the South.
 
-CEO Marvin Ellison said he saw "competitors being aggressive on price, primarily seasonal categories," naming "grills, patio, and live goods." Of the tariff refunds he said: "We believe we had competitors, plural, that received tariff refunds and decided to take pricing action." He called it "transitory," and said Lowe's did not match: "We did not choose to match some of those promotions because they were not in our financial plan, nor did we think it was financially prudent to match them."
+## How about the Pros?
 
-On Pro, Lowe's said core customers' "backlogs are steady," with growth led by small and medium-sized Pros.
+Lowe's said its core Pro customers' "backlogs are steady," and small and medium-sized Pros led the growth in its Pro business. Lowe's saw strength in rough plumbing, millwork, electrical and lumber.
 
-## What it means for an independent store
+So if you sell lumber to contractors in addition to selling grills to homeowners, we'd be careful about reading too much into that flat full-year forecast for the lumber side of your business.
 
-- **Expect seasonal price noise.** Grills, patio and live goods were the target. Do not chase the lowest price on these. Protect margin and move on.
-- **The transaction drop is DIY and weather.** CFO Brandon Sink said it was "largely centered around DIY," in weather-sensitive outdoor and seasonal categories, mostly in the South around Memorial Day. Pro and online were not the problem.
-- **Pro and appliances are the steady part.** Appliances had a seventh straight positive comp quarter. Rough plumbing, millwork, electrical and lumber were named as Pro strengths.
-- **Fuel and freight are rising.** Elevated costs offset most of the tariff refund benefit in gross margin. Check your delivery pricing.
+Online sales were up 15.7%, and appliances had their seventh consecutive quarter of positive comparable sales.
 
-## What to watch next quarter
+## What Lowe's did with its own refund
 
-Lowe's did not include further tariff refunds in its outlook and will report on any it receives. Ellison does not expect competitors to have refund money to spend in the second half. Watch fourth quarter comps, which face about a 50 basis point drag from last year's January storm.
+Lowe's got a tariff refund too! It accounted for $0.11 of the $4.40 in adjusted earnings per share, though on the gross margin line, higher costs offset most of the benefit.
+
+Fuel and freight costs are both up, so if you deliver, we'd take a look at what you're charging for delivery compared to what it costs you now.
+
+Ellison called the effect of the competitors' discounts "transitory," and he doesn't expect competitors to have refund money left to spend in the second half. Lowe's hasn't included any additional tariff refunds in its outlook and said it'll report any it receives.
+
+We'll be watching fourth-quarter comparable sales. Lowe's figures last January's storm alone will make the year-over-year comparison about 50 basis points tougher.

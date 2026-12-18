@@ -67,6 +67,16 @@ links:
     take: "NAHB puts the average duty on Canadian softwood lumber at around 45% once Section 232 tariffs are counted."
 ---
 
-Distributors and big dealers kept buying in November. BlueLinx acquired Disdero Lumber for about $96 million, Boise Cascade agreed to buy Holden Humphrey, Builders FirstSource bought Lengefeld Lumber, and Mead Lumber opened its 54th location in Sioux Falls.
+BlueLinx bought Disdero Lumber for about $96 million in November, Boise Cascade agreed to acquire Holden Humphrey and Builders FirstSource completed its acquisition of Lengefeld Lumber.
 
-Supply and demand both softened. West Fraser said it will permanently close mills in Augusta, Georgia and 100 Mile House, British Columbia, and builder confidence rose one point to 38 with a record 41% of builders cutting prices.
+Mead Lumber grew by opening a new location in Sioux Falls, its 54th.
+
+On the mill side, West Fraser announced permanent shutdowns in Augusta, Georgia, and 100 Mile House, British Columbia.
+
+## Both supply and demand got weaker
+
+If you buy lumber for an independent yard, we think the hard part about planning your next purchase is figuring out which of the two got weaker *by more*. The mill closures alone would give you reason to expect lumber prices to go up, but look at what builders are doing to sell homes.
+
+Builder confidence rose 1 point to 38 in November, and **41% of builders cut prices**. That's a record share of builders cutting prices!
+
+We'd start with the builders you sell to. Of the jobs you've quoted for them, which do they still expect to start on time? If they're pushing out start dates, you may want to push out some of your lumber purchases too, even as mills close.

@@ -9,20 +9,30 @@ sources:
     url: "https://www.fool.com/earnings/call-transcripts/2026/01/29/tractor-supply-tsco-q4-2025-earnings-transcript/"
 ---
 
-Tractor Supply is not the first name most independents think of in plants, but its garden push is growing. On the January 29, 2026 call, CEO Hal Lawton said "we'll have well over 1,000 stores this year that between new between garden center stores and pop-up garden centers." He added that "live goods was one of our best performing categories last year as a business."
+On Tractor Supply’s January 29, 2026 call, CEO Hal Lawton said “live goods was one of our best performing categories last year as a business.”
 
-## What they said
+As for how many Tractor Supply stores will be selling plants in 2026, Lawton said “we'll have well over 1,000 stores this year that between new between garden center stores and pop-up garden centers.”
 
-An analyst put the garden center rollout at "about 32% penetrated" and asked whether the company planned to go faster or slower. Lawton's reply centered on formats. He said Tractor Supply remains "very pleased and committed to our being in the business of live goods and kind of the outdoor garden business," and described a menu of formats: "really large live goods garden centers," medium and smaller sizes, and "pop-up tents out in our stores." The company has "gotten really good in our real estate model" at choosing which format suits each store.
+We imagine Tractor Supply isn’t the first competitor that comes to mind when you think about who else sells plants in your area. Come April, we’d go visit the one closest to your Garden Center to see what plants they’re carrying and what they’re charging for them.
 
-On the merchandising side, the company said it was bringing "refreshed assortments in lawn and garden on our exclusive Groundwork brand," including expanded outdoor living and grilling accessories, ahead of spring.
+## What counts as a Tractor Supply garden center?
 
-## What it means for an independent garden center
+An analyst on the call estimated Tractor Supply was “about 32% penetrated” in its garden center rollout and asked whether the company would speed up or slow down the rollout.
 
-- **Plan for a competitor in more places.** With a stated target of well over 1,000 stores, a Tractor Supply near you may now have a garden center or a pop-up. Walk it in April and note what it carries and what it prices.
-- **Format flexibility is their edge.** A tent can open fast and close when the season ends. Independents can borrow the idea for an off-site sale, a second location or a spring partnership.
-- **Know where you are deeper.** Selection, plant knowledge and care advice are the things a tent in a farm store has to work harder to match. Lead with them.
-- **Watch the Groundwork brand.** An exclusive lawn and garden label shows a plan to capture the hard goods margin alongside the plant.
-- **Rural and acreage customers may now have a closer option.** If you sell to that shopper, give them a reason to make the drive.
+Lawton spent much of his answer talking about how Tractor Supply decides what size garden center to put at each store. He said the company was “very pleased and committed to our being in the business of live goods and kind of the outdoor garden business,” and had “gotten really good in our real estate model” at figuring out which format fits each store.
 
-The call does not tell you how much live goods sells. It does show that a national chain has decided plants are worth the space and the labor, and that it intends to keep adding them.
+Those formats range from what Lawton called “really large live goods garden centers,” through medium and smaller garden centers all the way down to “pop-up tents out in our stores.”
+
+So a pop-up tent counts toward that 1,000-plus figure. We think the flexibility to put up a tent pretty quickly in the spring and take it down when the season’s over is a big advantage for Tractor Supply.
+
+## What we’d look for in April
+
+If you serve a lot of customers who live in rural areas or own acreage, some of them may soon have a Tractor Supply selling plants closer to home than your Garden Center. We’d use that April visit to figure out **which plants your customers still have a good reason to drive farther for**.
+
+We’d pay particular attention to the depth of the selection. Even if the tent at the local farm store carries a lot of the same plants you do, we think it’ll have a hard time matching the depth of your selection or your staff’s ability to help a customer pick a plant and tell them how to care for it. We’d put those strengths front and center this spring.
+
+We’d also take a look at the hard goods while you’re there. Ahead of spring, Tractor Supply said it had “refreshed assortments in lawn and garden on our exclusive Groundwork brand,” and added merchandise in outdoor living and grilling accessories. We read the investment in an exclusive lawn and garden label as a sign Tractor Supply is after the margin on the hard goods it sells alongside the plants.
+
+One idea we’d borrow from Tractor Supply: If you’ve thought about opening a second location closer to those rural customers, could you try an off-site sale there first, maybe in partnership with another local business just for the spring?
+
+Tractor Supply didn’t say how much it sold in live goods last year. What we do know from the call is that the chain thinks plants are worth the space and the labor, enough so that it plans to keep adding them at more stores.

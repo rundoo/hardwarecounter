@@ -21,10 +21,30 @@ sources:
     url: "https://tradingeconomics.com/commodity/lumber/news/488985"
 ---
 
-The producer price index for lumber (WPU081) was 259.750 in September, down 2.5% from 266.293 in August. The softwood lumber index (WPU0811) was 252.782, down 4.1% from 263.714. Housing starts (HOUST) were 1.319 million at a seasonally adjusted annual rate, against 1.291 million in August. Building permits (PERMIT) were 1.444 million, against 1.347 million. Compared with September 2024, WPU081 was up 1.8% and WPU0811 was down 1.3%. Against June, three months earlier, WPU081 was down 2.6%. Permits ran 125 thousand above starts, which is the gap between what builders were approved to build and what they actually began. For scale, a 2.5% move on a $10,000 framing package is about $246, which is the kind of change that separates a quote that holds from one that loses margin.
+Lumber prices fell 2.5% in September and softwood lumber prices fell 4.1%. Both housing starts and building permits were up, and on September 29 the White House said a 10% tariff would apply to softwood lumber globally under Section 232.
 
-JLC reported on September 12 that Western SPF 2x4, for a week ending in August, "was $450 per thousand board feet, down 8% from the previous week." On September 29, the White House said a 10% tariff would apply globally to softwood lumber under Section 232. Trading Economics added on September 30 that the tariff starts October 14, on top of existing duties "of over 35%."
+We think the combination of softer prices and new duties makes quoting a job a good bit harder. At today’s spot prices you want to be careful not to overpay for inventory, but with the tariff coming you also want to be careful how long you’re willing to honor a quote.
 
-Softer prices and new duties at the same time make quoting hard. Soft spot prices argue against paying up for inventory, while the tariff argues for caution on long quotes. Buy to near-term demand and quote to replacement cost with short validity.
+## How far did lumber prices fall?
 
-Index values are as shown in the FRED data today and may be revised.
+The producer price index for lumber (WPU081) fell from 266.293 in August to 259.750 in September, down 2.5% for the month and 2.6% since June. That puts lumber prices 1.8% *above* September 2024.
+
+Softwood lumber (WPU0811) fell from 263.714 in August to 252.782 in September, down 4.1% for the month and 1.3% *below* September 2024.
+
+For a sense of how much prices can move in a week, JLC reported on September 12 that the price of Western SPF 2x4 for a week ending in August “was $450 per thousand board feet, down 8% from the previous week.”
+
+## Housing starts and building permits
+
+Housing starts (HOUST) rose from a seasonally adjusted annual rate of 1.291 million in August to 1.319 million in September. Building permits (PERMIT) rose from 1.347 million to 1.444 million over the same period.
+
+That puts the annual rate of construction approved in September 125,000 units above the rate of construction actually started (1.444 million less 1.319 million).
+
+*Data note: The price indexes, housing starts and building permits are from FRED. The values are current as of today and may be revised.*
+
+## What we’d do about quotes
+
+In a September 30 update, Trading Economics put the start date for the 10% softwood lumber tariff at October 14 and reported that the tariff would be on top of existing duties “of over 35%.”
+
+Take a $10,000 framing package. If your cost fell in line with the lumber index in September, you’d pay about $246 less for that same package (using the index values before rounding the decline to 2.5%). A move that small in the other direction can be the difference between holding your margin on a quote and giving some of it up.
+
+We’d buy enough lumber to cover near-term demand and base quotes on what it’ll cost you to replace the lumber, even if you already have it in the yard. And with the tariff coming October 14, we’d keep the time those quotes are good for short.

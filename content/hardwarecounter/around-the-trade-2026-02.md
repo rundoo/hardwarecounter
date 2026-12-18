@@ -60,6 +60,34 @@ links:
     take: "Emser Tile's Martel won Best Kitchen & Bath Product at the builder show, a product worth watching for tile requests."
 ---
 
-February was spring buying season. Orgill's Dealer Market in Orlando drew thousands of independents to nearly a million square feet of promotional buying, private label and model stores, and a new Overstock Market. Hardware Connection also looked back at 2025, when 59 hardware stores and home centers changed hands and 88 opened. Paint and Decorating Retailer's Hot Products column rounded out the tools and supplies on offer to contractors. LBM Journal readers said they want AI in their yards but are still working out how to get everyone on board.
+February is spring buying time, and thousands of independents headed to Orlando for Orgill’s Dealer Market. Orgill devoted nearly 1 million square feet to the market, with a focus on promotional buying, private label and model stores. New this year was the Overstock Market.
 
-Demand signals were upbeat on the garden side. Green Profit's coverage of a 2026 outlook study found gardeners spending more time and money, with four in 10 making four to seven trips to independent garden centers, while two nurseries showed how U-pick cut flower fields draw repeat visits. In flooring, a retailer survey found most stores offer financing but rarely use it, and a wholesaler is opening a new Hartford showroom as builder show awards went to tile and flooring makers.
+For those of you still deciding what to buy for spring, we think some of the more encouraging news came from the garden trade.
+
+## How often gardeners come back
+
+*Green Profit* covered a 2026 outlook study that found gardeners are spending more time and money gardening. The number that caught our attention was how often they visit independent garden centers: four in 10 gardeners make four to seven visits.
+
+If you sell lawn and garden products, we’d give some thought to what you’ll have for those customers on their fourth visit, particularly if you’re doing a lot of your promotional buying now.
+
+One idea from a pair of nurseries: U-pick cut flower fields. Both nurseries say letting customers pick their own flowers encourages them to come back.
+
+## Hardware store openings and changes in ownership
+
+In its 2025 recap, *Hardware Connection* counted 88 hardware stores and home centers that opened and 59 that were sold or transferred.
+
+We’d be careful about subtracting the 59 from the 88 to get a sense of how much the industry grew. A store that changed hands may well still be open, and we’d need the number of closures to do that math.
+
+For those of you buying for contractors, *Paint and Decorating Retailer* devoted its Hot Products column to contractor tools and supplies. We’d use the column to check your spring buying list against what contractors have been asking for at the counter.
+
+## Getting buy-in for AI at the lumberyard
+
+*LBM Journal* readers expressed interest in using AI at their yards, though how to get buy-in to use it is still an open question.
+
+If you’re the one at your yard who’s excited about AI, we’d start by asking the staff you’d like to use it which part of their work they’d most like help with. You may find it’s a different part than you had in mind!
+
+## Financing at flooring stores
+
+A retailer survey found that most flooring stores offer financing but rarely use it. If that’s true at your store, we’d start by asking staff how often they bring up financing when they give a customer a quote.
+
+Also in flooring, a wholesaler has plans for a new showroom in Hartford, and tile and flooring makers took home awards at the builder show.

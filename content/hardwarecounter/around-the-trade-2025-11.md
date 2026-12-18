@@ -78,6 +78,30 @@ links:
     take: "A chain cited economic factors for closing five stores, which may bring displaced customers and installers looking for a local flooring source."
 ---
 
-Shoppers are cautious and the data shows it. Consumer sentiment fell to 50.3, Home Depot reported comparable sales up just 0.2% and blamed consumer uncertainty and pressure on housing, and import volumes are forecast to slow through year-end. Even so, the NRF still expects holiday sales to grow 3.7% to 4.2%, with shoppers seeking savings in nonessential categories.
+The National Retail Federation (NRF) is forecasting 3.7% to 4.2% growth in holiday sales, even as consumer sentiment fell to 50.3. Shoppers remain cautious and are looking for ways to save, particularly on nonessential goods.
 
-Below the headlines, the mix is shifting. Remodelers now make up 56% of residential building companies, construction input prices rose again, and consolidation continues with AkzoNobel and Axalta in paint and Boise Cascade buying a New England distributor. Feed stores should note the new report on dependence on China for feed vitamins, and garden centers get a new digital partnership from the Garden Center Group.
+Home Depot reported a 0.2% increase in comparable sales and cited both consumer uncertainty and pressure on the housing market. Import volumes are forecast to slow through year-end.
+
+## How much holiday inventory to buy
+
+We’d be careful about taking that 3.7% to 4.2% and applying it across the board to your holiday purchase orders. If you’re still deciding how much to buy, we’d start with the products your customers can most easily put off buying and see how sales of those products are tracking against last year.
+
+## Remodelers now make up 56% of residential building companies
+
+The mix of businesses in residential construction is shifting. Remodelers now account for 56% of residential building companies, and construction input prices went up again.
+
+The 56% is a share of *companies*, so it tells you little about how much of the spending on materials comes from remodelers. What we’d be curious to see at your store is how much of your contractor business comes from remodelers and how that’s changed over time.
+
+With construction input prices up again, we’d also check what it’ll cost you to replace the materials on any outstanding quotes, particularly the ones you priced a while ago.
+
+## Paint and distribution
+
+Consolidation continues in paint, with deal activity involving AkzoNobel and Axalta. In New England, Boise Cascade bought a distributor.
+
+If you buy from the New England distributor, we’d ask your vendor what, if anything, will change for your store on pricing and delivery.
+
+## For feed stores and Garden Centers
+
+A new report looks at dependence on China for vitamins used in feed. If you run a feed store, we’d ask your vendors which vitamins in the feed you carry come from China and where else they can get them.
+
+For Garden Centers, the Garden Center Group announced a new digital partnership.

@@ -49,6 +49,18 @@ links:
     take: "Eason Horticultural Resources a Kentucky plant broker, is now 100% employee-owned through an ESOP. Founder Jim Eason stays on as chairman."
 ---
 
-February is planning month. The pieces below are about why customers garden and what an independent store can offer that a big box cannot: a place to relax, a community and a reason to come back.
+February is a planning month, so we started this issue with a question we think will help you plan for spring: **Why do your customers garden?**
 
-There is also a look at the growers behind the plants, the new containers on offer for 2025, and an early idea for Mother's Day.
+## A little me time
+
+For customers who garden to get a little time to themselves, we think part of the fun of gardening can start at your Garden Center.
+
+As you plan where all the plants will go this spring, how much space are you leaving for customers to just hang out and relax? We’d set aside some space for that, even for the customer who has all the plants they want (for now!).
+
+Giving customers a place to spend some time on their own or with other gardeners is one of the advantages you have over the big box. You can build a sense of community around your store and give customers a reason to come back well before they need more plants.
+
+## Behind the plants
+
+We also take a look at the growers behind the plants and some of the new containers available for 2025.
+
+And for those of you who are already planning for Mother’s Day, we’ve included an early idea for you.

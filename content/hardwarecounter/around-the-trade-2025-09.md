@@ -78,6 +78,26 @@ links:
     take: "39% of builders cut prices in September, the highest share since Covid. Expect new-build demand to stay soft and lean on remodel work."
 ---
 
-Co-op news set the tone for hardware this month. Do it Best and True Value held their first combined Fall Market, Do it Best reported $4.35 billion in sales and a 10 percent rebate, and Ace signed an exclusive DoorDash deal for same-day delivery. In paint, Diamond Vogel is leaving retail, Sherwin-Williams named Universal Khaki its 2026 Color of the Year, and NHPA released its 2025 Cost of Doing Business Study.
+The biggest news in hardware this month came from the co-ops. Do it Best and True Value held their first combined Fall Market, and Do it Best reported $4.35 billion in sales and a 10 percent rebate. Ace struck an exclusive deal with DoorDash for same-day delivery.
 
-The economy stayed soft. HIRI cut its 2025 home improvement growth forecast to 2.5%, builder confidence held at 32, and building and garden supply store sales fell even as total retail rose. Building material prices kept climbing, so quote carefully and keep your merchandising fresh.
+If you compete with an Ace, we’d take a look at what your customers can now get delivered the same day and how that compares with what you offer (and what you charge for it).
+
+## Paint
+
+Diamond Vogel is getting out of retail, and Sherwin-Williams named Universal Khaki its 2026 Color of the Year.
+
+If you sell paint near a Diamond Vogel store, we’d find out where the contractors who buy there plan to go for paint.
+
+## How’s business?
+
+The economy is still soft. HIRI cut its 2025 home improvement growth forecast to 2.5%, and builder confidence held at 32.
+
+The comparison that stood out to us: **sales at building and garden supply stores were down even as total retail sales were up.** If you’re trying to gauge how well your store is doing, we’d put a lot more weight on how other stores in the trade are doing than on the total retail number.
+
+On that front, NHPA just released its 2025 Cost of Doing Business Study.
+
+## Watch your quotes
+
+Building material prices are still going up, so we’d be careful about how long you commit to a price on a quote. If you’ll need to buy more of a product to fill a contractor’s quote, check what your vendor will charge you for it now, even if you still have some on the shelf at the old cost.
+
+And keep your merchandising fresh. If you’re looking for a place to start in the paint department, give Universal Khaki some space alongside the colors you’d pair with it.

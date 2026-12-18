@@ -11,25 +11,32 @@ sources:
     url: "https://www.greenprofit.com/Article?articleid=27743"
 ---
 
-Monrovia has officially moved its headquarters from California to Dayton, Oregon, Green Profit reported in August 2025. The company's new 750-acre facility "will serve as a central hub for cutting-edge plant trials, breeding work and horticultural technology development." Monrovia said Oregon's Willamette Valley is well suited to testing cold-hardy varieties, which are increasingly in demand, and will let it expand trials on rhododendrons, hydrangeas and roses.
+Monrovia has completed its headquarters move from California to Dayton, Oregon. Green Profit reported in August 2025 that the 750-acre site "will serve as a central hub for cutting-edge plant trials, breeding work and horticultural technology development."
 
-It will continue to run large nurseries in California and Georgia, so it can test plants "from hot and dry to warm and humid."
+If you buy from Monrovia, the headquarters move doesn’t change your current purchase orders. We’d still ask your rep what, if anything, will change about doing business with Monrovia.
 
-## A grower with a retail past
+## More cold-hardy shrubs for northern Garden Centers
 
-A December 2025 Green Profit history by Chris Beytes shows that Monrovia has long had ties to garden centers. Founder Harry Edvig Rosedale, a Danish immigrant who came to the U.S. in 1923, started Rosedale & Deigaard in 1926 on a 10-acre site in Monrovia, California. The firm was incorporated as Monrovia Nursery Co. in 1930. Harry also led Rosedale's Nurseries, a group of retail garden centers run as a partnership with two other men. A 1956 catalog lists six Los Angeles-area locations and touts "Rosedale's Pedigreed Plants," which Beytes calls an early nod to branding.
+For independent Garden Centers in the North, we think the most interesting part of the move is what Monrovia plans to test in Oregon.
 
-Other milestones in the history:
+Demand for cold-hardy varieties is growing, and Monrovia says Oregon’s Willamette Valley is well suited to testing them. The company plans to expand trials of rhododendrons, hydrangeas and roses, so you may have more cold-hardy varieties of all three to choose from.
 
-- In March 1938, Pacific storms washed the nursery away. Harry rebuilt within 18 months.
-- In 1941, Monrovia became the first major U.S. grower to trademark a plant, Pyracantha Rosedale.
-- It used war-surplus tin cans as nursery pots and painted them green, which is where the company's signature green came from.
-- In 1952 it moved to Azusa, California. Harry died in 1956 at 53.
-- Rosedale's stores closed by the early 1970s. In 1974 Armstrong bought the last three.
+Monrovia will continue to operate nurseries in California and Georgia, giving it a range of climates for testing, in the company’s words, "from hot and dry to warm and humid."
 
-## What it means for an independent garden center
+We’d ask your rep which new introductions are coming and what trial data Monrovia has for your region.
 
-- **Cold-hardy shrub selection should improve.** If trials in Oregon lead to more hardy hydrangeas, roses and rhododendrons, northern independents may see better choices.
-- **Ask your rep what is changing.** A headquarters move does not change your order today, but it is a good time to ask about new introductions and regional trial data.
-- **Use the brand story.** A grower that began with retail locations and a pot in a signature color is a story you can tell next to the green pots.
-- **Watch the 100th anniversary.** Monrovia said it is approaching its 100th anniversary. Ask your rep whether centennial promotions are planned.
+## Monrovia’s founder also ran Garden Centers
+
+In a December 2025 history of Monrovia for Green Profit, Chris Beytes traced the company’s ties to Garden Centers back to its founder, Harry Edvig Rosedale.
+
+Rosedale, a Danish immigrant who arrived in the U.S. in 1923, founded Rosedale & Deigaard in 1926 on 10 acres in Monrovia, California. The business incorporated as Monrovia Nursery Co. in 1930.
+
+Rosedale also partnered with two other men to run a group of retail Garden Centers called Rosedale’s Nurseries. A 1956 catalog listed six locations in the Los Angeles area and advertised "Rosedale's Pedigreed Plants." Beytes points to that phrase as an early sign of Rosedale’s interest in branding.
+
+By then, Monrovia had already put the Rosedale name on a plant. Pacific storms destroyed the nursery in March 1938, and Rosedale rebuilt it within 18 months. In 1941, Monrovia became the first major U.S. grower to trademark a plant, Pyracantha Rosedale.
+
+And the green pots? Monrovia used war-surplus tin cans as nursery pots and painted them green. That’s where the company’s signature green came from.
+
+Monrovia moved to Azusa, California, in 1952. Rosedale died in 1956 at age 53. Rosedale’s Nurseries closed in the early 1970s, with Armstrong purchasing the last three stores in 1974.
+
+Monrovia says it’s nearing its 100th anniversary, so we’d ask your rep if the company has any centennial promotions planned. In the meantime, we’d put a little of that history on a sign right next to the green pots, starting with a photo of the founder’s retail Garden Centers if your rep can get you one.

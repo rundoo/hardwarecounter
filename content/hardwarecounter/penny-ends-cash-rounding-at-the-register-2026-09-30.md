@@ -14,41 +14,54 @@ sources:
     url: "https://rundocs.com/help/admin-settings/cash-rounding/"
 ---
 
-Hardware Counter is published by Rundoo. Rundoo is one example below, next to other systems.
+On December 23, 2025, the U.S. Treasury said in its penny FAQ that when businesses don’t have pennies to make change, they “may round the final amount of a cash transaction to the nearest five-cent increment”. The Treasury recommends keeping noncash payments “to the exact cent” and continuing to accept pennies and give them out as change while they’re in circulation.
 
-## What the government has said
+On September 28, 2026, the Senate passed the Common Cents Act by unanimous consent. The bill lets businesses round cash payments up or down to the nearest nickel when they can’t make exact change. It doesn’t apply to checks, credit cards or other noncash payments. [*ABA Banking Journal*] reported September 29 that the House had already approved the Senate’s changes, so the bill went to the President.
 
-The U.S. Treasury's penny FAQ, dated December 23, 2025, says businesses "may round the final amount of a cash transaction to the nearest five-cent increment" when penny change is not available. It recommends rounding only cash payments and says non-cash transactions should continue being priced and processed "to the exact cent." It also says retailers should keep accepting pennies and giving penny change while the coin circulates.
+If you’re running out of pennies at your hardware store, the part we’d be most careful with is **when your POS does the rounding**. You want to calculate sales tax and get the sale total down to the penny, then round the cash payment. If you round the cart total, you’re doing it before you even know how the customer is going to pay!
 
-The Senate passed the Common Cents Act by unanimous consent on September 28, 2026, the ABA Banking Journal reported the next day. As reported, the bill lets cash transactions be rounded to the nearest five cents in either direction when exact change is not available, and says checks, credit cards and other noncash payments are not subject to rounding. The House had already approved the Senate's changes, so the bill now goes to the President.
+## What happens to the sales tax?
 
-## The tax question
+Let’s say the sale comes to $152.01 including tax and you collect $152.00 in cash. Who’s out the penny?
 
-Sales tax is where owners should be careful. Forvis Mazars summarized state guidance from late 2025:
+In Michigan, the seller is. In its December 8, 2025 guidance, Michigan said sellers can round to the nearest nickel after calculating sales tax, and if they round down, they absorb the difference.
 
-- **Michigan** (December 8): sellers may round to the nearest nickel, and rounding is applied after tax is calculated. Sellers that round down absorb the difference.
-- **Texas** (December 1): rounding to the nearest nickel is applied after tax is added.
-- **Utah** (November 10): businesses may pick a method, the method must be clearly disclosed, and it applies only to cash.
-- **Florida** (December 19): tax is computed to the nearest penny regardless of rounding, and the method must be disclosed to customers.
+Forvis Mazars summarized Michigan’s guidance along with guidance from several other states in late 2025:
 
-The common rule is to calculate tax on the exact total first, then round only the cash payment.
+- **Texas (December 1)** allows rounding to the nearest nickel after you’ve added sales tax.
+- **Utah (November 10)** lets you choose how you round, provided you clearly disclose the method to customers and only apply it to cash payments.
+- **Florida (December 19)** requires you to calculate sales tax to the nearest penny regardless of how you round the cash payment. You also have to tell customers about the rounding.
 
-## What your POS has to do
+We’d check your state’s current guidance and talk to your accountant before picking a method. The common thread on sales tax is that you calculate the exact total first and only round the cash payment afterwards.
 
-Whatever system you use, it should round at tender time, not on the cart. It should leave card, check and charge sales exact, record the rounding in its own account so the drawer balances, and not change the tax.
+## Where to set up rounding in your POS
 
-Rundoo's cash rounding is set per location in Admin, under Locations, General. The strategy is Off, Nearest, Round up or Round down. The sale total always shows to the penny, and when staff choose Cash a "Cash Rounding" line appears above the total. Rundoo's documentation gives an example: a $152.01 sale lands at $152.00 on Nearest or Round down, and $152.05 on Round up. Only cash rounds, tax is figured on the exact pre-round subtotal, and each adjustment is tracked in its own account.
+We’ll use Rundoo as an example (Rundoo publishes Hardware Counter). If you’re on another system, the thing to look for is rounding at the **tender** stage, ie when your staff selects how the customer is paying.
 
-Because it is per location, a five-store owner turns it on five times.
+In Rundoo, go to **Admin > Locations > General**. Cash rounding is a setting for each location, so if you have five stores and want to turn it on at all five, you’ll have to turn it on five times.
 
-## Choosing a strategy
+Your options are Off, Nearest, Round up and Round down. Rundoo always shows the sale total down to the penny. When you select cash, you’ll see an additional line just above the total called “Cash Rounding”.
 
-Nearest is the neutral choice. Round down costs you a few cents per cash sale. Round up can draw complaints. Whichever you pick, post a sign, since disclosure is a theme in Utah and Florida's guidance.
+Here’s what you’d collect on that $152.01 sale, using the example from Rundoo’s documentation:
 
-## Checklist
+- **Nearest**: $152.00
+- Round down: $152.00
+- Round up: $152.05
 
-- Check your state's current guidance with your accountant.
-- Pick a strategy per location and post a sign.
-- Test a cash sale ending in each digit.
-- Confirm the drawer closeout shows the rounding account.
-- Train staff to say it out loud: cash rounds, cards do not.
+If the customer pays by card or check, or puts it on their charge account, it’s $152.01.
+
+Rundoo calculates sales tax on the exact subtotal before rounding and records the rounding adjustments in a separate account. When you close your drawer, that account should explain the difference between the exact totals on your cash sales and what you actually collected.
+
+## Which way should you round?
+
+Where you have a choice, we’d go with **Nearest**. It’s the neutral option. Always rounding down costs you a little on each cash sale that needs rounding, and we’d expect some complaints if you always round up, eg asking a customer for $152.05 when they can see the total is $152.01.
+
+Whichever way you go, we’d put a sign at the counter explaining how you round. Utah and Florida both specifically address disclosure in their guidance.
+
+## Before you go live
+
+1. Check your state’s latest guidance with your accountant.
+2. Choose a rounding method for each location and post the sign.
+3. Test cash sales with totals ending in every digit from 0 through 9. Try that $152.01 sale by card, check and charge account too, and make sure it stays $152.01.
+4. Close the drawer and check that the differences on the cash sales show up in the rounding account and your sales tax hasn’t changed.
+5. Have your staff practice explaining it out loud. If you picked Nearest, all they need to tell the customer is that when you’re out of pennies, cash payments round to the nearest nickel and card payments don’t round at all.

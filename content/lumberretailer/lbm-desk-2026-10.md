@@ -67,6 +67,23 @@ links:
     take: "Commerce lowers combined duties on Canadian softwood lumber from about 35.16% to 24.75%."
 ---
 
-Duties and costs drove the month. Commerce cut the combined duty on most Canadian softwood lumber to 24.75 percent, though the 10 percent Section 232 tariff remains. Builder confidence fell to 29, the lowest since June 2012.
+Commerce lowered the combined duty on most Canadian softwood lumber to 24.75%. The 10% Section 232 tariff is still in effect, so for lumber subject to both, the total is 34.75% (24.75% + 10%).
 
-Growth continued at the yard level. R.P. Lumber opened its 100th store in Monmouth, Ill., Builders FirstSource opened a 185,000-square-foot facility in Bennett, Colo., UFP bought Apache Products for about $27 million and BlueLinx expanded Fiberon decking to 34 locations. Builders FirstSource's Q3 net income fell to $60.4 million.
+Builder confidence fell to 29, the lowest it’s been since June 2012.
+
+For an independent lumber yard, we’d separate the decision of what to pay for your next load from the decision of how much to buy. On price, ask your vendor how much of the duty reduction you’ll see on your next purchase order. On quantity, we’d put more weight on what your builders are doing with the quotes you’ve already given them than on the national confidence number. How many of those jobs are they going ahead with?
+
+## R.P. Lumber hits 100 stores
+
+R.P. Lumber opened its 100th store in Monmouth, Ill., and Builders FirstSource opened a 185,000-square-foot facility in Bennett, Colo.
+
+A couple other expansions we’re following at *Lumber Retailer*:
+
+- UFP bought Apache Products for about $27 million.
+- BlueLinx expanded distribution of Fiberon decking to 34 locations.
+
+If you sell Fiberon, we’d check whether the BlueLinx location serving your yard is one of the 34. If it is, you’ve got a question for BlueLinx that goes back to how much inventory to buy: How quickly can they get you the decking you don’t keep in stock?
+
+## Builders FirstSource earnings
+
+Builders FirstSource’s Q3 net income fell to $60.4 million.

@@ -49,6 +49,22 @@ links:
     take: "AmericanHort's Impact Washington fly-in sold out for the first time, with 140 participants and more than 220 meetings on Capitol Hill."
 ---
 
-October is trend season. Monrovia and Garden Media Group both released their next-year views. Monrovia says gardeners want places to relax and lower stress, and Garden Media Group points to simplicity, mindfulness and connection.
+October is trend season, and both Monrovia and Garden Media Group have released their takes on what gardeners will want next year.
 
-The rest is a mix of old and new. A Baltimore greenhouse celebrates 150 years, a Raleigh-area tour shows five different garden center styles, a new design-forward store opens in a year, and a consultant warns independents about shopping inside AI chat.
+Monrovia sees gardeners wanting to create spaces where they can relax and reduce stress. Garden Media Group sees a desire for simplicity, mindfulness and connection.
+
+We’d be curious to walk through your garden center with Monrovia’s forecast in mind. If a customer came in wanting to make a spot in the garden where they could sit and relax, could you show them one? If you’re planning your displays for next year, we’d put one of those spots on the list (and let customers sit there!).
+
+## 150 years in Baltimore and a tour around Raleigh
+
+A greenhouse in Baltimore is celebrating 150 years, and a tour in the Raleigh area showed off five very different styles of garden center. We also got a look at plans for a new store with a particular emphasis on design. It’s slated to open in a year.
+
+What we like about seeing five different approaches to running a garden center in the same area is that you can take a little from each. We’d start with how each store uses its space. Where would you have room to put that spot to sit and relax, and what would you have to move to make room for it?
+
+## Checking out inside an AI chat
+
+A consultant warned independent stores about the prospect of customers doing their shopping right inside an AI chat.
+
+The part we’d pay attention to is where the customer checks out. If a customer asks an AI tool what to plant in that spot in the garden and then goes to your website, you still get to show them what you carry. If they can buy the plants without ever leaving the chat, how does your store get into the mix?
+
+We’d try it from the customer’s side. Describe a spot in your own garden, ask what to plant there and then ask where you can buy those plants locally. Does your garden center come up?

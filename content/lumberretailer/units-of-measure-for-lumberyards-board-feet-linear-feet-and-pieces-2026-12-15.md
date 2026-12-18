@@ -13,34 +13,40 @@ sources:
     url: "https://rundoo.ai/switch/spruce/"
 ---
 
-Rundoo is one example below, next to other systems.
+You buy a bunk or bundle from the mill, count the pieces on the rack and quote a contractor by the linear foot or the board foot. If your yard software gives you one unit of measure per product, you’re doing the conversions in your head and both your count and your margin can drift.
 
-## The same stick, three units
+When you compare systems, we’d ask each software vendor to show you **one product you buy in one unit, stock in another and sell in yet another**. We looked at how Rundoo handles this and found a few things we’d want to check in any system, including Rundoo.
 
-A yard buys a bunk or a bundle from the mill, counts pieces on the rack and quotes a contractor by the linear foot or the board foot. If software forces one unit everywhere, someone does the conversion in their head, and that is where counts and margins drift. The test for any system is whether one product can be bought in one unit, stocked in another and sold in a third.
+## What you set up once vs. once per product
 
-## How Rundoo sets it up
+In Rundoo you define a unit of measure once for the whole company. You give it a name, a short abbreviation and, if you’d like, some notes. Rundoo’s documentation gives EA, BOX, GAL and Board Foot as examples, and its lumber comparison pages list BF and MBF.
 
-In Rundoo, units of measure are defined once for the company. Each has a name, a short abbreviation and optional notes. The documentation's examples include EA, BOX, GAL and Board Foot, and its comparison pages for lumber list BF and MBF.
+The *conversion* goes on the product’s Settings tab. You tell Rundoo how much of the stocking unit you get in each alternate unit, and that conversion applies to that product only.
 
-The conversions are set per product, on the product's Settings tab. A conversion says how an alternate unit relates to the stocking unit, and defining one on a product does not create the rule anywhere else. Each product also gets defaults for five flows: stocking, pricing, sale, order and transfer. Each default starts at the product's base unit and can be changed per flow.
+Rundoo’s documentation uses wire on a roll as an example. You buy it by the roll, stock it by the foot and sell it by the foot. On that product you set **1 ROLL = 500 FT**. When you receive a roll, Rundoo adds 500 feet to your on-hand count and at checkout your staff enters the exact footage cut. You haven’t told Rundoo that every roll of anything you buy has 500 feet on it.
 
-The documentation's cut-to-length example uses wire on a roll. The product is ordered by the roll, set to 1 ROLL = 500 FT, and stocked and sold by the foot. Receiving one roll adds 500 feet to on-hand, and the cashier types the exact footage cut. The same setup fits other products that arrive in one unit and leave in another. Check it on your own pieces and lengths.
+Each product has 5 default units, one each for stocking, pricing, sales, purchase orders and transfers. All 5 start out as the product’s base unit and you can change each independently.
 
-## Fractions and the cart
+The wire example fits other products that arrive in one unit and leave in another. We’d have the vendor walk through the math with your own pieces and lengths.
 
-Two details are easy to miss. Selling a fraction, such as 2.25 feet, needs Allow decimal quantities, and that switch is on the product's Inventory tab, not the Settings tab. And a toggle called Allow separate pricing unit selection in sales cart lets a cashier choose which unit the price refers to when the line is rung up. It is off by default.
+## What your staff can enter at the counter
 
-Rundoo also has tally products, described in its documentation as the setup for things "cut to size, piece by piece, and priced by the foot or the square foot," where Rundoo does the math and keeps each piece on the ticket.
+Say you cut 2.25 feet for a customer. In Rundoo, to sell the 2.25 feet you need to turn on **Allow decimal quantities** on the product’s *Inventory* tab (not the Settings tab where you put the conversion).
 
-## Units when you switch systems
+If you want your staff to be able to choose a pricing unit different from the sale unit as they enter a line, turn on **Allow separate pricing unit selection in sales cart**. It’s off by default.
 
-Units are often the hardest part of a migration. Rundoo's Spruce page lists units of measure, base, sell, price and receive, among the data it can bring over. Its BisTrack page says something different: contractor price tiers, units of measure and jobs "are set up with your implementation manager rather than imported." Ask any vendor, including this one, which of your units will come across and which you will rebuild.
+Rundoo also documents a setup it calls *tally products* for products that are “cut to size, piece by piece, and priced by the foot or the square foot,” and Rundoo does the math while keeping the detail for each piece on the ticket.
 
-## What to ask
+## Which units come over when you switch?
 
-- Can one product be ordered, stocked, priced and sold in different units?
-- Is the conversion per product or global?
-- Can a cashier sell a cut length by typing a decimal?
-- Can the price unit differ from the sale unit on one line?
-- Do the units on your old system import, or are they rebuilt by hand?
+Units of measure are often the hardest part of switching yard software, and even if you’ve picked the system you’re switching *to*, the answer depends on which system you’re switching *from*.
+
+Rundoo’s Spruce page lists units of measure among the data it can import, specifically base, sell, price and receive. On its BisTrack page, Rundoo says contractor price tiers, units of measure and jobs “are set up with your implementation manager rather than imported.”
+
+Here’s what we’d ask any vendor, Rundoo included:
+
+1. Can you show us how to buy, stock, price and sell the same product in different units?
+2. If we change the conversion on that product, does it change anywhere else?
+3. Can our staff enter 2.25 feet at checkout for a piece we cut to length?
+4. On a single line, can we price by a different unit than we sell by?
+5. Which units will you import from our current system and which will we have to set up again by hand?

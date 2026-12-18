@@ -49,6 +49,18 @@ links:
     take: "Seed Your Future's Round-Up at the Register campaign raised more than $5,000 in 2025 and aims to double it."
 ---
 
-March's issue had a garden center sale with a public-garden twist. Powell Gardens, a prairie-focused botanical garden near Kansas City, bought Colonial Gardens, a DCA Outdoor holding. DCA filed for Chapter 11 in February 2025.
+Powell Gardens, a prairie-focused botanical garden near Kansas City, bought Colonial Gardens, one of DCA Outdoor’s holdings. DCA filed for Chapter 11 bankruptcy in February 2025.
 
-Two columns look at AI in retail, one testing it on an employee handbook and the other warning against overstuffed machine-made email. Plant pitches focus on fall perennials, unique shrubs and natives.
+What caught our attention about this garden center sale, and why we’re covering it in our March issue, is who bought it. A public garden is getting into the garden center business!
+
+For those of you who sell natives, we’re curious how much of Powell Gardens’ focus on the prairie will carry over to what Colonial Gardens stocks and how its staff helps customers decide what to plant at home.
+
+## Beyond the mum
+
+If you’d like to give your customers more to choose from in the fall than mums, we make the case for a few fall perennials in this issue. We’ve also got some pitches for unique shrubs and natives.
+
+## AI in the garden center
+
+Of the two columns we have on using AI in retail this month, we’d start with the one on a job you may have been putting off: working on your staff handbook. Our columnist put AI to the test on an employee handbook.
+
+The other is a word of caution for those of you using AI to write emails to customers. It’s super easy to cram a ton of information into an email when you don’t have to write it all yourself. Your customers still have to read it.

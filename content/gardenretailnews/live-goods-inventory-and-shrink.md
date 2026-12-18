@@ -14,35 +14,43 @@ sources:
   - title: "Inventory counts (Rundoo Rundocs)"
     url: "https://rundocs.com/help/inventory/inventory-counts/"
 ---
-Hardlines sit still. Live goods do not. A bench of perennials in August is a different count than it was in May, and some of the difference is shrink: dead plants, plants that walked, plants someone forgot to write off.
 
-## What the trade writers said
+After a big Mother’s Day weekend, Petitti Garden Centers used to have 40 to 50 carts of extra material out back. With a new inventory system, that was down to two or three carts.
 
-Leslie Finical Halleck, writing in 2013 about her years as general manager at North Haven Gardens in Dallas, put it directly: "Preventing loss is also a big factor in your turn rate." Her POS let her track discrepancies between "what I'd ordered, what sold and what was missing," and she noted that not all staff will write off every plant they pitch into the compost pile.
+In 2019, *Garden Center* reported that Petitti’s old software “jumbled up inventory when it batched overnight,” so the cycle counts staff did the next day were off.
 
-In 2019 Garden Center reported that Petitti Garden Centers had struggled with software that "jumbled up inventory when it batched overnight," so cycle counts were wrong the next day. The magazine said Petitti used to have 40 to 50 carts of extra material in the back after a big Mother's Day weekend, and with its new system that fell to two or three carts.
+Leslie Finical Halleck wrote in 2013 about her years as general manager of North Haven Gardens in Dallas. “Preventing loss is also a big factor in your turn rate.” She used her POS to compare “what I'd ordered, what sold and what was missing,” and found that some staff would toss plants in the compost without ever writing them off.
 
-## Practical rules
+## When to count the perennial bench
 
-- Count a little every week, by category, not everything once a year.
-- Make write-off a one-tap action at the bench, with a reason.
-- Review variance by vendor and category, not by item.
-- Count after the rush, when the tables are thin.
-- Know your sell-through before you reorder.
+Unlike hardlines, live goods won’t sit still for you. Counting the perennial bench in August is a (way) different undertaking than counting it in May, and if you only count once a year in August, you’ve missed your chance to use what you learned to decide how much to buy in May.
 
-## One example: Rundoo
+We’d count part of the yard every week, one category at a time. **Count right after a rush**, while the tables are thin and you still have time to figure out how much of what you bought actually sold before you place your next purchase order.
 
-Rundoo's Rundocs describe two kinds of count. A Full count is a store-wide walk. A Cycle count covers one aisle, vendor or department on a regular cadence, without zeroing out the rest of the catalog. You can run counts on the web POS or continue them in the aisle on the mobile app.
+The difference between what your POS says you have and what’s actually on the bench is shrink. Maybe a plant died and no one wrote it off, maybe someone stole it. If both show up as a missing plant when you count, it’s pretty hard to tell which happened.
 
-Three details from the Rundocs matter for a nursery. Entering counts does not change on-hand: nothing adjusts until someone clicks Complete, which also writes a journal entry for the dollar variance. Marking the remainder as 0 writes uncounted products down to zero when you commit, so use it only for a real full walk. And if two staff save the same row at once, the last save wins, so split people by section.
+So we’d make it possible for staff to write off a plant in one tap right at the bench and record why they’re writing it off. Then when you review the differences (ie, variances), look at them by vendor and by category rather than going plant by plant.
 
-The Rundocs also describe a setting that warns when a sale would take on-hand negative. It warns and does not block, which helps when a count lags behind what was sold.
+## How to count without closing the yard
 
-## A schedule
+Rundoo is one example. Its documentation, Rundocs, describes two types of counts:
 
-1. Pick the departments with the fastest turn. Cycle count those monthly.
-2. Hand each counter a section, not the whole yard.
-3. Complete the count the same day.
-4. Look at the biggest dollar variances first.
+- A **full count** is a walk of the entire store.
+- A **cycle count** is a count you do regularly of, say, one aisle, one vendor or one department without zeroing out the rest of your catalog.
 
-Shrink on living inventory will never be zero. The goal is to see it early enough to change what you buy.
+You can start a count in the web POS and pick it back up in the aisle on the mobile app. A few details we’d pay particular attention to in a nursery:
+
+1. **Entering a count doesn’t change your on-hand quantity yet.** Once you click *Complete*, Rundoo adjusts the quantities and writes a journal entry for the dollar variance.
+2. Save “Marking the remainder as 0” for when you’ve actually walked the whole store. When you commit the count, that option writes down everything you didn’t count to zero, including all the plants you had no intention of counting that day!
+3. If two staff members save counts on the same row, the last save wins. Give each person a separate section of the yard.
+
+Rundocs also describes a setting that warns staff at checkout if a sale would take the on-hand quantity below zero. It doesn’t block the sale, so if your count is running a bit behind sales, you can still check out the customer.
+
+## A schedule we’d start with
+
+1. Pick your fastest-turning departments and put each on a **monthly cycle count**. Spread those counts across the weeks of the month.
+2. Give each person doing the count a section, not the whole yard.
+3. Complete the count the same day you start it.
+4. Review the largest dollar variances first, grouped by vendor and category.
+
+You’re never going to get shrink on live goods down to zero. What we’d want to know, while there’s still time to change what we buy, is how much of that perennial bench went home with customers and how much went in the compost.

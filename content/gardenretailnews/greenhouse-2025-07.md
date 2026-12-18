@@ -55,6 +55,10 @@ links:
     take: "Target named floral vendor LiveTrends its Food & Beverage Business Partner of the Year. A reminder that grocers put floral under produce."
 ---
 
-July is the time to look at your own store with fresh eyes. This month's pages cover first impressions, a family-run New Jersey garden center that keeps growing, and a plant-health section that does not have to be called the chemical aisle.
+This month we look at the first impression your garden center makes on customers, visit a family-operated garden center in New Jersey that keeps expanding and take a look at the section of your store devoted to plant health. (It doesn’t have to be called the “chemical aisle”!)
 
-There are also back-office ideas: build next spring's email campaigns now, get more from the POS you already own, and plan which fall buying shows to attend.
+We think July is a good time to take a fresh look at your own store. We’d start at the entrance and walk through the garden center as if you’d never been there before. What’s the first thing you notice? And if you came in for help with a sick plant, where would you go?
+
+We’ve also got a few ideas for the back office. You can start building next spring’s email campaigns now, and we’ll look at how you can get more out of the POS system you already have.
+
+While you’ve got the calendar out, take a look at the fall buying shows and decide which ones you’d like to attend.

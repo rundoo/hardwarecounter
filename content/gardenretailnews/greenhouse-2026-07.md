@@ -49,6 +49,16 @@ links:
     take: "Jennifer Neujahr and Ted Buis launch Next Step Solutions, a growth accelerator for horticulture and ag tech companies."
 ---
 
-July's issue had a useful survey for spring planning. Thumbtack's 2026 Curb Appeal Report says homeowners are moving from resale-ready yards to spaces that fit how they live, and about two-thirds are updating plants or greenery.
+Homeowners are thinking less about what will help them sell their house and more about how they’d like to use their yard day to day, according to Thumbtack’s 2026 Curb Appeal Report. About two-thirds of homeowners are making changes to the plants or greenery in their yards.
 
-The rest covers new products for 2027 from Ball FloraPlant and Espoma, three consultants' advice to treat your website like a parking lot, and a nursery owner using AI on financial decisions.
+Of the stories in July’s issue, we think you’ll find this survey particularly useful as you plan for spring. With that many homeowners looking to change what’s growing in their yards, we’d give some thought to how you and your staff find out what customers want to do out there on a typical day.
+
+## New products for 2027
+
+We also take a look at what’s new for 2027 from Ball FloraPlant and Espoma.
+
+## Treat your website like your parking lot
+
+That’s the advice three consultants have for Garden Center owners in July’s issue. We’d start by thinking about what you look for when you pull into your parking lot and how often you give your website that same once-over.
+
+Also in July’s issue, a nursery owner shares how they’re using AI to help make financial decisions.

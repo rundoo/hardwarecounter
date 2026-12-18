@@ -78,6 +78,21 @@ links:
     take: "A Numerator survey found 80% of shoppers worry about tariffs and 76% expect to change how they shop. Sales, coupons and U.S.-made alternatives are what they will look for."
 ---
 
-April was about tariffs. A 90 day pause on most of them came days after they were announced, but China's rate rose to 125%, and surveys showed shoppers and builders already adjusting. Builders reported suppliers raising prices an average of 6.3%, and retailers were warned that March sales were helped by customers stocking up early.
+Tariffs dominated April, and just days after the rollout, most of the tariff measures were suspended for 90 days. The exception was China, where the tariff rate went up to 125%.
 
-The useful reading for a store owner is on the floor. A Hardware Connection contributor tracked out-of-stock rates and inventory per square foot to find missed sales, a garden columnist urged owners to stay on fundamentals, and Do it Best placed the first trade on a new Southern Yellow Pine futures contract. Paint saw price-led growth at Sherwin-Williams, and a Harvard projection still has repair and remodel spending reaching a record by early 2026.
+Surveys of both customers and builders showed they’d already changed their buying habits. Builders reported that their vendors had raised prices by an average of 6.3%.
+
+Retailers got a word of caution about March sales figures: customers buying early to stock up had given March sales a boost.
+
+## How much would you have sold anyway?
+
+If you had a particularly good March, we’d be curious how much of what you sold in March you would have sold in April or May had your customers not been stocking up. And as you look at your own sales growth, there’s the question of how much more product you sold vs. how much more you charged for it. At Sherwin-Williams, pricing drove the growth in paint sales.
+
+We liked a Hardware Connection contributor’s analysis of what you can learn about the sales you *didn’t* make from data you can gather right on your store floor. The contributor tracked out-of-stock rates and inventory per square foot to identify where the store was missing out on sales.
+
+A garden columnist advised owners to get back to the fundamentals. We’d put checking your out-of-stock rates pretty high on that list, particularly if your customers spent March stocking up.
+
+## Elsewhere around the trade
+
+- Do it Best placed the first trade in the new Southern Yellow Pine futures contract.
+- Harvard projects that spending on repairs and remodeling will reach a record high in early 2026.

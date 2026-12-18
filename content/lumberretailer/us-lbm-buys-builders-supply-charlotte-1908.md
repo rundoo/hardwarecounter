@@ -9,16 +9,32 @@ sources:
     url: "https://www.hbsdealer.com/us-lbm-makes-splash-carolinas"
 ---
 
-US LBM has acquired Builders Supply Company in Lancaster, South Carolina, HBSDealer reported on May 13. The company has served the greater Charlotte market since 1908 and, according to the report, offers one of the largest lumber and millwork inventories in the Carolinas. Its products range from framing material and engineered wood to window and door distribution and installation services.
+US LBM has acquired Builders Supply Company of Lancaster, South Carolina, HBSDealer reported May 13. The yard has served the greater Charlotte market since 1908, and US LBM plans to use it to serve more national production builders around Charlotte and expand into Columbia, South Carolina.
 
-President Greg Gregory, who says the company has been in his family for four generations, will continue to run day-to-day operations. LBM-Network's Jim Enter advised Builders Supply Company on the deal. HBSDealer added an editor's note that earlier in the week SBSI acquired three locations of a similarly named Builders Supply Co. in Tennessee, which is a separate entity.
+Builders Supply Company president Greg Gregory said his family owned the business for four generations. He’ll continue to run the yard day to day. Jim Enter of LBM-Network advised Builders Supply Company on the deal.
 
-US LBM says the purchase is about production builders. John Merritt, the company's Southeast regional vice president, said, "There is a clear strategic need to serve the national production builder segment in the Charlotte market." CEO L.T. Gibson said, "Production builder activity continues to grow south and west of Charlotte, and Builder Supply Company's location provides a strong position to serve that demand. It also creates an opportunity to extend our reach into Columbia, SC." He called Columbia a key white space market for US LBM. Based in Atlanta, US LBM now has over 450 locations.
+*Note: If you thought you’d already read about this sale, HBSDealer pointed out that earlier in the week SBSI bought three Tennessee locations of Builders Supply Co. That’s a different business from the one in Lancaster.*
 
-What it means for an independent yard:
+## Why Lancaster?
 
-Notice what the buyer says it wants: a way to serve national production builders in the Charlotte market, a location in the path of growth and a route to Columbia, which it calls a "white space" market. A yard founded in 1908 with one of the largest lumber and millwork inventories in the Carolinas, plus installation services, gives it that.
+John Merritt, US LBM’s Southeast regional vice president, put it pretty plainly: “There is a clear strategic need to serve the national production builder segment in the Charlotte market.”
 
-For independents in the Carolinas, the consequence is more competition for the same builders. If you serve production builders, you will compete with a national company with over 450 locations. If you serve custom builders and remodelers, your edge is local knowledge and a direct relationship with the owner.
+US LBM CEO L.T. Gibson explained where Lancaster fits in:
 
-For owners thinking about succession, this is a four-generation family company that sold and kept its president running the yard, with an industry advisor on the deal. If you are not selling, know the buyer's map. US LBM names Columbia as a market it wants to reach, so if you are in that area, expect it to call on your customers.
+“Production builder activity continues to grow south and west of Charlotte, and Builder Supply Company's location provides a strong position to serve that demand. It also creates an opportunity to extend our reach into Columbia, SC.”
+
+Gibson described Columbia as a key “white space” market for US LBM.
+
+We think what US LBM bought in Lancaster is as interesting as where it bought it. According to HBSDealer, Builders Supply Company stocks one of the largest lumber and millwork inventories in the Carolinas. The yard sells framing material and engineered wood, and it both distributes *and installs* windows and doors.
+
+## Who’s competing for your builders?
+
+If you supply national production builders south and west of Charlotte, the Atlanta-based company you’re now competing with has over 450 locations nationally. And the person running its Lancaster yard is the same person who ran it when his family owned it.
+
+We think independent yards that do most of their business with custom builders and remodelers still have an edge in how well you know the local market and the fact that your customers can call you, the owner, directly.
+
+If you’re in Columbia, we’d expect US LBM to start calling on your customers. Even if you have no interest in selling your yard, we think it’s worth knowing where the buyers want to be next. In Columbia’s case, Gibson told you outright.
+
+## A sale with the president staying on
+
+If you’re thinking about succession, the Lancaster deal gives you an example of how another family handled it after four generations. The family brought in an industry advisor, sold to a national company and kept Gregory in charge of daily operations.

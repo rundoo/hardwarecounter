@@ -12,40 +12,54 @@ sources:
   - title: "Product prices (Rundoo Rundocs)"
     url: "https://rundocs.com/help/pricing/product-prices/"
 ---
-A petunia arrives from the grower by the flat. A customer buys it as a single pack, a 6-pack or the whole flat, and wants a lower price per plant on the flat. If your POS makes each of those a separate item, you now have three records for one plant, three counts that drift apart, and a cashier who has to guess which barcode to scan.
 
-The fix is units of measure, and it is worth an afternoon in January before the spring order comes in.
+Your grower ships you petunias by the flat, you sell them by the single pack, the 6-pack or the whole flat, and a customer buying the whole flat expects to pay a little less per plant.
 
-## The idea
+If you set up each of those options as a separate product in your POS, you now have 3 inventory counts for 1 plant. Those counts can get out of sync, and at checkout your staff has to figure out which barcode to scan.
 
-Buy in one unit, count in another, sell in several. A good setup has one product with one stock number. Everything else is a conversion.
+We’d spend a January afternoon before you place your spring purchase order setting up **units of measure** for your biggest sellers. The goal is to have 1 product with 1 stock number, regardless of how many ways you sell it.
 
-A 2018 Garden Center advertorial for Rapid Garden POS describes the goal this way: sell items "using variable units of measure (for example, 6-pack, half flat, or full flat) without having to create separate items for each unit." That is a vendor's marketing copy, but it names the right test. Ask any system you are considering to show you a half flat sold from a stock of full flats.
+## Buying by the flat, counting by the pack
 
-## Questions to ask
+You can buy a product in one unit, count it in another and sell it in several others. We’d pick the unit you use to count what’s on the bench as your stocking unit, then tell your POS how many of those units are in each of the other pack sizes.
 
-- Is the conversion set per product, or once for the whole store?
-- Can the order unit differ from the stocking unit and the sale unit?
-- Can the price per plant drop at a quantity, such as a full flat?
-- Can staff sell a fraction, such as a half flat, without a workaround?
-- Does mix and match work, meaning a customer fills a flat with several varieties?
+Garden Center ran an advertorial for Rapid Garden POS back in 2018 that described “using variable units of measure (for example, 6-pack, half flat, or full flat) without having to create separate items for each unit.”
 
-That last one is the hard one. Ask for a demonstration, not a yes.
+That’s marketing copy from a POS vendor, so here’s what we’d ask the vendor to show us: **Start with a full flat in stock, sell half a flat and show us how many packs are left in inventory.**
 
-## One example: Rundoo
+## What to ask your POS vendor
 
-Rundoo's Rundocs describe a base unit of measure for every product, plus alternate units that convert back to it. You define the units your store uses once, then set conversions on each product. A conversion on one product does not create the rule anywhere else. Each product also has defaults for stocking, pricing, sale, order and transfer.
+- Can you set how many packs go in a flat separately for each product, or does that conversion apply to the whole store?
+- Can you buy by the flat if you stock by the pack? Can you also sell by the flat if you stock by the pack?
+- If you give customers a price break for buying a whole flat, can you set the price per plant to drop when they buy that quantity?
+- Can your staff enter half a flat at checkout without a workaround?
 
-The Rundocs give a break-pack example: buy by the box, stock and sell by the sleeve, so receiving one box adds the right number of sleeves to on-hand with no second SKU. The same pattern would apply to buying a flat and selling cells or packs, though the Rundocs example uses boxes and sleeves, so set up your own conversions and test them. Quantity breaks live under alternate pricing on the product, and decimal quantities are a switch on the product's Inventory tab. A separate toggle lets a cashier pick a different pricing unit in the cart.
+The hardest one is **mix and match**. If you let customers fill a flat with multiple varieties, ask the vendor to check out a customer buying a flat that way, then show you the inventory count for each variety. We wouldn’t settle for a verbal yes on this one.
 
-For mix and match flats, ask for a demonstration, as you would with any system.
+## How it works in Rundoo
 
-## Setting it up
+As an example, Rundoo’s documentation (Rundocs) describes a base unit of measure for every product. You define the units once for your store, but you set the conversions from alternate units to the base unit separately for each product. So if you tell Rundoo how many packs are in a flat of petunias, that rule won’t carry over to anything else.
 
-1. List the units you really sell: cell, 4-inch, quart, 6-pack, flat, yard, bag.
-2. Pick the stocking unit that matches how you count on the bench.
-3. Set conversions on your ten biggest sellers first and ring a test sale of each.
-4. Check that receiving a flat adds the right number of units.
-5. Add a price break at the flat quantity if you discount it.
+For each product you can set a default unit for stocking, pricing, sales, purchase orders and transfers.
 
-If the counts are right after a week of real selling, copy the pattern to the rest of the catalog.
+The break-pack example in Rundocs is a product you buy by the box, stock by the sleeve and sell by the sleeve. When you receive 1 box, the number of sleeves you have on hand goes up by however many sleeves are in the box. No second SKU needed.
+
+Buying by the flat and selling by the cell or pack follows the same pattern, but the example in Rundocs is boxes and sleeves. You’ll need to set up and test your own conversions for the plants you sell.
+
+A few settings to look for:
+
+- **Quantity breaks** are under alternate pricing on the product.
+- To allow decimal quantities (eg, half a flat), look for the switch on the product’s Inventory tab.
+- There’s a separate toggle to let staff choose the pricing unit in the cart.
+
+For mix-and-match flats, we’d ask Rundoo for the same demonstration we’d ask of any other POS vendor.
+
+## What we’d do that January afternoon
+
+1. Make a list of the units you use in your store, eg, cell, 4-inch, quart, 6-pack, flat, yard and bag.
+2. Pick the stocking unit for each product based on how you count it on the bench.
+3. Set up the conversions for your 10 biggest sellers and check out a test sale for each.
+4. Receive a flat and check that the count went up by the right number of cells or packs.
+5. If you discount whole flats, set the quantity price break and check what the customer pays per plant.
+
+Give those 10 products a week of real selling, then go out to the benches and count them. If the counts match what’s in your POS, follow the same steps for the rest of your catalog.

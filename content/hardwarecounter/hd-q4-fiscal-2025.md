@@ -13,7 +13,11 @@ sources:
     url: "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/reports-and-presentations/quarterly-earnings/hd-4q25-transcript.pdf"
 ---
 
-Home Depot ended fiscal 2025 with almost no growth in comparable sales. What growth there was came from higher prices, not more customers, and the company says its tariff price increases are mostly finished.
+Home Depot’s comparable sales grew 0.4% in Q4 and 0.3% for all of fiscal 2025. Higher prices accounted for the growth. In Q4, the average ticket was up 2.4% and comparable transactions were down 1.6%.
+
+Home Depot is also just about done raising prices to cover tariffs. Billy Bastek, head of merchandising, said, "we're mostly done with tariff-related pricing actions as it relates to the impacts back to April."
+
+## Home Depot’s Q4 fiscal 2025 results
 
 | Metric | Q4 fiscal 2025 |
 |---|---|
@@ -25,18 +29,22 @@ Home Depot ended fiscal 2025 with almost no growth in comparable sales. What gro
 | Adjusted EPS | $2.72 vs. $3.13 |
 | Fiscal 2026 guidance | Sales +2.5% to 4.5%, comps flat to +2.0% |
 
-Monthly comps were -0.2% in November, +0.1% in December and +1.3% in January. Full-year comps were +0.3%.
+Comparable sales picked up each month of the quarter, from down 0.2% in November to up 0.1% in December and up 1.3% in January.
 
-## What they said about the Pro customer and demand
+Home Depot’s Pro business had positive comparable sales and did better than DIY, with particular strength in gypsum, wire, concrete and plumbing. CEO Ted Decker cited "ongoing consumer uncertainty and pressure in housing." And while the number of sales over $1,000 grew 1.3%, Bastek said, "larger discretionary projects remain under pressure."
 
-Pro posted positive comps and outperformed DIY, with strength in gypsum, wire, concrete and plumbing. CEO Ted Decker said results reflected "ongoing consumer uncertainty and pressure in housing." Billy Bastek, the head of merchandising, said "larger discretionary projects remain under pressure."
+## What we’d check at your hardware store
 
-## What it means for an independent store
+**How much of your sales growth came from a bigger average ticket?** We’d look at your sales count alongside your average ticket, particularly if you raised prices to cover tariffs. You can sell more dollars’ worth of hardware than you did last year and still have fewer customers coming through the door.
 
-- **Expect the ticket to carry sales.** CFO Richard McPhail said "you're likely to see ticket reflect that 3 percentage point increase in retails." Guidance assumes fewer transactions offset that. Do not read price-driven growth as more foot traffic.
-- **Tariff pricing is largely set.** Bastek said "we're mostly done with tariff-related pricing actions as it relates to the impacts back to April." If your costs moved with theirs, your shelf prices likely already have too. Check where you are still below the big box.
-- **Pro-heavy categories are where traffic holds.** Gypsum, wire, concrete and plumbing led Pro. Those are the items a contractor buys weekly, so stock and delivery matter more than the project aisle.
+Home Depot expects much the same in fiscal 2026. On the average ticket, CFO Richard McPhail said, "you're likely to see ticket reflect that 3 percentage point increase in retails." Home Depot’s guidance assumes fewer transactions will offset some of that increase.
 
-## What to watch next quarter
+If your costs went up about as much as Home Depot’s did, you’ve likely already passed much of that increase along in your shelf prices too. Now that Home Depot is mostly done adjusting prices for tariffs, we’d compare your shelf prices with theirs to see where you’re still priced below market.
 
-Management guided gross margin to about 33.1% for 2026 and said the first half would be down about 50 basis points from last year because of the GMS acquisition. Watch whether weather and housing turnover move transactions off negative, and whether big-ticket growth, the signal Home Depot says marks a turn in demand, continues.
+For stores that do a lot of business with contractors, we’d pay particular attention to the products that did well with Home Depot’s Pro customers. Contractors buy gypsum, wire, concrete and plumbing supplies every week, and for those purchases they care a lot more about what you have in stock and when you can deliver it than what’s in your project aisles.
+
+## What we’re watching next quarter
+
+Home Depot expects a gross margin of about 33.1% for fiscal 2026. It expects gross margin for the first half of the year to come in about 50 basis points below the same period last year, which it attributes to the GMS acquisition.
+
+On the demand side, we’ll be watching weather and housing turnover to see if the decline in comparable transactions lets up. Home Depot pointed to growth in the number of sales over $1,000 as a sign demand may be turning. We’re curious to see if that holds up another quarter.

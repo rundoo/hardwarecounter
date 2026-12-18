@@ -78,6 +78,22 @@ links:
     take: "Freight costs have spiked, so ask your suppliers how they are handling transportation charges before you quote jobs."
 ---
 
-September was a month of big moves among the wholesalers. Do it Best reported about $5 billion in sales for fiscal 2026 and said it will close its Montgomery, New York, distribution center in the second quarter of 2027 as it folds True Value into one network. Woodstream said it is ending its relationships with Do it Best and Orgill, with Orgill's ending Jan. 1, 2027. The Beacon Awards profiled stores that grew through a garden center addition and contractor service.
+September brought some big moves among hardware wholesalers. Do it Best reported about $5 billion in sales for fiscal 2026 and plans to close its distribution center in Montgomery, New York, in the second quarter of 2027 as it brings True Value and Do it Best into one distribution network.
 
-Shoppers sounded less sure. Consumer confidence fell to 81.9 and sentiment dropped 7% to 48.1, with inflation expectations climbing. Sherwin-Williams named Celery its 2027 color, a flooring dealer in Houston reported an 8% gain, and freight costs stayed in the news.
+Woodstream is ending its relationships with both Do it Best and Orgill. The Orgill relationship ends Jan. 1, 2027.
+
+If you buy Woodstream products through either wholesaler, we’d start by asking how long you can keep buying through them and where you’ll get those products afterward. If your store gets deliveries from Montgomery, we’d also ask Do it Best which distribution center will serve you and whether your delivery schedule or freight costs will change.
+
+## Customers are less sure about spending
+
+Consumer confidence came in at 81.9 and consumer sentiment fell 7% to 48.1. Customers’ inflation expectations are rising.
+
+For a read on how much of that uncertainty is showing up at your counter, we’d look at the quotes you’ve given customers lately. How many of those customers came back to buy, and how does that compare with last September?
+
+## Where stores found growth
+
+The Beacon Awards profiled stores that grew through a Garden Center addition and contractor service. A flooring dealer in Houston also reported an 8% gain.
+
+Of the ideas in the Beacon Awards profiles, we’d be curious to hear from independent hardware store owners about contractor service in particular. What did you change that got contractors to buy more from you?
+
+Elsewhere around the trade, freight costs stayed in the news, and Sherwin-Williams picked Celery as its 2027 color.

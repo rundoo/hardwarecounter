@@ -21,10 +21,32 @@ sources:
     url: "https://eyeonhousing.org/2025/04/despite-exemptions-and-delays-tariffs-are-already-affecting-builders/"
 ---
 
-The producer price index for lumber (WPU081) was 274.511 in April, down 1.4% from 278.435 in March. The softwood lumber index (WPU0811) was 280.407, down 2.6% from 287.961. Housing starts (HOUST) were 1.400 million at a seasonally adjusted annual rate, against 1.346 million in March. Building permits (PERMIT) were 1.445 million, against 1.492 million. Compared with April 2024, WPU081 was up 7.7% and WPU0811 was up 8.6%. Against January, three months earlier, WPU081 was up 3.9%. Permits ran 45 thousand above starts, which is the gap between what builders were approved to build and what they actually began. For scale, a 1.4% move on a $10,000 framing package is about $141, which is the kind of change that separates a quote that holds from one that loses margin.
+Lumber prices fell 1.4% in April, and softwood lumber prices fell 2.6%. Even after April’s decline, lumber prices were up 3.9% from January (just three months ago) and 7.7% from April 2024. Softwood was up 8.6% from April 2024.
 
-Madison's Lumber Reporter said its benchmark was down $15, or 3%, from $550 the week before and up $83, or 18%, from a year earlier, adding that "players didn't see price downside coming, since overall supply was limited." Fastmarkets wrote that the sixth administrative review was "set to increase the combined rate from 14.4% to approximately 34.45% by summer 2025." NAHB noted that lumber, along with USMCA-compliant imports, was exempt from the reciprocal tariffs.
+We wouldn’t read April’s decline as a reversal. With duties on Canadian softwood headed up, the lower price on today’s invoice tells you very little about what you’ll pay for the next truckload.
 
-April's dip should not be read as a reversal. Duties on Canadian softwood were headed up, so a softer invoice price today is a poor guide to the cost of the next truckload. Keep quotes short and avoid promising winter pricing on summer jobs.
+## How much did prices fall?
 
-Index values are as shown in the FRED data today and may be revised.
+The producer price index for lumber (WPU081) fell from 278.435 in March to 274.511 in April. The softwood lumber index (WPU0811) fell from 287.961 to 280.407.
+
+On a $10,000 framing package, that 1.4% move in the lumber index comes out to about $141. If you’ve already quoted the package and still have to buy the lumber, a move that small can decide whether you keep your margin or lose it.
+
+The drop surprised some of the people buying and selling lumber. Madison’s Lumber Reporter put it this way: “players didn't see price downside coming, since overall supply was limited.”
+
+Madison’s benchmark fell $15 (3%) from the prior week’s $550, but was still $83 (18%) above where it was a year earlier.
+
+## Housing starts rose, permits fell
+
+Housing starts (HOUST) rose from a seasonally adjusted annual rate of 1.346 million in March to 1.400 million in April. Building permits (PERMIT) fell from 1.492 million to 1.445 million over the same period.
+
+So even with starts up and permits down, builders still got approval for more housing units than they started. The gap in April was 45,000 units at an annual rate (1.445 million less 1.400 million).
+
+## What about the lumber exemption?
+
+According to the NAHB, lumber and USMCA-compliant imports were exempt from the reciprocal tariffs. The duties on Canadian softwood lumber are separate.
+
+Fastmarkets reported that the sixth administrative review was “set to increase the combined rate from 14.4% to approximately 34.45% by summer 2025.”
+
+We’d keep quote windows short, particularly on framing packages you’ll have to buy lumber for this summer. If a builder wants a price now for summer work, we wouldn’t commit to winter prices.
+
+*Data note: The index values above are the values FRED shows today and may be revised.*

@@ -49,6 +49,16 @@ links:
     take: "Retired pepper breeder Terry Berke receives the 2026 AAS Breeders' Cup Award."
 ---
 
-April's issue looked at what keeps customers home and spending on their yards. Green Profit cites a Business Insider story suggesting 2026 may be the year of the staycation, and Monrovia's research shows patios as stress-lowering spaces.
+In April’s issue, we wrote about customers staying home and spending money on their yards. Now *Green Profit* points to a story in *Business Insider* suggesting 2026 may be the “year of the staycation.”
 
-Plant people also get a new place to see varieties in the heat. The University of Florida opens a trial in Homestead after Costa Farms ended its Season Premiere.
+For those of you wondering where in the yard customers might want to spend that money, we think the patio is a good place to start.
+
+## A place to unwind
+
+Research from Monrovia suggests spending time on the patio can help lower stress. We’d be curious to see what happens if you give customers a place to sit down in the middle of your patio display and see for themselves how they’d like to spend the summer at home.
+
+## A new trial in Homestead
+
+Since Costa Farms discontinued Season Premiere, plant people have had one fewer place to go see how new varieties hold up in the heat.
+
+Now the University of Florida is opening a trial in Homestead. If you used to go to Season Premiere to get a look at varieties you were considering for your Garden Center, you’ll have a new place to do that.

@@ -16,39 +16,48 @@ sources:
   - title: "Data migration (Rundoo Rundocs)"
     url: "https://rundocs.com/help/getting-started/data-migration/"
 ---
-Next spring's perennials, shrubs and annuals get ordered months ahead, and the best guide is what you sold last year. That answer is in your POS. Building the report takes time.
 
-## The old way, still the right idea
+In 2013, Leslie Finical Halleck, then general manager of North Haven Gardens in Dallas, described how the buying staff used sales history to decide how much to buy. To book irises, the buyers would run reports going back several years to see how many irises they’d sold, how sales were trending, which sizes and varieties had sold and which vendors’ irises had sold the most.
 
-In 2013 Leslie Finical Halleck, then general manager of North Haven Gardens in Dallas, described how her buying staff used sales history. For an iris booking they ran reports for several prior years to see sales levels and trends, which sizes and varieties sold, and which vendors produced the most sales. When buyers asked "how many of these do you think we can sell?" her answer was always whether they had run the sales reports.
+When buyers asked Halleck “how many of these do you think we can sell?” she’d ask them, over and over again, whether they’d run the sales reports.
 
-The method has not changed. What has changed is how you ask. In 2019 Garden Center quoted IBM's Chris Wong saying that for smaller retailers AI capabilities "will surface in things they don't own, but subscribe to." That describes a POS with an assistant built in.
+We think that’s still the question to ask. What’s changed is how you can ask your point of sale (POS) system for the numbers.
 
-## What an assistant needs
+## What sold best last May?
 
-It cannot answer from data it does not have. Before you rely on one:
+You’re buying perennials, shrubs and annuals for next spring months before spring rolls around. Last year’s sales are a good guide to how much to buy and you have those sales in your POS, but putting together the reports to answer even the iris question can take a ton of time.
 
-- Your sales history must be in the system, including years from the old POS.
-- Products must be named consistently, or the answer splits one plant into five.
-- Categories and vendors must be filled in.
-- You should be able to see how it reached an answer, then check it against a report.
+In 2019, *Garden Center* quoted IBM’s Chris Wong on where AI would show up for smaller retailers. He said it “will surface in things they don't own, but subscribe to.”
 
-Ask the vendor to run last May on your own data during a demo.
+That’s a pretty good description of what’s happened with AI assistants built into POS systems. Here are five questions we’d want to be able to ask one at an independent Garden Center:
 
-## One example: Rundoo
-
-Dooey is the AI built into Rundoo. The Rundocs say it is grounded in the store's own sales, inventory, customers and receivables data. Example questions listed include top 5 products by revenue this month and how last month compared to the month before. Others are "which SKUs haven't sold in 60 days," who hasn't bought in 60 days that usually does, what to reorder this week, and which vendors are slow to ship.
-
-It also does work: the Rundocs list creating vendors, customers, products, tags and custom price rules. A routine runs a question on a schedule and emails or texts you the result.
-
-For history, the Rundocs say migration brings over past completed sales along with products, customers and vendors, so a store switching systems does not start with a blank year.
-
-## Questions worth asking
-
-1. What sold best last May, by plant and by size?
-2. Which plants sold out before Memorial Day?
-3. Which have not moved since June?
-4. Which landscapers bought less this year than last?
+1. What sold best last May? Break it down by plant and size.
+2. Which plants did we sell out of before Memorial Day?
+3. What hasn’t sold since June?
+4. Which landscapers are buying less from us this year than last year?
 5. Which vendors shipped late?
 
-Treat every answer as a draft. The Rundocs advise checking anything that drives a dollar figure against the matching report. Spot check two numbers before ordering. The assistant saves the digging. Your buyer still decides.
+## What you can ask today
+
+One example is Rundoo’s AI assistant, Dooey. According to Rundocs, Rundoo’s help docs, Dooey draws on your store’s sales, inventory, customer and receivables data.
+
+The sales examples in Rundocs include asking for your top 5 products by revenue this month and comparing last month’s sales to the month before. A couple others get pretty close to the questions on our list:
+
+- “which SKUs haven't sold in 60 days”
+- “who hasn't bought in 60 days that usually does”
+
+Rundocs also lists questions about what you need to reorder this week and which vendors are slow to ship. If you want to ask the reorder question every week, you can schedule it as a Routine and have Dooey email or text you the result.
+
+Dooey can also create vendors, customers, products, tags and custom price rules.
+
+## Ask the POS vendor to run last May
+
+If you’re looking at a new POS, we’d ask the vendor to run the first question in the demo using ***your own sales data***. There are a few things we’d look for:
+
+1. **How far back do the sales go?** An assistant can’t answer a question about sales it doesn’t have access to. To do what the buyers at North Haven Gardens did with irises, you need several years of sales in the system, including the years you were on your old POS. Rundocs says Rundoo brings over past completed sales along with products, customers and vendors, so you don’t have to start your first year on the new system with a blank sales history.
+2. **How many times does the same plant show up?** If you haven’t been consistent about naming products, you can get five answers for one plant. Check that the category and vendor fields are filled in, too, particularly if you want to know whose irises sold best.
+3. Can the vendor show you how the assistant got its answer? You should be able to follow the steps and compare the numbers to the sales report for last May.
+
+We’d treat every answer from an AI assistant as a draft. Rundocs specifically recommends checking answers involving dollars against the corresponding report.
+
+Before you book next spring’s irises, we’d pull up the report and spot-check two numbers, eg how many you sold last May in a particular size and how many you sold from a particular vendor. The assistant can save you a lot of digging, but how many you think you can sell next May is still up to you.

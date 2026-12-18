@@ -9,22 +9,30 @@ sources:
     url: "https://www.hbsdealer.com/nlbmda-appeals-trade-stability"
 ---
 
-The National Lumber and Building Material Dealers Association sent a letter on Sept. 14 to House Speaker Mike Johnson, House Minority Leader Hakeem Jeffries, Senate Majority Leader John Thune and Senate Minority Leader Chuck Schumer about recently implemented Section 338 tariffs on Canadian building materials. HBSDealer published the association's message.
+The National Lumber and Building Material Dealers Association (NLBMDA) asked Congress and the Administration for targeted relief from a new 50 percent duty on a range of Canadian building materials. The association wants relief for essential building materials that U.S. manufacturers can’t produce in sufficient quantities to meet demand.
 
-The administration's action under Section 338 of the Tariff Act of 1930 imposes a 50 percent additional duty on a range of Canadian imports, including certain plywood and laminated wood products, medium-density fiberboard, particleboard, wood doors and other materials used throughout residential and commercial construction. The duties also apply to covered goods that would otherwise qualify for preferential treatment under the United States-Mexico-Canada Agreement.
+In a Sept. 14 letter published by HBSDealer, NLBMDA made its case to House Speaker Mike Johnson, House Minority Leader Hakeem Jeffries, Senate Majority Leader John Thune and Senate Minority Leader Chuck Schumer.
 
-NLBMDA surveyed members and reports the effects. In its survey, 80 percent of respondents reported sourcing or availability impacts and nearly 87 percent reported higher supplier prices. Dealers cited reduced shipments from Canadian suppliers, longer lead times and difficulty finding domestic alternatives that can readily meet demand.
+The Administration imposed the additional 50 percent duty under Section 338 of the Tariff Act of 1930. It applies even to covered Canadian goods that would otherwise qualify for preferential treatment under the United States-Mexico-Canada Agreement.
 
-The letter argues that "LBM dealers often rely on long-standing supplier relationships shaped by geography, product specifications, distribution networks and available capacity, while U.S. producers may not have sufficient capacity to absorb additional demand without delays or other disruptions." In its words, "A sudden disruption therefore risks creating shortages rather than simply redirecting demand toward U.S. producers." It also warns that dealers, manufacturers and builders make purchasing and pricing decisions months in advance, so abrupt shifts in tariff treatment disrupt inventory planning, supplier relationships and project estimates.
+## What dealers are seeing
 
-The association asks Congress and the Administration for targeted relief for essential building materials where domestic production is insufficient, and for stability and predictability in U.S.-Canada trade.
+In an NLBMDA survey, 80 percent of respondents said the tariffs had affected sourcing or product availability and nearly 87 percent said their vendors had already raised prices.
 
-What it means for an independent yard:
+Dealers reported that Canadian vendors had cut back on shipments, lead times had gotten longer and they were having trouble finding U.S. producers that could meet demand.
 
-Check which of your SKUs sit in the named categories: certain plywood and laminated wood products, MDF, particleboard and wood doors. If you stock Canadian-made doors or panel products, ask your suppliers what is on the water, what is in a U.S. warehouse and when the next price change takes effect.
+“LBM dealers often rely on long-standing supplier relationships shaped by geography, product specifications, distribution networks and available capacity, while U.S. producers may not have sufficient capacity to absorb additional demand without delays or other disruptions,” NLBMDA wrote.
 
-Re-price replacement cost. NLBMDA's survey says nearly 87 percent of respondents have already seen higher supplier prices. If you are carrying inventory bought before the tariff at old prices, selling it at old prices gives margin away.
+“A sudden disruption therefore risks creating shortages rather than simply redirecting demand toward U.S. producers.”
 
-Document lead times with builders. The members report longer lead times, so tell customers early and put it in writing, especially on door packages and long-lead projects.
+Dealers, manufacturers and builders often make purchasing and pricing decisions months in advance. An abrupt change in which goods are subject to tariffs can throw off inventory plans and project estimates and disrupt relationships with vendors. NLBMDA asked Congress and the Administration for more stability and predictability in U.S.-Canada trade.
 
-Finally, report what you see. The association built its request on member feedback, so tell it what you are experiencing.
+## What we’d check at your yard
+
+1. **Review the affected products by SKU.** Start with certain plywood, laminated wood products, medium-density fiberboard (MDF), particleboard and wood doors. The tariffs also cover other materials used in residential and commercial construction. If you stock Canadian-made doors or panel products, ask your vendors what’s on the water, what’s already in a U.S. warehouse and when the next price change takes effect.
+
+2. **Price your inventory based on what it’ll cost to replace it.** You may still have doors in stock that you bought at the old cost, but with nearly 87 percent of survey respondents already seeing higher prices from vendors, we’d check the cost of the next door before selling the one you have at the old price. Otherwise, you risk giving up margin when you restock.
+
+3. If lead times have gotten longer, **let your builders know early and in writing.** We’d pay particular attention to door packages and any projects that already have long lead times.
+
+NLBMDA drew on member feedback to make its case for relief. We’d also share what you’re seeing at your yard with the association, particularly which shipments vendors have cut back on and where you’re having trouble finding a domestic alternative.

@@ -21,10 +21,25 @@ sources:
     url: "https://madisonsreport.com/sawmill-curtailments-help-boost-lumber-prices-slightly/"
 ---
 
-The producer price index for lumber (WPU081) was 264.248 in July, down 0.9% from 266.567 in June. The softwood lumber index (WPU0811) was 261.368, down 1.9% from 266.343. Housing starts (HOUST) were 1.432 million at a seasonally adjusted annual rate, against 1.379 million in June. Building permits (PERMIT) were 1.400 million, against 1.399 million. Compared with July 2024, WPU081 was up 6.8% and WPU0811 was up 7.7%. Against April, three months earlier, WPU081 was down 3.7%. Permits ran 32 thousand below starts, which is the gap between what builders were approved to build and what they actually began. For scale, a 0.9% move on a $10,000 framing package is about $87, which is the kind of change that separates a quote that holds from one that loses margin.
+The producer price index for lumber fell 0.9% in July, from 266.567 in June to 264.248. That puts lumber prices 3.7% below April but still 6.8% above July 2024.
 
-On July 25, Commerce announced final antidumping results for Canadian softwood lumber, with rates "ranging from 9.65 percent to 35.53 percent" and a non-selected company rate of 20.56 percent, up from 7.66 percent. Madison's index was US$550 per thousand board feet for the week ending July 25, up $45, or 9%, from a month earlier, per Lesprom. Madison's also noted that capacity utilization at North American sawmills had been "well below optimal levels for approximately 2 years."
+Softwood lumber fell a bit more, down 1.9% from 266.343 in June to 261.368 in July, and was up 7.7% from July 2024.
 
-The index lagged what the trade press showed. With a duty increase confirmed and spot prices rising, the cost on your next order is likely above the invoice you are quoting from. Re-price open quotes to current replacement cost and avoid honoring spring numbers on fall jobs.
+If you have open quotes for framing packages, we’d re-price them at what it’ll cost you to replace the lumber. The July index is already a bit behind what we’re seeing in the trade press, and **your next purchase order will likely cost you more than the invoice you based your quote on.**
 
-Index values are as shown in the FRED data today and may be revised.
+## What changed in July
+
+1. **Canadian softwood lumber duties went up.** On July 25, Commerce announced its final antidumping results for Canadian softwood lumber, with rates “ranging from 9.65 percent to 35.53 percent”. The rate for companies not selected for individual review went from 7.66% to 20.56%.
+2. Spot prices were already going up. According to Lesprom, Madison’s index was at US$550 per thousand board feet for the week ending July 25, up $45 (9%) in a month. Madison’s also reported that North American sawmill capacity utilization had been “well below optimal levels for approximately 2 years”.
+
+On a $10,000 framing package, even a move the size of July’s 0.9% decline comes out to about $87 (using the unrounded change in the index). If your replacement cost moves that much in the other direction, it can wipe out your margin and decide whether you can hold the quote.
+
+We wouldn’t use spring lumber prices to quote a fall job.
+
+## Housing starts rose, permits were about flat
+
+Housing starts rose from a seasonally adjusted annual rate of 1.379 million in June to 1.432 million in July. Building permits went from 1.399 million to 1.400 million.
+
+So while builders started more homes in July, they got approval to build about as many as they did in June. The annual rate of approvals came in 32,000 homes below the rate of starts.
+
+*Data note: We used FRED’s producer price indexes for lumber (WPU081) and softwood lumber (WPU0811), housing starts (HOUST) and building permits (PERMIT). The index values are as currently shown in FRED and may be revised.*

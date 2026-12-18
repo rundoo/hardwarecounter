@@ -14,33 +14,44 @@ sources:
     url: "https://rundoo.ai/switch/decor-fusion/"
 ---
 
-Hardware Counter is published by Rundoo. Rundoo is one example below, next to other systems.
+On January 5, 2026, Rundoo announced a partnership with Benjamin Moore for its network of independent retailers. The part of the announcement we’d want to see in action at a paint counter is the integration between COLORx, Benjamin Moore’s tint software, and Rundoo’s point of sale (POS) system.
 
-## Why the tint handoff matters
+*Disclosure: Rundoo publishes Hardware Counter and is one of the POS systems we cover below.*
 
-In a paint store, the tint machine and the register are two systems that have to agree. When a clerk dispenses a color in Benjamin Moore's COLORx software and then types the same formula, base and price into the POS by hand, there are two chances to get it wrong. The sale can also lose the tint number, which is the only way to look the job up later when a customer comes back for a touch-up gallon.
+## What gets from the tint machine to the register?
 
-A working integration removes the second keying step. The questions for any vendor are what moves across, in which direction, and what a clerk can look up afterward.
+If your staff dispenses a color in COLORx and then types the formula, base and price into the POS by hand, there are two places that handoff can go wrong. A staff member can mistype what goes into the sale, and the tint number can get lost altogether. You may not notice the latter until a customer comes back for a touch-up gallon and your staff needs the tint number to look up the original sale.
 
-## What Rundoo does
+We’d consider a handoff that eliminates that second keying step a requirement for a paint store POS. When a vendor lists a COLORx integration, we’d want to know what data moves, in which direction and what your staff can look up after the sale.
 
-On January 5, 2026, Rundoo announced a partnership with Benjamin Moore aimed at its network of independent retailers. The tint piece is the COLORx integration. According to Rundoo's documentation, once a store runs the COLORx 7 "Setup POS" step and picks its location, tint transactions sent from COLORx 7 land directly on the Rundoo new sale screen, tint labels print, and a transaction can be looked up again by its tint number. Rundoo says this cuts keystrokes, reduces mistints and keeps tint history in the system.
+## How the Rundoo integration works
 
-COLORx 6 has its own separate setup guide in Rundoo's documentation, so a store that has not upgraded the tint software is not left out. Setup uses the store's Benjamin Moore outlet number, which sits under Admin, Location, Integrations in Rundoo, plus the same Retailer Gateway login the store already uses.
+According to Rundoo’s documentation, in COLORx 7 you select “Setup POS” and choose your location. COLORx 7 then sends tint transactions to the new sale screen in Rundoo. Staff can print tint labels as part of that process and later look up the sale by tint number.
 
-The integration goes beyond tinting. Rundoo's docs describe catalog sync for Benjamin Moore products with real SKUs and pricing, purchase orders sent by email or over EDI for stores Benjamin Moore has set up for it, and automatic reporting of qualifying sales for the CCP, RSD and Contractor Rewards programs. What each program pays, and who qualifies, comes from the store's Benjamin Moore rep.
+Rundoo says the integration cuts down on keystrokes and mistints and keeps the tint history in the system.
 
-## Other options
+If you haven’t upgraded to COLORx 7, Rundoo has a separate setup guide for COLORx 6. For the Benjamin Moore setup in Rundoo, you’ll need your existing Retailer Gateway login and your Benjamin Moore outlet number. You enter the outlet number under *Admin > Location > Integrations*.
 
-Rundoo is not the only paint-specific system. Decor Fusion is purpose-built for paint and decorating retailers and also lists a COLORx integration. Rundoo's own comparison page treats the two as equal on that point and on contractor charge accounts and integrated card processing. For a paint store, the tint handoff is now table stakes, so the useful comparison is elsewhere.
+## What else goes back and forth with Benjamin Moore?
 
-## What to ask in a demo
+Rundoo’s documentation also describes how the POS handles the Benjamin Moore catalog, purchase orders and reporting for rewards programs:
 
-- Which COLORx versions work, and does the setup need a technician or just your outlet number?
-- After a tint is sent, can staff find it again by tint number?
-- Do tint labels print from the POS or from the tint machine?
-- Are tint charges and Benjamin Moore surcharges set up as separate lines, so margin reports stay honest?
-- How do Benjamin Moore orders leave the system: email, EDI, or both?
-- Does rebate reporting come from your sales data, or from a spreadsheet you build every quarter?
+- **Catalog:** Rundoo syncs Benjamin Moore’s product catalog, including Benjamin Moore’s own SKUs and pricing.
+- **Purchase orders** go to Benjamin Moore by email or, if Benjamin Moore has set your store up for it, over electronic data interchange (EDI).
+- Rundoo automatically reports qualifying sales for CCP, RSD and Contractor Rewards. For details on who qualifies and what each program pays, ask your Benjamin Moore rep.
 
-Ask the vendor to run a real formula from your counter, not a demo color. The test is whether the number on the can matches the number in the POS without anyone retyping it.
+## What we’d ask to see in a POS demo
+
+Rundoo isn’t the only paint-specific POS. Decor Fusion, built for paint and decorating retailers, also lists a COLORx integration. Rundoo’s own comparison page puts the two systems on equal footing on COLORx integration, contractor charge accounts and integrated card processing.
+
+We’d verify the tint handoff on the version of COLORx you actually run, then spend a good portion of the demo comparing what happens outside that handoff.
+
+1. **Setup:** Which versions of COLORx do you support? Do we need a technician or can we set it up ourselves with our outlet number?
+2. Once COLORx sends the tint to the POS, can staff find the sale by searching for the tint number? Where do the tint labels print from, the POS or the tint machine?
+3. **Margin reports:** Can we set up tint charges and Benjamin Moore surcharges as separate lines so they don’t throw off our margin reports?
+4. How would our store send purchase orders to Benjamin Moore, by email or over EDI?
+5. Does rebate reporting come directly from our sales data or do we need to put together a spreadsheet every quarter?
+
+For the tint test itself, bring a formula from your counter rather than letting the vendor use a demo color. Have the vendor dispense the color in COLORx, send it to the POS and look up the sale afterward by tint number.
+
+The number in the POS should match the number on the can, and nobody should have to retype it.

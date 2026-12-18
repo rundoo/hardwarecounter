@@ -67,6 +67,26 @@ links:
     take: "Washougal Lumber closes June 30 after 117 years though business is healthy, so owners should plan a succession or sale well before retirement."
 ---
 
-The numbers were weak. May housing starts fell to 1,177,000, the lowest since May 2020, and builder confidence dropped to 35, the 14th straight month below 40. Shareholders approved the QXO and TopBuild deal, expected to close on or about July 1.
+Housing starts fell to 1,177,000 in May, the lowest since May 2020. Builder confidence came in at 35, the 14th consecutive month under 40.
 
-Dealers still made moves. Decks & Docks bought six J&W Lumber yards in Southern California, Builders FirstSource added Precision Design and Trim in Boise, and Ogden & Adams agreed to buy two Iowa yards. Paladin Data bought the CyberBOS point-of-sale platform, and 117-year-old Washougal Lumber announced it is closing.
+Meanwhile, shareholders approved the QXO and TopBuild deal, which the companies expect to close on or about July 1.
+
+## How much lumber to buy
+
+The national housing numbers are weak, but if we were buying lumber for an independent yard, we’d want to know how many of the jobs we’ve quoted local builders are actually going to start.
+
+We’d pull up the quotes we still have out for those jobs and call the builders. If a builder still plans to buy the lumber from you but has pushed back the start date, you may want to push back a purchase order, too.
+
+## Who’s buying whom
+
+- **Southern California**: Decks & Docks bought six yards from J&W Lumber.
+- Builders FirstSource added Precision Design and Trim in Boise.
+- **Iowa**: Ogden & Adams agreed to buy two yards.
+
+There was an acquisition in the software business, too. Paladin Data bought CyberBOS, the point-of-sale platform.
+
+If you run your yard on CyberBOS, we’d ask Paladin Data who you’ll call for support and whether it plans to make any changes to what you pay.
+
+## Washougal Lumber is closing
+
+Washougal Lumber announced it’s closing after 117 years in business.

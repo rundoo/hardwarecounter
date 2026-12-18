@@ -13,7 +13,9 @@ sources:
     url: "https://ir.homedepot.com/~/media/Files/H/HomeDepot-IR/2026/hd-2q26-transcript.pdf"
 ---
 
-Home Depot's best comp of the year so far still came from price and ticket, not traffic. A one-time tariff refund helped margin, and management says rising fuel and input costs will use it up.
+Home Depot posted its best comparable sales growth so far this fiscal year, up 1.7% in Q2. Higher prices drove up the average ticket 2.8%, enough to more than make up for a 1.0% decline in comparable transactions.
+
+Gross margin got a one-time lift from $685 million in tariff refunds, but management expects higher costs for fuel and other inputs to eat up the entire benefit.
 
 | Metric | Q2 fiscal 2026 |
 |---|---|
@@ -26,18 +28,30 @@ Home Depot's best comp of the year so far still came from price and ticket, not 
 | Gross margin | 33.7%, up about 25 basis points |
 | Full-year guidance | Reaffirmed: sales +2.5% to 4.5%, comps flat to +2.0% |
 
-Total company comps were +1.2% in May, +1.5% in June and +2.3% in July. Online sales rose 11%.
+## Where sales grew
 
-## What they said about the Pro customer and costs
+Companywide, comparable sales growth picked up each month of the quarter, from 1.2% in May to 1.5% in June and 2.3% in July. Online sales grew 11%.
 
-Pro posted positive comps and outperformed DIY, with strength in portable power, decking, dimensional lumber, pipe and fittings, fasteners, hand tools and concrete. CFO Richard McPhail said IEEPA tariff refunds reduced cost of goods sold by $685 million, and "we expect the tariff refunds to be fully offset by the incremental cost pressure." Billy Bastek named "fuel, energy, other product inputs," including resin and metals.
+One exception to the decline in transactions was at the high end. Home Depot saw 2.4% more transactions over $1,000.
 
-## What it means for an independent store
+Comparable sales to Pro customers were positive and outpaced DIY. Dimensional lumber and decking were among the leaders for Pro, along with portable power, pipe and fittings, fasteners, hand tools and concrete.
 
-- **Input costs are rising again.** Resin and metals are named. Ask your suppliers about price notices now, and decide which items you will pass through before your contractors see it at the big box.
-- **Lumber and decking are Pro traffic.** Dimensional lumber and decking led Pro. If you stock them, quote fast and hold your delivery window.
-- **Housing has not turned.** McPhail said "there's just no sign of an inflection point at this moment" in housing turnover. Keep selling repair and replacement work.
+## How much of the margin improvement will stick?
 
-## What to watch next quarter
+Home Depot's gross margin was 33.7%, up about 25 basis points from a year ago. IEEPA tariff refunds reduced its cost of goods sold by $685 million in the quarter.
 
-Home Depot expects fourth-quarter gross margin to be roughly flat to last year. Management reaffirmed 33.1% for the full year, so the margin benefit is not meant to last. Watch whether higher costs push further price increases into the categories you compete on, and whether transactions stay negative.
+On the outlook for costs, CFO Richard McPhail said “we expect the tariff refunds to be fully offset by the incremental cost pressure.”
+
+Billy Bastek cited “fuel, energy, other product inputs,” specifically naming resin and metals among those inputs.
+
+Home Depot reaffirmed its full-year gross margin target of 33.1% and expects fourth-quarter gross margin to be roughly flat with last year.
+
+## What we'd do at an independent hardware store
+
+1. **Pull out the latest price notices from your vendors.** We'd start with products where resin or metals account for a lot of the cost. Decide how much of each increase you're going to pass through before a contractor compares your quote with Home Depot's.
+2. **Make it easy for contractors to buy lumber and decking from you.** If you carry dimensional lumber and decking, two of Home Depot's strongest Pro categories, we'd put a priority on getting quotes back quickly and protecting the delivery windows you promise contractors.
+3. Keep your focus on repair and replacement work. Asked about housing turnover, McPhail said “there's just no sign of an inflection point at this moment”. We wouldn't count on a pickup in home sales to bring more customers through the door.
+
+## What we're watching next quarter
+
+We'd keep an eye on Home Depot's outlook for fourth-quarter gross margin. The benefit from the refunds is temporary, and we'd like to see how much further Home Depot raises prices in the departments where you compete with them, particularly if the number of transactions keeps falling.

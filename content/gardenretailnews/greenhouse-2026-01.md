@@ -49,6 +49,18 @@ links:
     take: "Griffin Greenhouse Supplies expands its Midwest operations and upgrades its Woodridge, Illinois, warehouse."
 ---
 
-The January issue opened the year with consolidation among growers and a hopeful read on demand. Axiom's annual study found gardeners spent more time and money in 2025, and Home Depot slipped as the top purchase outlet.
+We’re starting the year with more consolidation among growers and a pretty optimistic outlook for gardening demand. Axiom’s annual study found that gardeners spent both more time and more money gardening in 2025. And Home Depot lost its spot as the No. 1 place gardeners made their purchases.
 
-On the retail side, a garden center turned its receiving area into a Rose Garden for Mother's Day, and another columnist asked whether painted poinsettias are still a thing.
+Of the findings in the study, we’re most curious about that last one. If your customers spent more on gardening in 2025, how much of that additional money did they spend with you? And for the purchases they made elsewhere, where did they go?
+
+## A Rose Garden for Mother’s Day
+
+Also in the January issue, we take a look at how one Garden Center turned its receiving area into a Rose Garden for Mother’s Day.
+
+We like the idea of looking at how much space you have to sell roses on Mother’s Day separately from how much space you want to dedicate to roses the rest of the year. The part we’d want to figure out first is where we’d receive everything else coming in for Mother’s Day!
+
+## A poinsettia postmortem
+
+Our columnist raises a question for those of you looking back at the holiday season: Are painted poinsettias still relevant?
+
+If you carried them, we’d be curious how they sold relative to the unpainted ones and whether you’d give them as much space next Christmas.

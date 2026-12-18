@@ -78,6 +78,20 @@ links:
     take: "Mohawk and Shaw announced 8% increases on imported products, effective May 19 for orders. Check quotes and open orders before that date."
 ---
 
-Tariffs set the tone for May. Hardware stores reported raising prices and absorbing some margin, flooring makers announced 8% increases on imported products, and Weber said it will distribute only through Ace and Emery Jensen starting with the 2026 season. Home Depot, Lowe's and Tractor Supply all reported modest first-quarter results, with shoppers focused on smaller projects.
+Tariffs dominated May, and hardware stores passed some of the higher costs along to customers and accepted lower margins on the rest. Flooring manufacturers announced 8% price increases on imported products.
 
-There was some relief late in the month. Consumer confidence rose 12.3 points to 98.0 after the May 12 US-China tariff deal, though builder confidence fell to 34 and 78% of builders said uncertainty made pricing homes difficult. For independents, the practical work is the same: watch distributor cost changes weekly, keep prices aligned, and tell customers plainly why things cost more.
+Weber announced it will limit distribution to Ace and Emery Jensen starting with the 2026 season. If you buy Weber products through another distributor, you’ll need to go through one of those two for 2026.
+
+## Customers focused on smaller projects
+
+Home Depot, Lowe’s and Tractor Supply all reported modest first-quarter results, with customers concentrating their spending on smaller projects.
+
+Consumer confidence picked up some in late May, rising 12.3 points to 98.0 after the May 12 U.S.-China tariff agreement.
+
+Builder confidence, meanwhile, fell to 34. Among builders, 78% said uncertainty made it harder to price their homes.
+
+## What to check each week
+
+For independent hardware stores, we’d keep the focus on the same work you’ve been doing: check what your distributors are charging you each week and keep your prices in line with those costs.
+
+An announced 8% increase from a manufacturer gives you a heads-up about which products to watch. What we’d look for each week is when your distributor’s price changes and by how much. Then you can decide how much of the increase to pass along and how much you’re willing to give up in margin, and you can explain to customers why the price went up.

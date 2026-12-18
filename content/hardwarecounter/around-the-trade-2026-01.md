@@ -72,6 +72,30 @@ links:
     take: "Orders entered before April 6 avoid the higher price, so lock in quotes you plan to send this quarter."
 ---
 
-January was about planning the year. Spring market season was already on the calendar, True Value launched a national campaign fronted by Nick Offerman, and NRF and CES showed where retail technology is heading, from text alerts on paint orders to robot vacuums and smart locks. Pittsburgh Paints expects a long growth cycle after a long down cycle, while PPG guided to flat to low single-digit organic growth for 2026.
+January is annual planning time, and with the spring markets on the calendar, flooring vendors have already given stores a reason to revisit their pricing. Shaw Commercial announced a price increase of up to 7% starting in February, and Mohawk Group announced a 3% to 5% increase effective April 6.
 
-Cost pressure showed up early in flooring. Shaw Commercial announced an increase of up to 7% starting in February, Mohawk Group announced 3% to 5% effective April 6, and Mohawk reorganized its residential sales teams. On the garden side, Axiom's study found independent garden centers leading websites as the top information source, with 64% of shoppers planning to expand their gardens.
+If you sell commercial flooring, we’d start with the quotes you already have out. For any jobs where you expect to buy the flooring after the increase takes effect, check what you’ll pay for the product against what you quoted the customer. In particular, Shaw’s increase is *up to* 7%, so you’ll want to check the increase on the particular flooring you quoted before you go back to a customer about price.
+
+On the residential side, Mohawk reorganized its sales team.
+
+## True Value goes national with Nick Offerman
+
+True Value launched a national campaign with Nick Offerman as the face of it. If you run a True Value store, we’d put the campaign on the agenda for your spring market visit. Find out what customers in your area will see and when, so you can decide where to spend your own advertising dollars this spring.
+
+## A text when the paint is ready
+
+Among the retail technology highlighted at NRF and CES were robot vacuums, smart locks and a use for text alerts we think will be of particular interest to hardware stores with a paint department: letting customers know when their paint is ready.
+
+Of the three, we’d start with the text. If your staff calls customers when they finish mixing paint, ask them how often they get someone on the phone and how often they end up leaving a voicemail. That’ll give you a pretty good idea of how much work a text alert could save them.
+
+## Two outlooks on paint
+
+Pittsburgh Paints expects an extended period of growth following an extended period of decline. PPG, in its 2026 guidance, forecast organic growth of flat to low single digits.
+
+For planning purposes, we’d make a distinction here between *how long* Pittsburgh Paints expects growth to last and *how much* growth PPG expects this year. If you’re deciding how much paint to buy for spring, the former tells you very little about how much more you might sell this year.
+
+## Where gardeners go for advice
+
+Independent Garden Centers ranked ahead of websites as the top source of information for garden shoppers in a study by Axiom. And 64% of garden shoppers said they plan to expand their gardens.
+
+One question we’d ask customers in the garden department this spring is what they’re making room for. If you’re still deciding what to bring in from the spring markets, you get to ask the people planning to expand their gardens while they’re coming to you for advice.
