@@ -6,8 +6,8 @@ a{color:inherit}a:hover{color:var(--clay)}
 header.mast{text-align:center;padding:18px 0 0}
 .season{display:inline-block;font:600 13px/1 "Nunito Sans",sans-serif;background:var(--mint);color:var(--sage);border-radius:99px;padding:8px 14px}
 .season span{text-transform:uppercase;letter-spacing:.08em;font-weight:700;margin-right:4px}
-.mast h1{font:600 clamp(40px,7vw,72px)/1 "Fraunces",Georgia,serif;margin:18px 0 6px;letter-spacing:-.01em}
-.mast h1 a{text-decoration:none;display:inline-flex;align-items:center;gap:12px}
+.mast h1{font:600 clamp(28px,7.6vw,72px)/1.05 "Fraunces",Georgia,serif;margin:18px 0 6px;letter-spacing:-.01em}
+.mast h1 a{text-decoration:none;display:inline-flex;align-items:center;gap:.2em;max-width:100%}
 .mast h1 em{color:var(--sage)}
 .leaf{width:.7em;height:.7em;fill:var(--sage)}.leaf .vein{stroke:var(--bg);stroke-width:1.6;fill:none}
 .tag{margin:0 0 14px;color:var(--mute);font-style:italic;font-family:"Fraunces",serif}

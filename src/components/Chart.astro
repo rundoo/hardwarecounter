@@ -5,7 +5,7 @@ import { monthLabel } from "../fred";
 interface Props { points: Point[]; months?: number; height?: number; label: string }
 const { points, months = 60, height = 220, label } = Astro.props;
 const p = points.slice(-months);
-const W = 720, H = height, L = 44, R = 12, T = 12, B = 28;
+const W = 720, H = height, L = 64, R = 12, T = 12, B = 28;
 const lo = Math.min(...p.map((x) => x.v)), hi = Math.max(...p.map((x) => x.v));
 const pad = (hi - lo) * 0.08 || 1;
 const y0 = lo - pad, y1 = hi + pad;

@@ -37,7 +37,7 @@ const nav = [...Object.entries(SECTIONS).map(([k, s]) => ({ k, ...s })), { k: "a
 )}
 {SITE.id === "lumberretailer" && (
   <header class="mast">
-    <div class="tape"><div class="wrap">
+    <div class="tape" data-scroll-x><div class="wrap">
       {ticker.map(({ id, s, c }) => (
         <a href="/market/" class="tk"><span class="tk-n">{s.name}</span><span class="tk-v">{c.last.v >= 1000 ? Math.round(c.last.v).toLocaleString("en-US") : c.last.v.toFixed(1)}</span><span class={c.pct >= 0 ? "up" : "dn"}>{c.pct >= 0 ? "▲" : "▼"} {Math.abs(c.pct).toFixed(1)}%</span><span class="tk-d">{monthLabel(c.last.d)}</span></a>
       ))}
@@ -51,7 +51,7 @@ const nav = [...Object.entries(SECTIONS).map(([k, s]) => ({ k, ...s })), { k: "a
 {SITE.id === "gardenretailnews" && (
   <header class="mast"><div class="wrap">
     <div class="season"><span>In season</span> {season}</div>
-    <h1><a href="/"><svg class="leaf" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26C6 13 15 6 27 5c-1 12-8 21-21 21z" /><path d="M7 25L20 12" class="vein" /></svg>Garden Retail <em>News</em></a></h1>
+    <h1><a href="/"><svg class="leaf" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26C6 13 15 6 27 5c-1 12-8 21-21 21z" /><path d="M7 25L20 12" class="vein" /></svg><span>Garden Retail <em>News</em></span></a></h1>
     <p class="tag">{SITE.tagline}</p>
     <nav class="sections">{nav.map((n) => <a href={n.path} aria-current={active === n.k ? "page" : undefined}>{n.name}</a>)}</nav>
   </div></header>
