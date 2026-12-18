@@ -1,25 +1,24 @@
-# Hardware Counter
+# Hardware Counter, Lumber Retailer, Garden Retail News
 
-hardwarecounter.com: earnings reviews, trade roundups, technology and weekly quizzes for independent supply store owners. Published by Rundoo, disclosed on every page.
+Three trade sites from one Astro codebase, made by Rundoo.
+
+| site | domain | hosting | sections |
+|---|---|---|---|
+| hardwarecounter | hardwarecounter.com | GitHub Pages, deploys on push to `main` | earnings, trade, technology, game |
+| lumberretailer | lumberretailer.com | Vercel `lumberretailer` | news, market (FRED charts), trade (LBM Desk), technology, game |
+| gardenretailnews | gardenretailnews.com | Vercel `gardenretailnews` | trends, news (Big Box Watch), trade (Greenhouse), technology, game |
+
+`SITE=<id>` picks the site at build: config in `src/sites.ts`, articles in `content/<id>/`, theme and favicon in `public/themes/<id>.*`, home page in `src/homes/`, masthead in `src/layouts/Base.astro`. Each site should look different.
 
 ## Publish an article
 
-1. `node scripts/new.mjs <earnings|trade|technology|game> <slug> "Title"` creates `src/content/articles/<slug>.md` with `draft: true`.
-2. Fill the front matter (schema: `src/content.config.ts`, validated at build) and write the body.
-3. Every number and quote needs a source in front matter. No em dashes.
-4. Set `draft: false`, `npm run build`, commit, push to `main`. GitHub Actions deploys to Pages.
+1. `node scripts/new.mjs <site> <type> <slug> "Title"` creates `content/<site>/<slug>.md` with `draft: true`. A type only shows on sites whose `sections` list it.
+2. Fill the front matter (schema: `src/content.config.ts`) and write the body. Every number and quote needs a source. No em dashes.
+3. `SITE=<site> npm run build` to check, set `draft: false`, commit, push to `main`.
+4. Lumber Retailer and Garden Retail News: `scripts/deploy.sh [site]` (Vercel CLI from the Mini; Vercel's GitHub app can't see the rundoo org).
 
-## Types
+Lumber Retailer's market charts read FRED (WPU081, WPU0811, HOUST, PERMIT) at build, falling back to `data/fred/*.csv`.
 
-| type | section | extra fields |
-|---|---|---|
-| earnings | /earnings/ | company, ticker, quarter, sources |
-| trade | /trade/ | links (title, url, publication, published, segment, take) |
-| technology | /technology/ | sources |
-| game | /games/ | questions (q, options, answer index, explain, source) |
+## DNS
 
-New type: add it to the union in `src/content.config.ts`, to `SECTIONS` in `src/lib.ts`, and render its fields in `src/pages/articles/[...slug].astro`.
-
-## Hosting
-
-GitHub Pages (custom domain via `public/CNAME`). DNS is on Vercel (team nick-6864s-projects): apex A records to GitHub Pages, `www` CNAME to rundoo.github.io.
+All three domains are on Vercel, team nick-6864s-projects. hardwarecounter.com: apex A records to GitHub Pages, `www` CNAME to rundoo.github.io.
